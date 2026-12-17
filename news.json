@@ -1,7 +1,119 @@
 {
-"updated": "2026-12-16T22:17:28.788648Z",
+"updated": "2026-12-17T02:41:57.296513Z",
 "count": 312,
 "items": [
+{
+"title": "The Justice Department was targeted in an AI-powered cyberattack",
+"url": "https://www.engadget.com/2348824/justice-department-targeted-ai-powered-cyberattack/",
+"published": "2026-12-17T01:39:32Z",
+"summary": "The Department of Justice has confirmed that it suffered a breach affecting a 'legacy system that was being decommissioned.'",
+"source": "Engadget"
+},
+{
+"title": "US Justice Department confirms cyberattack amid AI hacking wave",
+"url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+"published": "2026-12-17T01:34:34Z",
+"summary": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS…",
+"source": "BleepingComputer"
+},
+{
+"title": "Apple’s Vision Pro “feels like a dead product” to its own retail staff",
+"url": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/",
+"published": "2026-12-17T01:25:21Z",
+"summary": "Only 3 of Apple's 269 stores still bother stocking the Vision Pro.",
+"source": "TechCrunch"
+},
+{
+"title": "GitHub Copilot is now generally available in Xcode",
+"url": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/",
+"published": "2026-12-17T01:09:56Z",
+"summary": "With Xcode 27.3, you can use GitHub Copilot directly in Xcode's built-in coding assistant without installing a beta version of Xcode. This integration brings Copilot's agentic coding capabilities…",
+"source": "GitHub Changelog"
+},
+{
+"title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+"url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+"published": "2026-12-17T01:09:22Z",
+"summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+"source": "TechCrunch"
+},
+{
+"title": "HPE displaces VMware at Japanese managed cloud provider iNet",
+"url": "https://www.theregister.com/virtualization/2026/12/17/hpe-displaces-vmware-at-japanese-managed-cloud-provider-inet/5317171",
+"published": "2026-12-17T00:29:16Z",
+"summary": "After cost increases hurt margins, move brings 'a sustainable cloud service infrastructure'",
+"source": "The Register"
+},
+{
+"title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+"url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+"published": "2026-12-17T00:21:58Z",
+"summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’…",
+"source": "TechCrunch"
+},
+{
+"title": "Muse can now create and edit longer videos",
+"url": "https://www.engadget.com/2348799/muse-can-now-create-and-edit-longer-videos/",
+"published": "2026-12-17T00:09:42Z",
+"summary": "The AI agent's image generation tools have also gotten an upgrade.",
+"source": "Engadget"
+},
+{
+"title": "Apple Arcade keeps getting better with these games for iPhone, iPad, Mac, and more",
+"url": "https://9to5mac.com/2026/12/16/apple-arcade-games-iphone-ipad-mac/",
+"published": "2026-12-17T00:09:01Z",
+"summary": "If you subscribe to Apple One , you’re already paying for Apple Arcade . What you might not realize is that even the Individual plan lets you share Apple Arcade with up to five other family members.…",
+"source": "9to5Mac"
+},
+{
+"title": "9to5Mac Daily: December 16, 2026 – iOS 27.4 beta 1 changes, more",
+"url": "https://9to5mac.com/2026/12/16/daily-december-16-2026/",
+"published": "2026-12-16T23:33:23Z",
+"summary": "Listen to a recap of the top stories of the day from 9to5Mac . 9to5Mac Daily is available on iTunes and Apple’s Podcasts app , Stitcher , TuneIn , Google Play , or through our dedicated RSS feed for…",
+"source": "9to5Mac"
+},
+{
+"title": "iPadOS 27.3 gives you a new reason to open the Camera app",
+"url": "https://9to5mac.com/2026/12/16/ipados-27-3-gives-you-a-new-reason-to-open-the-camera-app/",
+"published": "2026-12-16T22:57:19Z",
+"summary": "On Monday, Apple released iPadOS 27.3 with multiple new features across Safari, Apple TV, Health, and more. Included in the update is a handy addition to the Camera app that iPhone users have had…",
+"source": "9to5Mac"
+},
+{
+"title": "Keeping a conversation honest",
+"url": "https://uxdesign.cc/keeping-a-conversation-honest-1b4a7708dd29?source=rss----138adf9c44c---4",
+"published": "2026-12-16T22:42:22Z",
+"summary": "",
+"source": "UX Collective"
+},
+{
+"title": "AI made our prototypes look finished before anyone decided anything",
+"url": "https://uxdesign.cc/ai-made-our-prototypes-look-finished-before-anyone-decided-anything-32cb185a1139?source=rss----138adf9c44c---4",
+"published": "2026-12-16T22:41:46Z",
+"summary": "Why I stopped a test our rules seemed to win, and what we’re trying instead of a better model. Continue reading on UX Collective »",
+"source": "UX Collective"
+},
+{
+"title": "Fintech VC Ribbit Capital eyes $1.5B across three new funds",
+"url": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/",
+"published": "2026-12-16T22:40:04Z",
+"summary": "Ribbit Capital has three new investment vehicles, each with a $500 million fundraising target.",
+"source": "TechCrunch"
+},
+{
+"title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+"url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+"published": "2026-12-16T22:32:21Z",
+"summary": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]",
+"source": "BleepingComputer"
+},
+{
+"title": "Tesla kicks off regulatory push to bring robotaxi service to California",
+"url": "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/",
+"published": "2026-12-16T22:30:49Z",
+"summary": "Tesla has applied for a driverless testing permit, the second step in a lengthy regulatory process to launch a commercial robotaxi service in the state.",
+"source": "TechCrunch"
+},
 {
 "title": "AI's leading labs are acting unsafely, 4 state AGs say in group lawsuit",
 "url": "https://www.theregister.com/ai-and-ml/2026/12/16/ais-leading-labs-are-acting-unsafely-4-state-ags-say-in-group-lawsuit/5317165",
@@ -83,7 +195,7 @@
 "title": "State AGs say they don’t need new laws to rein in frontier AI",
 "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
 "published": "2026-12-16T20:48:54Z",
-"summary": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new…",
+"summary": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass…",
 "source": "TechCrunch"
 },
 {
@@ -108,7 +220,7 @@
 "source": "BleepingComputer"
 },
 {
-"title": "My AI Agents Are Starting to Anticipate My Needs And I’m Scared",
+"title": "My AI Agents Are Starting to Anticipate My Needs, and I’m Scared",
 "url": "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/",
 "published": "2026-12-16T20:45:00Z",
 "summary": "AI agents are becoming scary-smart, extremely capable, and proactive. The race is on to take control of them.",
@@ -619,13 +731,6 @@
 "source": "9to5Mac"
 },
 {
-"title": "Orange Collective has a new playbook for AI-native venture capital",
-"url": "https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/",
-"published": "2026-12-16T15:15:05Z",
-"summary": "Focused on proactive diligence, continuous AI-powered research, and early investments, the firm has now raised a new $56 million fund.",
-"source": "TechCrunch"
-},
-{
 "title": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
 "url": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
 "published": "2026-12-16T15:14:56Z",
@@ -715,13 +820,6 @@
 "published": "2026-12-16T14:10:00Z",
 "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Bots have taken over the internet. The data confirms it. The…",
 "source": "MIT Technology Review"
-},
-{
-"title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
-"url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
-"published": "2026-12-16T14:00:00Z",
-"summary": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
-"source": "TechCrunch"
 },
 {
 "title": "Bots have taken over the internet. The data confirms it",
@@ -1186,13 +1284,6 @@
 "source": "Creative Bloq"
 },
 {
-"title": "Vanta lays off 16% of staff, CEO says company got more sluggish as it grew",
-"url": "https://techcrunch.com/2026/12/15/vanta-lays-off-%16-of-staff-ceo-says-company-got-more-sluggish-as-it-grew/",
-"published": "2026-12-16T06:45:18Z",
-"summary": "Vanta said that as the company doubled headcount, it didn't see the revenue growth it expected.",
-"source": "TechCrunch"
-},
-{
 "title": "Clypy Teams",
 "url": "https://www.producthunt.com/products/clypy",
 "published": "2026-12-16T06:20:19Z",
@@ -1263,10 +1354,10 @@
 "source": "Wired"
 },
 {
-"title": "LG Promo Code: 20% Off for December 2026",
-"url": "https://www.wired.com/story/lg-promo-code/",
+"title": "Nike Promo Codes and Discounts: 30% for December 2026",
+"url": "https://www.wired.com/story/nike-promo-code/",
 "published": "2026-12-16T06:00:00Z",
-"summary": "Save 20% with an LG promo code today, plus up to $1,000 off appliances, 40% off bestselling TVs and monitors.",
+"summary": "Check out our deals for Nike this December 2026, including 15% off select purchases.",
 "source": "Wired"
 },
 {
@@ -1277,10 +1368,10 @@
 "source": "Wired"
 },
 {
-"title": "Nike Promo Codes and Discounts: 30% for December 2026",
-"url": "https://www.wired.com/story/nike-promo-code/",
+"title": "LG Promo Code: 20% Off for December 2026",
+"url": "https://www.wired.com/story/lg-promo-code/",
 "published": "2026-12-16T06:00:00Z",
-"summary": "Check out our deals for Nike this December 2026, including 15% off select purchases.",
+"summary": "Save 20% with an LG promo code today, plus up to $1,000 off appliances, 40% off bestselling TVs and monitors.",
 "source": "Wired"
 },
 {
@@ -1347,13 +1438,6 @@
 "source": "The Register"
 },
 {
-"title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
-"url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
-"published": "2026-12-16T03:42:00Z",
-"summary": "The Muse app will be available only on iOS in India at launch.",
-"source": "TechCrunch"
-},
-{
 "title": "Google makes Gemini's ability to do 'repetitive tasks' on Mac available to free users",
 "url": "https://www.engadget.com/2347493/google-gemini-computer-use-mac-app-free-users/",
 "published": "2026-12-16T03:15:56Z",
@@ -1401,13 +1485,6 @@
 "published": "2026-12-16T01:00:00Z",
 "summary": "This year, the company will showcase peak color performance in a 116-inch display.",
 "source": "Engadget"
-},
-{
-"title": "Three former Sequoia investors raise $335M to make 20 bets on Indian founders",
-"url": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/",
-"published": "2026-12-16T00:30:00Z",
-"summary": "The venture firm aims to back Indian founders with initial checks ranging from $5 million to $30 million.",
-"source": "TechCrunch"
 },
 {
 "title": "OpenAI floats a technique that makes exploits become more effective as they run",
@@ -1473,13 +1550,6 @@
 "source": "9to5Mac"
 },
 {
-"title": "Motorola plans foldable phone launch on January 6 at CES 2027",
-"url": "https://www.engadget.com/2347408/motorola-plans-foldable-phone-launch-on-january-6-at-ces-2027/",
-"published": "2026-12-15T22:36:34Z",
-"summary": "It's clearly aiming to rival the iPhone Duo and Galaxy Fold 8.",
-"source": "Engadget"
-},
-{
 "title": "Critical VMware vCenter auth-bypass bug exploited to hijack SSO directory and steal secrets",
 "url": "https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858",
 "published": "2026-12-15T22:21:04Z",
@@ -1494,13 +1564,6 @@
 "source": "Tom's Hardware"
 },
 {
-"title": "GitHub Copilot models deprecated on December 14, 2026",
-"url": "https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/",
-"published": "2026-12-15T21:59:30Z",
-"summary": "As of December 14, 2026, we have deprecated the following models across most GitHub Copilot experiences, including Copilot Chat, inline edits, ask and agent modes, and code completions. Claude Haiku……",
-"source": "GitHub Changelog"
-},
-{
 "title": "Researcher forfeits bug bounty, publishes iOS sandbox escape zero day",
 "url": "https://www.theregister.com/security/2026/12/15/researcher-forfeits-bug-bounty-publishes-ios-sandbox-escape-zero-day/5316850",
 "published": "2026-12-15T21:58:23Z",
@@ -1508,46 +1571,11 @@
 "source": "The Register"
 },
 {
-"title": "Spotify expands Audiobooks+ with unlimited listening catalog, new plans",
-"url": "https://9to5mac.com/2026/12/15/spotify-expands-audiobooks-with-unlimited-listening-catalog-new-plans/",
-"published": "2026-12-15T21:50:11Z",
-"summary": "After expanding access to audiobooks to 180 markets a few weeks ago, Spotify today announced a series of updates to its Audiobooks+ add-on, including new subscription options and a catalog of 10,000…",
-"source": "9to5Mac"
-},
-{
-"title": "You can now edit your Bluesky posts",
-"url": "https://www.engadget.com/2347301/you-can-now-edit-your-bluesky-posts/",
-"published": "2026-12-15T21:26:22Z",
-"summary": "Images and videos can't be added to or removed from posts, but alt text can be edited.",
-"source": "Engadget"
-},
-{
 "title": "I spy with my little AI",
 "url": "https://www.theregister.com/ai-and-ml/2026/12/15/i-spy-with-my-little-ai/5316838",
 "published": "2026-12-15T21:08:31Z",
 "summary": "Bots are faster and cheaper than private investigators",
 "source": "The Register"
-},
-{
-"title": "You can now doodle your way through Apple’s SF Symbols library",
-"url": "https://9to5mac.com/2026/12/15/you-can-now-doodle-your-way-through-apples-sf-symbols-library/",
-"published": "2026-12-15T20:58:28Z",
-"summary": "While SF Symbols is a great resource for developers, finding the right icon among its nearly 7,500 options can get a bit tricky. With that in mind, Apple has introduced a few fun new ways to search…",
-"source": "9to5Mac"
-},
-{
-"title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
-"url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
-"published": "2026-12-15T20:53:52Z",
-"summary": "Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, reportedly exposing data for 500,000 payment cards. [...]",
-"source": "BleepingComputer"
-},
-{
-"title": "iOS 27.3 gives Apple Notes a powerful new advantage",
-"url": "https://9to5mac.com/2026/12/15/apple-notes-adds-a-powerful-new-advantage-in-ios-27-3/",
-"published": "2026-12-15T20:52:43Z",
-"summary": "There’s no shortage of note-taking apps on the App Store, but Apple Notes has long been my favorite, and in iOS 27.3 it gains a new advantage: extensive app controls via Siri AI. more…",
-"source": "9to5Mac"
 },
 {
 "title": "Superheat touts prototype AI server that creates home hot water by generating inference tokens with two RTX 4090s",
@@ -1562,13 +1590,6 @@
 "published": "2026-12-15T20:01:22Z",
 "summary": "The Hennepin County Attorney’s Office in Minnesota announced charges on Tuesday against Jesus Ochoa, nearly a year after the shooting death of the 37-year-old nurse in Minneapolis.",
 "source": "Wired"
-},
-{
-"title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
-"url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
-"published": "2026-12-15T20:00:03Z",
-"summary": "Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered…",
-"source": "BleepingComputer"
 },
 {
 "title": "NemesIIS worm comes alive, hunts and infects unpatched Microsoft IIS servers",
@@ -1767,13 +1788,6 @@
 "source": "Product Hunt"
 },
 {
-"title": "Data-grabbing grinches target Sainsbury's Christmas food orders",
-"url": "https://www.theregister.com/security/2026/12/15/data-grabbing-grinches-target-sainsburys-christmas-food-orders/5316723",
-"published": "2026-12-15T14:51:57Z",
-"summary": "Customer details may have been exposed, but you'll still get your turkey, says supermarket",
-"source": "The Register"
-},
-{
 "title": "frame-sizing",
 "url": "https://css-tricks.com/almanac/properties/f/frame-sizing/",
 "published": "2026-12-15T14:50:05Z",
@@ -1879,17 +1893,17 @@
 "source": "MIT Technology Review"
 },
 {
-"title": "Huion's new Kamvas 12 (Gen 3) brings pro-level pen tech to a beginner drawing tablet",
-"url": "https://www.creativebloq.com/news/huions-new-kamvas-12-gen-3-brings-pro-level-pen-tech-to-a-beginner-drawing-tablet",
-"published": "2026-12-15T08:00:00Z",
-"summary": "Huion's latest compact pen display gets 16,384 pressure levels, colour-accurate glass and physical dials, making it an interesting first step into digital art.",
-"source": "Creative Bloq"
-},
-{
 "title": "Iconic music festival's anti-AI logo sparks fierce debate",
 "url": "https://www.creativebloq.com/news/historic-music-festivals-anti-ai-logo-sparks-fierce-debate",
 "published": "2026-12-15T08:00:00Z",
 "summary": "Critics mock, but the viral design's already made its point.",
+"source": "Creative Bloq"
+},
+{
+"title": "Huion's new Kamvas 12 (Gen 3) brings pro-level pen tech to a beginner drawing tablet",
+"url": "https://www.creativebloq.com/news/huions-new-kamvas-12-gen-3-brings-pro-level-pen-tech-to-a-beginner-drawing-tablet",
+"published": "2026-12-15T08:00:00Z",
+"summary": "Huion's latest compact pen display gets 16,384 pressure levels, colour-accurate glass and physical dials, making it an interesting first step into digital art.",
 "source": "Creative Bloq"
 },
 {
@@ -2171,20 +2185,6 @@
 "published": "2026-12-14T08:23:57Z",
 "summary": "The agent-to-agent layer for your coding agents Discussion | Link",
 "source": "Product Hunt"
-},
-{
-"title": "How to lose a streak of loyal users",
-"url": "https://uxdesign.cc/how-to-lose-a-streak-of-loyal-users-13c01c2a93e9?source=rss----138adf9c44c---4",
-"published": "2026-12-13T11:18:03Z",
-"summary": "",
-"source": "UX Collective"
-},
-{
-"title": "Every blocker is a tool you haven’t built yet",
-"url": "https://uxdesign.cc/every-blocker-is-a-tool-you-havent-built-yet-b29b12b7e5bb?source=rss----138adf9c44c---4",
-"published": "2026-12-13T00:33:57Z",
-"summary": "",
-"source": "UX Collective"
 }
 ]
 }
