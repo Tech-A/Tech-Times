@@ -1,13 +1,111 @@
 {
-"updated": "2026-12-17T23:49:40.723905Z",
-"count": 325,
+"updated": "2026-12-18T04:41:04.776988Z",
+"count": 322,
 "items": [
+{
+"title": "OpenAI rolls out its first ChatGPT app for Apple Watch with Dots support",
+"url": "https://9to5mac.com/2026/12/17/chatgpt-apple-watch-dots-mac-menu-bar/",
+"published": "2026-12-18T02:58:07Z",
+"summary": "OpenAI is rolling out its first ChatGPT app for Apple Watch. You can now reach your Dot from your watch face or your Mac’s menu bar. more…",
+"source": "9to5Mac"
+},
+{
+"title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+"url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+"published": "2026-12-18T02:01:55Z",
+"summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby…",
+"source": "The Verge"
+},
+{
+"title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+"url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+"published": "2026-12-18T01:32:25Z",
+"summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+"source": "TechCrunch"
+},
+{
+"title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+"url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+"published": "2026-12-18T01:02:00Z",
+"summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+"source": "TechCrunch"
+},
+{
+"title": "How AI Enables Proactive Prevention: Introducing 'Frontier Virtual Patching'",
+"url": "https://www.theregister.com/security/2026/12/18/sponsored-how-ai-enables-proactive-prevention-introducing-frontier-virtual-patching/5317061",
+"published": "2026-12-18T01:00:00Z",
+"summary": "SPONSORED EXPLAINER: Closing the dual exposure window",
+"source": "The Register"
+},
+{
+"title": "From AI compute to AI factory: what it takes to put ASUS AI POD with NVIDIA Vera Rubin NVL72 into production",
+"url": "https://www.theregister.com/ai-and-ml/2026/12/18/sponsored-from-ai-compute-to-ai-factory-what-it-takes-to-put-asus-ai-pod-with-nvidia-vera-rubin-nvl72-into-production/5316457",
+"published": "2026-12-18T01:00:00Z",
+"summary": "SPONSORED FEATURE: Organizations shouldn't have to treat complex whole-rack AI as a series of components, says ASUS. That's what its factory validation and testing is for.",
+"source": "The Register"
+},
+{
+"title": "Corrected VS Code agent counts in Copilot usage metrics",
+"url": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics/",
+"published": "2026-12-18T00:58:37Z",
+"summary": "We fixed a bug in Copilot usage metrics that counted Copilot agent activity in Visual Studio Code twice. Your developers' actual Copilot usage hasn't changed. Only how it's counted has. The post…",
+"source": "GitHub Changelog"
+},
+{
+"title": "GitHub Copilot app versions now available in the usage metrics API",
+"url": "https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga/",
+"published": "2026-12-18T00:46:43Z",
+"summary": "You can now see the latest Copilot app version recorded for each user in per-user Copilot usage metrics reports. The post GitHub Copilot app versions now available in the usage metrics API appeared…",
+"source": "GitHub Changelog"
+},
+{
+"title": "Australia approves a new spaceport way down south with good access to desirable orbits",
+"url": "https://www.theregister.com/offbeat/2026/12/18/australia-approves-a-new-spaceport-way-down-south-with-good-access-to-desirable-orbits/5317566",
+"published": "2026-12-18T00:34:06Z",
+"summary": "Also helpfully close to ‘world’s busiest’ re-entry range",
+"source": "The Register"
+},
+{
+"title": "Bing Wallpaper caught interfering with Chrome default search dialog",
+"url": "https://www.theregister.com/personal-tech/2026/12/18/bing-wallpaper-caught-interfering-with-chrome-default-search-dialog/5317556",
+"published": "2026-12-18T00:30:30Z",
+"summary": "Microsoft appears to have issued a hasty server-side fix to situation that evokes past attempts to alter user preferences",
+"source": "The Register"
+},
+{
+"title": "Google knew schools and parents wouldn't like Gemini being forced on kids, report says",
+"url": "https://www.engadget.com/2350084/google-knew-schools-and-parents-wouldnt-like-gemini-being-forced-on-kids-report-says/",
+"published": "2026-12-18T00:09:49Z",
+"summary": "Parents told the company in 2023 they were worried about the effect AI could have on their kids.",
+"source": "Engadget"
+},
+{
+"title": "Secure hybrid clouds and AI workloads with next-gen software firewalls",
+"url": "https://www.theregister.com/security/2026/12/18/sponsored-secure-hybrid-clouds-and-ai-workloads-with-next-gen-software-firewalls/5317072",
+"published": "2026-12-18T00:01:00Z",
+"summary": "SPONSORED EXPLAINER: More threats, unified protection",
+"source": "The Register"
+},
+{
+"title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
+"url": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
+"published": "2026-12-17T23:52:44Z",
+"summary": "The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate \"last mile deliveries\" by Amazon and other…",
+"source": "The Verge"
+},
 {
 "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
 "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
 "published": "2026-12-17T23:34:10Z",
 "summary": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable. The post How…",
 "source": "GitHub Blog"
+},
+{
+"title": "Cisco inferno: 10.0-rated firewall flaw already under attack",
+"url": "https://www.theregister.com/patches/2026/12/17/cisco-inferno-100-rated-firewall-flaw-already-under-attack/5317544",
+"published": "2026-12-17T23:32:20Z",
+"summary": "CVE-2026-131524 allows attackers to get root and run rampant",
+"source": "The Register"
 },
 {
 "title": "Scout Motors will manufacture an Audi vehicle in the US",
@@ -57,6 +155,13 @@
 "published": "2026-12-17T22:38:11Z",
 "summary": "With 57 premieres across new movies, new shows, and new seasons of returning favorites, Apple TV had one of its busiest years since its launch in 2019. Here’s everything that premiered on the service…",
 "source": "9to5Mac"
+},
+{
+"title": "Inception joins the ARTEX hacking party",
+"url": "https://www.theregister.com/cyber-crime/2026/12/17/inception-joins-the-artex-hacking-party/5317534",
+"published": "2026-12-17T22:28:50Z",
+"summary": "Unit 42 spotted the extortionists using the AI framework to target orgs",
+"source": "The Register"
 },
 {
 "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
@@ -153,7 +258,7 @@
 "title": "OpenAI's GPT-6.3 Astra guesses iPhone PINs from videos of thumb movements",
 "url": "https://www.theregister.com/security/2026/12/17/openais-gpt-63-astra-guesses-iphone-pins-from-videos-of-thumb-movements/5317387",
 "published": "2026-12-17T21:06:00Z",
-"summary": "Thumb movements spill secrets while shredded Epstein documents pieced back together",
+"summary": "Small test hints at shoulder-surfing risks while shredded Epstein documents pieced back together",
 "source": "The Register"
 },
 {
@@ -493,20 +598,6 @@
 "source": "9to5Mac"
 },
 {
-"title": "You can use Claude to dictate text in other apps and websites now",
-"url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
-"published": "2026-12-17T18:12:25Z",
-"summary": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the…",
-"source": "The Verge"
-},
-{
-"title": "Nintendo’s Switch 2 Sports Resort bundle is $50 off for the holidays",
-"url": "https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026",
-"published": "2026-12-17T18:12:00Z",
-"summary": "If you’re looking for last-minute deals on Nintendo games and consoles ahead of the holidays, you’re in luck. Now through December 19th, the Nintendo Switch 2 and Switch Sports Resort Bundle, which…",
-"source": "The Verge"
-},
-{
 "title": "Samsung revealed some techy kitchen appliances ahead of CES",
 "url": "https://www.engadget.com/2349565/samsung-revealed-some-techy-kitchen-appliances-ahead-of-ces/",
 "published": "2026-12-17T18:10:59Z",
@@ -836,25 +927,11 @@
 "source": "9to5Mac"
 },
 {
-"title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
-"url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
-"published": "2026-12-17T15:21:16Z",
-"summary": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
-"source": "TechCrunch"
-},
-{
 "title": "Foxconn fires subsidiary employees for stealing Nvidia B200 GPUs",
 "url": "https://www.tomshardware.com/tech-industry/semiconductors/foxconn-fires-subsidiary-employees-for-stealing-nvidia-b200-gpus-ingrasys-workers-accused-of-lifting-hundreds-of-chips-and-selling-them-in-china",
 "published": "2026-12-17T15:15:00Z",
 "summary": "The theft has been going on for months and even involved employees working directly on the production line.",
 "source": "Tom's Hardware"
-},
-{
-"title": "TikTok fined $2B by EU over harmful impact of its ‘addictive design’",
-"url": "https://techcrunch.com/2026/12/17/tiktok-fined-2b-by-eu-over-harmful-impact-of-its-addictive-design/",
-"published": "2026-12-17T15:14:50Z",
-"summary": "Regulators are demanding changes to features such as infinite scrolling and autoplay, which lead to \"excessive and compulsive use of its service,\" the commission said in its announcement on Thursday.",
-"source": "TechCrunch"
 },
 {
 "title": "Security Bite Podcast: Surveillance pricing, holiday scams, and what your data is worth, with Ironwall’s Ron Zayas (Part 1)",
@@ -1002,13 +1079,6 @@
 "published": "2026-12-17T13:08:05Z",
 "summary": "A vibe-coded prototype 3D engine for the original Nintendo console from the 1980s appears to deliver next-next generation graphics to the ancient platform.",
 "source": "Tom's Hardware"
-},
-{
-"title": "Vision Pro may be dead, but I believe the tech still has a future",
-"url": "https://9to5mac.com/2026/12/17/vision-pro-may-be-dead-but-i-believe-the-tech-still-has-a-future/",
-"published": "2026-12-17T13:07:14Z",
-"summary": "A report yesterday gave a very strong impression that Vision Pro as a product is dead. It appears Apple may have near-ceased manufacturing the device some time ago and is now getting close to running…",
-"source": "9to5Mac"
 },
 {
 "title": "Samsung expands Taylor, Texas site to five fabs in up to $133 billion plan",
@@ -1368,13 +1438,6 @@
 "source": "The Register"
 },
 {
-"title": "US Senate approves ban on cars made by Chinese automakers",
-"url": "https://www.engadget.com/2348861/senate-approves-ban-on-cars-made-by-chinese-automakers/",
-"published": "2026-12-17T03:41:54Z",
-"summary": "The Senate has approved the Connected Vehicle Security Act of 2026, less than a week after the House had voted to pass its version.",
-"source": "Engadget"
-},
-{
 "title": "Hermes Mobile",
 "url": "https://www.producthunt.com/products/hermes-4",
 "published": "2026-12-17T02:43:15Z",
@@ -1515,13 +1578,6 @@
 "source": "Ars Technica"
 },
 {
-"title": "Assign code scanning alerts to agentic autofix via REST API",
-"url": "https://blog.github.com/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api/",
-"published": "2026-12-16T19:42:21Z",
-"summary": "You can now use the GitHub REST API to assign up to 25 GitHub code scanning alerts from the same repository to a single agentic autofix session. This lets you automate the same workflow as selecting……",
-"source": "GitHub Changelog"
-},
-{
 "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
 "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
 "published": "2026-12-16T18:47:34Z",
@@ -1533,13 +1589,6 @@
 "url": "https://www.theregister.com/security/2026/12/16/critical-fortinet-authentication-bypass-flaw-under-attack/5317115",
 "published": "2026-12-16T18:26:52Z",
 "summary": "The vendor disclosed CVE-2026-142383 last week. Six days later, researchers spotted exploitation in the wild",
-"source": "The Register"
-},
-{
-"title": "Nvidia cargo theft bust by Cali cops, $200M-plus in stolen chips recovered",
-"url": "https://www.theregister.com/offbeat/2026/12/16/nvidia-cargo-theft-bust-by-cali-cops-200m-plus-in-stolen-chips-recovered/5317105",
-"published": "2026-12-16T18:08:14Z",
-"summary": "'Sophisticated criminal syndicate' believed to be behind Grand Theft Auto mission real-life plot to steal tractor-trailer loads of AI hardware",
 "source": "The Register"
 },
 {
@@ -1592,20 +1641,6 @@
 "source": "Creative Bloq"
 },
 {
-"title": "MCP Apps in the GitHub Copilot app",
-"url": "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/",
-"published": "2026-12-16T16:50:08Z",
-"summary": "You can now use interactive Model Context Protocol (MCP) Apps in the GitHub Copilot app in public preview. The post MCP Apps in the GitHub Copilot app appeared first on The GitHub Blog .",
-"source": "GitHub Changelog"
-},
-{
-"title": "Democrats want AI datacenters to pay for their power habit",
-"url": "https://www.theregister.com/on-prem/2026/12/16/democrats-want-ai-datacenters-to-pay-for-their-power-habit/5317077",
-"published": "2026-12-16T16:45:00Z",
-"summary": "Sponsors say levy could raise $440B over a decade to support workers and families",
-"source": "The Register"
-},
-{
 "title": "Mailspring 2.0",
 "url": "https://www.producthunt.com/products/mailspring",
 "published": "2026-12-16T16:40:35Z",
@@ -1618,13 +1653,6 @@
 "published": "2026-12-16T16:03:03Z",
 "summary": "Police managed to catch the first Nvidia-filled trailer after tracking its run from Ontario. The second trailer, also full of Nvidia hardware, was uncovered later. Two men have been arrested as part…",
 "source": "Tom's Hardware"
-},
-{
-"title": "Gimlet Labs serves up Nvidia GPUs on Cerebras' dinner-plate-sized chips for super-fast inference",
-"url": "https://www.theregister.com/systems/2026/12/16/gimlet-labs-serves-up-nvidia-gpus-on-cerebras-dinner-plate-sized-chips-for-super-fast-inference/5316845",
-"published": "2026-12-16T16:00:00Z",
-"summary": "Offering promises to squeeze more than 1,600 tok/s from Meta's Muse Spark Open model by making long-time rivals play nice",
-"source": "The Register"
 },
 {
 "title": "Why Ubisoft put one game engine inside another to make Rayman Legends Retold",
@@ -1655,25 +1683,11 @@
 "source": "Ars Technica"
 },
 {
-"title": "Remixable Scrollytelling With Animation Timelines",
-"url": "https://css-tricks.com/scrollytelling-css-animation-timelines/",
-"published": "2026-12-16T15:12:41Z",
-"summary": "A choose-your-own story that's as personal — or technical — as you want. Remixable Scrollytelling With Animation Timelines originally handwritten and published with love on CSS-Tricks . You should…",
-"source": "CSS-Tricks"
-},
-{
 "title": "Github Introduces Agent Host Protocol for Cross-Device AI Agent Sessions",
 "url": "https://www.infoq.com/news/2026/12/github-agent-host-protocol/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
 "published": "2026-12-16T14:56:00Z",
 "summary": "GitHub introduced the open Agent Host Protocol (AHP), enabling AI agent sessions to continue across editors, mobile apps, and cloud environments. It uses URI-identified channels and reducer-based…",
 "source": "InfoQ"
-},
-{
-"title": "Autonomy for the Europeans: ESA given the go for astro launching",
-"url": "https://www.theregister.com/offbeat/2026/12/16/autonomy-for-the-europeans-esa-given-the-go-for-astro-launching/5316972",
-"published": "2026-12-16T14:44:00Z",
-"summary": "European Space Agency clambers into the pilot's seat. Or at least starts thinking about it",
-"source": "The Register"
 },
 {
 "title": "Everyone's pivoting to military space—except this deep space startup",
@@ -1704,13 +1718,6 @@
 "source": "MIT Technology Review"
 },
 {
-"title": "Microsoft extends classic Outlook's life support to at least 2035",
-"url": "https://www.theregister.com/saas/2026/12/16/microsoft-extends-classic-outlooks-life-support-to-at-least-2035/5317008",
-"published": "2026-12-16T14:00:00Z",
-"summary": "Automatic migration shelved as Redmond insists new client enjoys 'strong adoption'",
-"source": "The Register"
-},
-{
 "title": "Adobe’s new 'AI off' button is a welcome response to frustrated users",
 "url": "https://www.creativebloq.com/news/adobes-new-ai-off-button-is-a-welcome-response-to-frustrated-users",
 "published": "2026-12-16T14:00:00Z",
@@ -1732,13 +1739,6 @@
 "source": "MIT Technology Review"
 },
 {
-"title": "NHS board's 5-character password minimum earns it a £103k telling off",
-"url": "https://www.theregister.com/cyber-crime/2026/12/16/nhs-boards-5-character-password-minimum-earns-it-a-103k-telling-off/5317017",
-"published": "2026-12-16T13:15:00Z",
-"summary": "No MFA, poor monitoring, and 4.7TB of data gone proved too much for even the ICO, usually shy about fining public sector orgs",
-"source": "The Register"
-},
-{
 "title": "Making data security an advantage in the AI era",
 "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
 "published": "2026-12-16T13:00:00Z",
@@ -1758,13 +1758,6 @@
 "published": "2026-12-16T12:45:34Z",
 "summary": "Faster multimodal decisions, tied #1 on AA Decision Index Discussion | Link",
 "source": "Product Hunt"
-},
-{
-"title": "UK government clears BT's TalkTalk takeover despite competition alarm bells",
-"url": "https://www.theregister.com/networks/2026/12/16/uk-government-clears-bts-talktalk-takeover-despite-competition-alarm-bells/5316996",
-"published": "2026-12-16T12:33:49Z",
-"summary": "Ministers cite risks to vital services, while watchdog says other buyers offered a realistic alternative",
-"source": "The Register"
 },
 {
 "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
@@ -2068,13 +2061,6 @@
 "source": "Creative Bloq"
 },
 {
-"title": "frame-sizing",
-"url": "https://css-tricks.com/almanac/properties/f/frame-sizing/",
-"published": "2026-12-15T14:50:05Z",
-"summary": "The frame-sizing CSS property makes the horizontal or vertical size of an frame-sizing originally handwritten and published with love on CSS-Tricks . You should really get the newsletter as well.",
-"source": "CSS-Tricks"
-},
-{
 "title": "My top 12 creative gifts under $50 that will deliver before Christmas",
 "url": "https://www.creativebloq.com/deals/my-top-12-creative-gifts-under-usd50-that-will-deliver-before-christmas",
 "published": "2026-12-15T14:22:52Z",
@@ -2227,13 +2213,6 @@
 "published": "2026-12-14T16:00:00Z",
 "summary": "Just days remain until the Marvel blockbuster hits our screens.",
 "source": "Creative Bloq"
-},
-{
-"title": "Clarifying random() Cache",
-"url": "https://css-tricks.com/css-random-cache/",
-"published": "2026-12-14T14:48:55Z",
-"summary": "\"Cache\" is a loaded dev term and we have to put on a different mental hat to unpack what it means in the context of randomly-returned values in CSS, as opposed to say, serving a cached stylesheet.…",
-"source": "CSS-Tricks"
 },
 {
 "title": "Everything that hasn’t changed",
