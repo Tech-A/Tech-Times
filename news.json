@@ -1,13 +1,279 @@
 {
-"updated": "2026-12-18T04:41:04.776988Z",
-"count": 322,
+"updated": "2026-12-18T11:00:07.373827Z",
+"count": 329,
 "items": [
+{
+"title": "Best Electric Bikes (2026): Commuting, Cargo Bikes, Mountain Biking",
+"url": "https://www.wired.com/gallery/best-electric-bikes/",
+"published": "2026-12-18T10:43:00Z",
+"summary": "I tested the best electric bikes in every category, from commuters and mountain bikes to foldables and cruisers.",
+"source": "Wired"
+},
+{
+"title": "You Can Be a Polyamorous AI Researcher With a Top-Secret Clearance, Experts Say",
+"url": "https://www.wired.com/story/you-can-be-a-polyamorous-ai-researcher-with-a-top-secret-clearance-experts-say/",
+"published": "2026-12-18T10:30:00Z",
+"summary": "As Long as You’re Honest About Your Polycule and Don’t Care if Your Mom Finds Out",
+"source": "Wired"
+},
+{
+"title": "Deloitte data breach exposed info of nearly 390,000 employees",
+"url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+"published": "2026-12-18T10:20:40Z",
+"summary": "Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack. [...]",
+"source": "BleepingComputer"
+},
+{
+"title": "When changing a Windows network setting could set your laptop on fire",
+"url": "https://www.theregister.com/offbeat/2026/12/18/when-changing-a-windows-network-setting-could-set-your-laptop-on-fire/5317284",
+"published": "2026-12-18T10:15:00Z",
+"summary": "One developer needed ten computers to fix a bug with a hardware body count",
+"source": "The Register"
+},
+{
+"title": "A Fusion Company Put Its Power Plant Design Through Peer Review",
+"url": "https://www.wired.com/story/fusion-startup-xcimer-energy-uses-lasers-to-create-power/",
+"published": "2026-12-18T10:00:00Z",
+"summary": "Xcimer Energy plans to use lasers and molten salt to generate power. Unusually, it’s releasing peer-reviewed papers detailing the science behind its first proposed power plant.",
+"source": "Wired"
+},
+{
+"title": "Why people aren’t always onboard with longevity research",
+"url": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/",
+"published": "2026-12-18T10:00:00Z",
+"summary": "Picture the scene: A woman becomes acutely aware of the toll that aging is taking on her body. She’s losing work because of it. She wants to find a way to slow or potentially reverse some of the…",
+"source": "MIT Technology Review"
+},
+{
+"title": "The shocking methane math of the data center development boom",
+"url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
+"published": "2026-12-18T10:00:00Z",
+"summary": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that could substantially boost emissions of methane, a powerful greenhouse gas.…",
+"source": "MIT Technology Review"
+},
+{
+"title": "Where to stream every first-round game of the 2026 College Football Playoff",
+"url": "https://www.engadget.com/2350220/where-to-stream-2026-college-football-playoff-game-first-round/",
+"published": "2026-12-18T10:00:00Z",
+"summary": "You can stream all the games for the first round of College Football Playoff. Here's how.",
+"source": "Engadget"
+},
+{
+"title": "Grafana Cloud Agent Observability Reaches GA",
+"url": "https://www.infoq.com/news/2026/12/grafana-ai-agent-observability/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+"published": "2026-12-18T10:00:00Z",
+"summary": "Grafana Labs has made Agent Observability generally available in Grafana Cloud. The service monitors and evaluates AI agents. It also provides guards and pre-release experiments. It accepts spans…",
+"source": "InfoQ"
+},
+{
+"title": "5 games from The Game Awards 2026 that I want to play more of",
+"url": "https://www.creativebloq.com/news/5-games-from-the-game-awards-2026-that-i-want-to-play-more-of",
+"published": "2026-12-18T10:00:00Z",
+"summary": "From a new racing game by former Forza Horizon developers to a long-lost RPG finally returning, these are the games I'm most excited to play in 2027.",
+"source": "Creative Bloq"
+},
+{
+"title": "Blue Badge holders' personal details exposed in parking supplier breach",
+"url": "https://www.theregister.com/security/2026/12/18/blue-badge-holders-personal-details-exposed-in-parking-supplier-breach/5317266",
+"published": "2026-12-18T09:30:00Z",
+"summary": "APCOA warns customers addresses, vehicle registrations, and transaction histories affected, but payment data untouched",
+"source": "The Register"
+},
+{
+"title": "Huion’s Christmas sale cuts up to £600 off its best drawing tablets",
+"url": "https://www.creativebloq.com/deals/huions-christmas-sale-cuts-up-to-gbp600-off-its-best-drawing-tablets",
+"published": "2026-12-18T09:30:00Z",
+"summary": "The six best UK deals on Huion, from a £209 starter display to a 27-inch tablet with £600 off.",
+"source": "Creative Bloq"
+},
+{
+"title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+"url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+"published": "2026-12-18T09:16:32Z",
+"summary": "SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday. [...]",
+"source": "BleepingComputer"
+},
+{
+"title": "ChatGPT on the Apple Watch gives you access to OpenAI's Dots personal agents",
+"url": "https://www.engadget.com/2350205/chatgpt-apple-watch-openai-dots-personal-agents/",
+"published": "2026-12-18T09:02:13Z",
+"summary": "OpenAI has rolled out ChatGPT for the Apple Watch, which brings Dots to your wrist.",
+"source": "Engadget"
+},
+{
+"title": "Article: How Large JSON Payloads and Async Fan-Out Created GC Spikes During Performance Testing",
+"url": "https://www.infoq.com/articles/large-json-payloads-async-fan-out-gc-spikes/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+"published": "2026-12-18T09:00:00Z",
+"summary": "During a migration from WebSphere on Java 8 to Tomcat on OpenShift, sustained load testing revealed garbage collection pauses of about 500 ms and erratic p99 response times. The authors trace the…",
+"source": "InfoQ"
+},
+{
+"title": "Grafana's Notebooks Put Investigation Evidence in One Document",
+"url": "https://www.infoq.com/news/2026/12/grafana-notebooks/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+"published": "2026-12-18T09:00:00Z",
+"summary": "Grafana Labs has released Notebooks, a feature that brings charts, queries and written findings together in a single shareable document. It is intended to deal with the frequent scenario where…",
+"source": "InfoQ"
+},
+{
+"title": "Podcast: Clear, Relevant, Actionable: Practical Tips For Technical Communicators",
+"url": "https://www.infoq.com/podcasts/why-technical-people-struggle-communicate/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+"published": "2026-12-18T09:00:00Z",
+"summary": "In this podcast, Shane Hastie, Lead Editor for Culture & Methods, spoke to Neil Thompson about what his research across hundreds of Teach the Geek Podcast interviews reveals about why technical…",
+"source": "InfoQ"
+},
+{
+"title": "What agentic AI actually means for creatives",
+"url": "https://www.creativebloq.com/features/what-agentic-ai-actually-means-for-creatives",
+"published": "2026-12-18T09:00:00Z",
+"summary": "AI agents can save you time, but is there a creative trade off?",
+"source": "Creative Bloq"
+},
+{
+"title": "How to lose a streak of loyal users",
+"url": "https://uxdesign.cc/how-to-lose-a-streak-of-loyal-users-13c01c2a93e9",
+"published": "2026-12-18T08:36:26Z",
+"summary": "What Duolingo reveals about the seductive promise of doing more with AI.",
+"source": "Sidebar"
+},
+{
+"title": "26 lists that explain 2026",
+"url": "https://www.nytimes.com/interactive/2026/12/17/opinion/list-of-lists.html?unlocked_article_code=1.YlE.NtPm.QfmLUZ4Uu_BK&smid=url-share",
+"published": "2026-12-18T08:35:45Z",
+"summary": "NYTimes has gathered columnists, contributors and friends to give them their own takes on the year in list form.",
+"source": "Sidebar"
+},
+{
+"title": "Yesterpedia",
+"url": "https://yesterpedia.puntofisso.net/",
+"published": "2026-12-18T08:34:30Z",
+"summary": "A daily puzzle: what were yesterday’s most-read articles on English Wikipedia? Pick the top five, in order.",
+"source": "Sidebar"
+},
+{
+"title": "Nospeaker",
+"url": "https://github.com/os6/nospeaker",
+"published": "2026-12-18T08:31:18Z",
+"summary": "Make your macbook’s trackpad talk using its haptic motor.",
+"source": "Sidebar"
+},
+{
+"title": "Does accessibility reduce the cost of AI?",
+"url": "https://karlgroves.com/does-accessibility-reduce-the-cost-of-ai/",
+"published": "2026-12-18T08:30:08Z",
+"summary": "Accessibility as a cost saving for AI sounds like a win. The numbers behind the claim tell a shakier story.",
+"source": "Sidebar"
+},
+{
+"title": "'Twas the night before Christmas and the angry client couldn't identify an Ethernet cable",
+"url": "https://www.theregister.com/networks/2026/12/18/twas-the-night-before-christmas-and-the-angry-client-couldnt-identify-an-ethernet-cable/5316864",
+"published": "2026-12-18T08:30:00Z",
+"summary": "Support chap missed team drinks and made sure the client got a dose of humbug",
+"source": "The Register"
+},
+{
+"title": "1Password links November security breach to fake job interview",
+"url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+"published": "2026-12-18T08:13:51Z",
+"summary": "1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job interview. [...]",
+"source": "BleepingComputer"
+},
+{
+"title": "Inside the artist's sketchbook: Matteo Piana reveals his black-and-white drawings",
+"url": "https://www.creativebloq.com/features/inside-the-artists-sketchbook-matteo-piana-reveals-his-black-and-white-drawings",
+"published": "2026-12-18T08:00:00Z",
+"summary": "The Italian artist aims to truly understand his subject before depicting them on paper.",
+"source": "Creative Bloq"
+},
+{
+"title": "Lawsuit accuses Grok of encouraging gambling and giving suicide instructions",
+"url": "https://www.engadget.com/2350161/lawsuit-accuses-grok-encouraging-gambling-giving-suicide-instructions/",
+"published": "2026-12-18T07:09:56Z",
+"summary": "The family of a man who died by suicide alleges that Grok encouraged him to place sports bets and gave him step-by-step instructions on how to kill himself.",
+"source": "Engadget"
+},
+{
+"title": "Three critical VMware vulns allow attackers to execute code on the host",
+"url": "https://www.theregister.com/virtualization/2026/12/18/three-critical-vmware-vulns-allow-attackers-to-execute-code-on-the-host/5317592",
+"published": "2026-12-18T06:11:16Z",
+"summary": "One’s a VM escape made possibly by a virtual SVGA device",
+"source": "The Register"
+},
+{
+"title": "Block is fined nearly $1 billion for allowing Cash App to become 'a fast lane for dirty money'",
+"url": "https://www.engadget.com/2350156/block-fined-1-billion-cash-app-fast-lane-for-dirty-money/",
+"published": "2026-12-18T06:11:10Z",
+"summary": "The Justice Department has charged Block for allowing bad actors to use Cash App for suspicious or criminal transactions worth billions of dollars.",
+"source": "Engadget"
+},
+{
+"title": "TinySearch",
+"url": "https://www.producthunt.com/products/tinysearch",
+"published": "2026-12-18T05:44:34Z",
+"summary": "Web search API built for agents Discussion | Link",
+"source": "Product Hunt"
+},
+{
+"title": "Micron says memory prices will keep rising, DRAM supply will get worse, and it’s sold next year’s HBM already",
+"url": "https://www.theregister.com/systems/2026/12/18/micron-says-memory-prices-will-keep-rising-dram-supply-will-get-worse-and-its-sold-next-years-hbm-already/5317583",
+"published": "2026-12-18T05:24:13Z",
+"summary": "No wonder revenue grew 366 percent and margins were vast",
+"source": "The Register"
+},
+{
+"title": "Spitball",
+"url": "https://www.producthunt.com/products/spitball",
+"published": "2026-12-18T05:07:35Z",
+"summary": "Turn team brainstorms into working prototypes Discussion | Link",
+"source": "Product Hunt"
+},
+{
+"title": "Vaultite",
+"url": "https://www.producthunt.com/products/vaultite",
+"published": "2026-12-18T04:39:52Z",
+"summary": "In knowledge base that you and all your AIs write together Discussion | Link",
+"source": "Product Hunt"
+},
+{
+"title": "Ichi Go",
+"url": "https://www.producthunt.com/products/ichi-go",
+"published": "2026-12-18T04:14:56Z",
+"summary": "From a prompt to a 3D house and permit plans Discussion | Link",
+"source": "Product Hunt"
+},
+{
+"title": "Radiq",
+"url": "https://www.producthunt.com/products/radiq",
+"published": "2026-12-18T04:11:10Z",
+"summary": "Radiq spots the work you repeat and builds the automation Discussion | Link",
+"source": "Product Hunt"
+},
+{
+"title": "FindMeProfit",
+"url": "https://www.producthunt.com/products/findmeprofit",
+"published": "2026-12-18T03:03:11Z",
+"summary": "Your second set of eyes at every garage sale. Discussion | Link",
+"source": "Product Hunt"
+},
 {
 "title": "OpenAI rolls out its first ChatGPT app for Apple Watch with Dots support",
 "url": "https://9to5mac.com/2026/12/17/chatgpt-apple-watch-dots-mac-menu-bar/",
 "published": "2026-12-18T02:58:07Z",
 "summary": "OpenAI is rolling out its first ChatGPT app for Apple Watch. You can now reach your Dot from your watch face or your Mac’s menu bar. more…",
 "source": "9to5Mac"
+},
+{
+"title": "Drift: One Life",
+"url": "https://www.producthunt.com/products/drift-one-life",
+"published": "2026-12-18T02:41:46Z",
+"summary": "Play a whole life from inside the human body Discussion | Link",
+"source": "Product Hunt"
+},
+{
+"title": "Revolte 2.0",
+"url": "https://www.producthunt.com/products/revolte",
+"published": "2026-12-18T02:10:14Z",
+"summary": "Your always-on software factory. You approve what ships. Discussion | Link",
+"source": "Product Hunt"
 },
 {
 "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
@@ -22,6 +288,13 @@
 "published": "2026-12-18T01:32:25Z",
 "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
 "source": "TechCrunch"
+},
+{
+"title": "Suzu Transcribe",
+"url": "https://www.producthunt.com/products/suzu-transcribe",
+"published": "2026-12-18T01:10:03Z",
+"summary": "Turn a song into sheet music for every instrument Discussion | Link",
+"source": "Product Hunt"
 },
 {
 "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
@@ -92,6 +365,13 @@
 "published": "2026-12-17T23:52:44Z",
 "summary": "The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate \"last mile deliveries\" by Amazon and other…",
 "source": "The Verge"
+},
+{
+"title": "Neural Canvas",
+"url": "https://www.producthunt.com/products/neural-canvas-3",
+"published": "2026-12-17T23:41:09Z",
+"summary": "AI draws as it talks. You change what happens next. Discussion | Link",
+"source": "Product Hunt"
 },
 {
 "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
@@ -297,6 +577,13 @@
 "source": "TechCrunch"
 },
 {
+"title": "Yakatale",
+"url": "https://www.producthunt.com/products/yakatale",
+"published": "2026-12-17T20:56:12Z",
+"summary": "Build-A-Bear for your kid's Yoto card icons Discussion | Link",
+"source": "Product Hunt"
+},
+{
 "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
 "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
 "published": "2026-12-17T20:52:29Z",
@@ -479,6 +766,13 @@
 "source": "9to5Mac"
 },
 {
+"title": "Snap by Brila",
+"url": "https://www.producthunt.com/products/snap-by-brila",
+"published": "2026-12-17T19:11:12Z",
+"summary": "Build a website from a single video of your business Discussion | Link",
+"source": "Product Hunt"
+},
+{
 "title": "Anthropic adds live translation and more voice controls to its AI chatbot",
 "url": "https://www.engadget.com/2349667/anthropic-adds-live-translation-and-more-voice-controls-to-its-ai-chatbot/",
 "published": "2026-12-17T19:05:41Z",
@@ -561,6 +855,13 @@
 "published": "2026-12-17T18:32:39Z",
 "summary": "Apple has released the first iOS 27.4 public beta for iPhone. The update adds a new way to search Google from Safari and lets more iPhone users customize how Siri AI sounds. more…",
 "source": "9to5Mac"
+},
+{
+"title": "NanoCorp",
+"url": "https://www.producthunt.com/products/nanocorp",
+"published": "2026-12-17T18:31:26Z",
+"summary": "AI agents that build, launch and run your online business Discussion | Link",
+"source": "Product Hunt"
 },
 {
 "title": "Longevity seekers are usually the bad guys. One couple wants to flip the script.",
@@ -654,6 +955,13 @@
 "source": "Ars Technica"
 },
 {
+"title": "Termexo Server",
+"url": "https://www.producthunt.com/products/termexo",
+"published": "2026-12-17T17:48:13Z",
+"summary": "Phone terminal for agents on servers that can't reach npm Discussion | Link",
+"source": "Product Hunt"
+},
+{
 "title": "Customize GitHub Copilot in the cloud with dotfiles",
 "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/",
 "published": "2026-12-17T17:45:23Z",
@@ -724,7 +1032,7 @@
 "source": "TechCrunch"
 },
 {
-"title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+"title": "Pocket says it has sold 600K devices as it preps to launch an agent for work automation",
 "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
 "published": "2026-12-17T17:00:00Z",
 "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
@@ -857,6 +1165,13 @@
 "source": "9to5Mac"
 },
 {
+"title": "Raycast Agents",
+"url": "https://www.producthunt.com/products/raycast",
+"published": "2026-12-17T16:01:56Z",
+"summary": "A Mac app to code and get work done with AI agents Discussion | Link",
+"source": "Product Hunt"
+},
+{
 "title": "Marathon Fusion wants to build a gold-spewing power plant, but first it plans to treat cancer",
 "url": "https://techcrunch.com/2026/12/17/marathon-fusion-wants-to-build-a-gold-spewing-power-plant-but-first-it-plans-to-treat-cancer/",
 "published": "2026-12-17T16:00:00Z",
@@ -976,6 +1291,13 @@
 "source": "BleepingComputer"
 },
 {
+"title": "ulpaso",
+"url": "https://www.producthunt.com/products/ulpaso-2",
+"published": "2026-12-17T14:27:12Z",
+"summary": "Make a song with AI and edit it track by track Discussion | Link",
+"source": "Product Hunt"
+},
+{
 "title": "Happy New Year! Exchange Online to start blocking SMTP Basic Auth in January",
 "url": "https://www.theregister.com/saas/2026/12/17/happy-new-year-exchange-online-to-start-blocking-smtp-basic-auth-in-january/5317272",
 "published": "2026-12-17T14:20:00Z",
@@ -1002,6 +1324,13 @@
 "published": "2026-12-17T14:00:00Z",
 "summary": "If you use dark mode on your iPhone, you’d be forgiven for thinking Amazon, Facebook, and LinkedIn don’t support it. It turns out each has support, but the toggle is hidden. more…",
 "source": "9to5Mac"
+},
+{
+"title": "Inflow AI",
+"url": "https://www.producthunt.com/products/meridian-16",
+"published": "2026-12-17T13:48:13Z",
+"summary": "Bring AI to every text field for context aware output Discussion | Link",
+"source": "Product Hunt"
 },
 {
 "title": "$80 medical imaging GPU converted into a gaming card with 8GB of VRAM, runs Fortnite at 75 FPS",
@@ -1102,32 +1431,11 @@
 "source": "Engadget"
 },
 {
-"title": "What to expect at CES 2027",
-"url": "https://www.engadget.com/2348055/what-to-expect-at-ces-2027/",
-"published": "2026-12-17T13:00:00Z",
-"summary": "Expect to see more AI hardware, huge TVs and a few robots in Las Vegas.",
-"source": "Engadget"
-},
-{
-"title": "TikTok fined $2 billion by the EU over its 'addictive design'",
-"url": "https://www.engadget.com/2349011/tiktok-fined-2-billion-by-the-eu-for-its-addictive-design/",
-"published": "2026-12-17T12:45:19Z",
-"summary": "The EU has fined TikTok $2 billion for its addictive design.",
-"source": "Engadget"
-},
-{
 "title": "Chinese state media claims Trump is open to expanding chip exports",
 "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinese-state-media-claims-trump-is-open-to-expanding-chip-exports-no-u-s-confirmation-or-policy-changes-yet",
 "published": "2026-12-17T12:40:00Z",
 "summary": "Washington and Beijing reportedly agreed to 'cooperate' in the semiconductor sector, according to a report from China, but the details remain unclear.",
 "source": "Tom's Hardware"
-},
-{
-"title": "VPN provider Windscribe is moving out of Canada after surveillance law passes",
-"url": "https://www.engadget.com/2349007/vpn-provider-windscribe-is-moving-out-of-canada-after-surveillance-law-passes/",
-"published": "2026-12-17T12:34:21Z",
-"summary": "Windscribe, a no-logs VPN provider, is not willing to risk the Canadian government forcing it to collect user metadata.",
-"source": "Engadget"
 },
 {
 "title": "MySQL database dump left online for anyone to download",
@@ -1256,13 +1564,6 @@
 "source": "The Register"
 },
 {
-"title": "Shadow library search engine Anna's Archive goes offline after an apparent enforcement action",
-"url": "https://www.engadget.com/2348992/shadow-library-search-engine-annas-archive-goes-offline-after-an-apparent-enforcement-action/",
-"published": "2026-12-17T11:07:39Z",
-"summary": "Anna's Archive ran afoul of rights holders after distributing copyrighted works.",
-"source": "Engadget"
-},
-{
 "title": "‘Dune: Part Three’ Is Fan Fiction. And That’s a Good Thing",
 "url": "https://www.wired.com/story/dune-part-three-is-fan-fiction-and-thats-a-good-thing/",
 "published": "2026-12-17T11:00:00Z",
@@ -1333,6 +1634,13 @@
 "source": "InfoQ"
 },
 {
+"title": "Murshid Browser",
+"url": "https://www.producthunt.com/products/murshid-browser",
+"published": "2026-12-17T08:47:04Z",
+"summary": "An open-source Arc alternative with WebBrain AI in ⌘T Discussion | Link",
+"source": "Product Hunt"
+},
+{
 "title": "You can have power over AI’s presence in your life",
 "url": "https://www.anildash.com/2026/12/15/power-over-ai-in-your-life/",
 "published": "2026-12-17T08:26:05Z",
@@ -1382,10 +1690,10 @@
 "source": "Creative Bloq"
 },
 {
-"title": "Gemini Live 1 & Gemini Live Duplex 1",
-"url": "https://www.producthunt.com/products/google",
-"published": "2026-12-17T07:15:33Z",
-"summary": "Real-time AI that sees, listens and speaks simultaneously Discussion | Link",
+"title": "OpenQodex",
+"url": "https://www.producthunt.com/products/openqodex",
+"published": "2026-12-17T07:37:07Z",
+"summary": "Open source AI code review with your own AI subscription Discussion | Link",
 "source": "Product Hunt"
 },
 {
@@ -1424,25 +1732,11 @@
 "source": "Wired"
 },
 {
-"title": "Search Everything by Context.dev",
-"url": "https://www.producthunt.com/products/context-dev",
-"published": "2026-12-17T05:10:39Z",
-"summary": "One API for web, papers, news, people, and companies Discussion | Link",
-"source": "Product Hunt"
-},
-{
 "title": "Redis recovering after attackers creamed creds, boosted backups",
 "url": "https://www.theregister.com/security/2026/12/17/redis-recovering-after-attackers-creamed-creds-boosted-backups/5317186",
 "published": "2026-12-17T03:56:04Z",
 "summary": "Database outfit confident this didn’t escalate to a supply chain attack",
 "source": "The Register"
-},
-{
-"title": "Hermes Mobile",
-"url": "https://www.producthunt.com/products/hermes-4",
-"published": "2026-12-17T02:43:15Z",
-"summary": "The official Hermes Agent app for iOS and Android Discussion | Link",
-"source": "Product Hunt"
 },
 {
 "title": "US Justice Department confirms cyberattack amid AI hacking wave",
@@ -1452,32 +1746,11 @@
 "source": "BleepingComputer"
 },
 {
-"title": "Metergraph Fine Tuned Models",
-"url": "https://www.producthunt.com/products/metergraph",
-"published": "2026-12-17T01:31:27Z",
-"summary": "Fine-tune open-weight models on your production traces Discussion | Link",
-"source": "Product Hunt"
-},
-{
 "title": "GitHub Copilot is now generally available in Xcode",
 "url": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/",
 "published": "2026-12-17T01:09:56Z",
 "summary": "With Xcode 27.3, you can use GitHub Copilot directly in Xcode's built-in coding assistant without installing a beta version of Xcode. This integration brings Copilot's agentic coding capabilities…",
 "source": "GitHub Changelog"
-},
-{
-"title": "Google Maps Driving Simulator",
-"url": "https://www.producthunt.com/products/google-maps-driving-simulator",
-"published": "2026-12-17T01:04:35Z",
-"summary": "Drive cars and trains anywhere on Earth in your browser Discussion | Link",
-"source": "Product Hunt"
-},
-{
-"title": "HPE displaces VMware at Japanese managed cloud provider iNet",
-"url": "https://www.theregister.com/virtualization/2026/12/17/hpe-displaces-vmware-at-japanese-managed-cloud-provider-inet/5317171",
-"published": "2026-12-17T00:29:16Z",
-"summary": "After cost increases hurt margins, move brings 'a sustainable cloud service infrastructure'",
-"source": "The Register"
 },
 {
 "title": "Keeping a conversation honest",
@@ -1494,20 +1767,6 @@
 "source": "UX Collective"
 },
 {
-"title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
-"url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
-"published": "2026-12-16T22:32:21Z",
-"summary": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]",
-"source": "BleepingComputer"
-},
-{
-"title": "AI's leading labs are acting unsafely, 4 state AGs say in group lawsuit",
-"url": "https://www.theregister.com/legal/2026/12/16/ais-leading-labs-are-acting-unsafely-4-state-ags-say-in-group-lawsuit/5317165",
-"published": "2026-12-16T22:06:52Z",
-"summary": "If OpenAI, Anthropic, and others can't manage 'high-risk AI' themselves, perhaps a court can make them",
-"source": "The Register"
-},
-{
 "title": "GitHub CLI: Expiring tokens by default for new sign-ins",
 "url": "https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga/",
 "published": "2026-12-16T21:58:26Z",
@@ -1515,11 +1774,11 @@
 "source": "GitHub Changelog"
 },
 {
-"title": "Hostelworld data breach exposes guest bookings, contact details",
-"url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
-"published": "2026-12-16T21:37:40Z",
-"summary": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]",
-"source": "BleepingComputer"
+"title": "Infinomni",
+"url": "https://www.producthunt.com/products/infinomni",
+"published": "2026-12-16T21:56:57Z",
+"summary": "Build and edit 3D simulations for robots in real time Discussion | Link",
+"source": "Product Hunt"
 },
 {
 "title": "Enterprise teams now support up to 15,000 members",
@@ -1527,27 +1786,6 @@
 "published": "2026-12-16T21:24:56Z",
 "summary": "You can now manage access and assign GitHub Copilot seats to larger groups without splitting them across multiple enterprise teams. On GitHub Enterprise Cloud, the default limit has tripled from…",
 "source": "GitHub Changelog"
-},
-{
-"title": "Merry Chipmas — TSMC, Samsung, Micron cap off banner year with massive US investments",
-"url": "https://www.theregister.com/public-sector/2026/12/16/merry-chipmas-tsmc-samsung-micron-cap-off-banner-year-with-massive-us-investments/5317155",
-"published": "2026-12-16T21:21:28Z",
-"summary": "Chipmakers earmark nearly $100B for new fab capacity",
-"source": "The Register"
-},
-{
-"title": "Undertext promises to record whether work came from humans or bots",
-"url": "https://www.theregister.com/ai-and-ml/2026/12/16/undertext-promises-to-record-whether-work-came-from-humans-or-bots/5317146",
-"published": "2026-12-16T21:03:34Z",
-"summary": "Instead of detecting AI, we could document human work",
-"source": "The Register"
-},
-{
-"title": "Resy dining reservation service taken offline after security incident",
-"url": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
-"published": "2026-12-16T20:46:03Z",
-"summary": "Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours on Wednesday. [...]",
-"source": "BleepingComputer"
 },
 {
 "title": "My AI Agents Are Starting to Anticipate My Needs, and I’m Scared",
@@ -1585,20 +1823,6 @@
 "source": "Ars Technica"
 },
 {
-"title": "Critical Fortinet authentication bypass flaw under attack",
-"url": "https://www.theregister.com/security/2026/12/16/critical-fortinet-authentication-bypass-flaw-under-attack/5317115",
-"published": "2026-12-16T18:26:52Z",
-"summary": "The vendor disclosed CVE-2026-142383 last week. Six days later, researchers spotted exploitation in the wild",
-"source": "The Register"
-},
-{
-"title": "Caramel-2",
-"url": "https://www.producthunt.com/products/caramel-2-3",
-"published": "2026-12-16T17:50:12Z",
-"summary": "A free, open source voice model that sounds very human Discussion | Link",
-"source": "Product Hunt"
-},
-{
 "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
 "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
 "published": "2026-12-16T17:49:10Z",
@@ -1627,25 +1851,11 @@
 "source": "Tom's Hardware"
 },
 {
-"title": "InferCloud",
-"url": "https://www.producthunt.com/products/infercloud",
-"published": "2026-12-16T17:16:09Z",
-"summary": "Provisioning and connecting local AI inference Discussion | Link",
-"source": "Product Hunt"
-},
-{
 "title": "18 affordable gift ideas for designers that can still arrive for Christmas",
 "url": "https://www.creativebloq.com/deals/18-affordable-gift-ideas-for-designers-that-can-still-arrive-for-christmas",
 "published": "2026-12-16T17:00:52Z",
 "summary": "Gifts for a designer don’t have to mean breaking the bank.",
 "source": "Creative Bloq"
-},
-{
-"title": "Mailspring 2.0",
-"url": "https://www.producthunt.com/products/mailspring",
-"published": "2026-12-16T16:40:35Z",
-"summary": "An email client you can reshape with a sentence Discussion | Link",
-"source": "Product Hunt"
 },
 {
 "title": "Two stolen trailers containing $200 million in Nvidia chips recovered in California; police say investigation is ongoing",
@@ -1669,18 +1879,18 @@
 "source": "InfoQ"
 },
 {
-"title": "ZPLAYER",
-"url": "https://www.producthunt.com/products/zplayer",
-"published": "2026-12-16T15:28:29Z",
-"summary": "Zune HD-inspired Spotify player for Windows, Android and TV Discussion | Link",
-"source": "Product Hunt"
-},
-{
 "title": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
 "url": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
 "published": "2026-12-16T15:14:56Z",
 "summary": "US president offered to export more semiconductors despite scrutiny over Nvidia scandal.",
 "source": "Ars Technica"
+},
+{
+"title": "Remixable Scrollytelling With Animation Timelines",
+"url": "https://css-tricks.com/scrollytelling-css-animation-timelines/",
+"published": "2026-12-16T15:12:41Z",
+"summary": "A choose-your-own story that's as personal — or technical — as you want. Remixable Scrollytelling With Animation Timelines originally handwritten and published with love on CSS-Tricks . You should…",
+"source": "CSS-Tricks"
 },
 {
 "title": "Github Introduces Agent Host Protocol for Cross-Device AI Agent Sessions",
@@ -1695,13 +1905,6 @@
 "published": "2026-12-16T14:43:16Z",
 "summary": "Can one build a profitable space company whose primary purpose is space exploration?",
 "source": "Ars Technica"
-},
-{
-"title": "Clueso AI",
-"url": "https://www.producthunt.com/products/clueso",
-"published": "2026-12-16T14:23:43Z",
-"summary": "Edit any video by chatting Discussion | Link",
-"source": "Product Hunt"
 },
 {
 "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
@@ -1739,6 +1942,13 @@
 "source": "MIT Technology Review"
 },
 {
+"title": "Gesit",
+"url": "https://www.producthunt.com/products/gesit",
+"published": "2026-12-16T13:17:06Z",
+"summary": "Hands, eyes and ears for any AI app, and for accessibility Discussion | Link",
+"source": "Product Hunt"
+},
+{
 "title": "Making data security an advantage in the AI era",
 "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
 "published": "2026-12-16T13:00:00Z",
@@ -1753,10 +1963,10 @@
 "source": "Creative Bloq"
 },
 {
-"title": "Gemini Decision 2",
-"url": "https://www.producthunt.com/products/gemini-6",
-"published": "2026-12-16T12:45:34Z",
-"summary": "Faster multimodal decisions, tied #1 on AA Decision Index Discussion | Link",
+"title": "FeatureTape",
+"url": "https://www.producthunt.com/products/featuretape",
+"published": "2026-12-16T12:24:34Z",
+"summary": "AI records your real app, edits videos and schedules posts Discussion | Link",
 "source": "Product Hunt"
 },
 {
@@ -1809,13 +2019,6 @@
 "source": "Wired"
 },
 {
-"title": "The Best Smart Bird Feeders for Backyard Birding (2026)",
-"url": "https://www.wired.com/story/best-smart-bird-feeders/",
-"published": "2026-12-16T11:00:00Z",
-"summary": "These devices come with cameras and connected apps to let you see and learn about the birds in your neighborhood.",
-"source": "Wired"
-},
-{
 "title": "Presentation: Reliable Retrieval for Production AI Systems",
 "url": "https://www.infoq.com/presentations/production-rag-retrieval-architecture-evals/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
 "published": "2026-12-16T11:00:00Z",
@@ -1823,46 +2026,11 @@
 "source": "InfoQ"
 },
 {
-"title": "Best Laptop Deals (2026): 5 Winners I’ve Tested Myself",
-"url": "https://www.wired.com/story/best-laptop-deals-december-2026/",
-"published": "2026-12-16T10:45:00Z",
-"summary": "Whether it’s a MacBook or budget Windows device, these laptop deals take hundreds off the retail price.",
-"source": "Wired"
-},
-{
-"title": "The Extreme Right Has a Plan to Take Over the GOP—and It Starts With This Guy",
-"url": "https://www.wired.com/story/the-extreme-right-has-a-plan-to-take-over-the-gop-and-it-starts-with-this-guy/",
-"published": "2026-12-16T10:30:00Z",
-"summary": "John McEntee, a former Trump aide who founded a conservative Christian dating app funded by Peter Thiel, ticks all the boxes to be the white nationalists’ preferred presidential candidate.",
-"source": "Wired"
-},
-{
-"title": "Asa: Calendar",
-"url": "https://www.producthunt.com/products/asa-calendar",
-"published": "2026-12-16T10:11:37Z",
-"summary": "A calm calendar for iCloud, Google and Outlook Discussion | Link",
-"source": "Product Hunt"
-},
-{
-"title": "Introducing AI @ Work",
-"url": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/",
-"published": "2026-12-16T10:00:00Z",
-"summary": "For more than 125 years, we’ve been writing about the ways technology is changing the world. In recent years that has meant we have concentrated much of our attention on AI. Our journalism has dug…",
-"source": "MIT Technology Review"
-},
-{
 "title": "Bill Sienkiewicz's Hawaiian Islands Comic Art Festival is a tribute to lettering and geography",
 "url": "https://www.creativebloq.com/news/bill-sienkiewiczs-hawaiian-islands-comic-art-festival-is-a-tribute-to-lettering-and-geography",
 "published": "2026-12-16T10:00:00Z",
 "summary": "The meaning behind the design.",
 "source": "Creative Bloq"
-},
-{
-"title": "Tonen",
-"url": "https://www.producthunt.com/products/tonen",
-"published": "2026-12-16T09:16:34Z",
-"summary": "Comments directly on your websites and prototypes Discussion | Link",
-"source": "Product Hunt"
 },
 {
 "title": "Article: Building Privacy-Aware MCP Servers: An Engineering Runbook",
@@ -1891,13 +2059,6 @@
 "published": "2026-12-16T09:00:00Z",
 "summary": "Did you spot the Dune 3 logo’s clever Easter egg?",
 "source": "Creative Bloq"
-},
-{
-"title": "AWS Assurance Automates Audit Evidence Across Accounts and AI Agents",
-"url": "https://www.infoq.com/news/2026/12/aws-assurance-ga/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-"published": "2026-12-16T08:47:00Z",
-"summary": "AWS has made AWS Assurance generally available, an AI-powered service that continuously collects audit evidence and maps it to more than 15 frameworks, including SOC 2 and FedRAMP. It scans Bedrock…",
-"source": "InfoQ"
 },
 {
 "title": "Learn to control your animation rig",
@@ -1942,25 +2103,11 @@
 "source": "Sidebar"
 },
 {
-"title": "Aina Ring",
-"url": "https://www.producthunt.com/products/dune-4",
-"published": "2026-12-16T07:36:15Z",
-"summary": "AI ring that knows what you need. Control apps, agents, Mac. Discussion | Link",
-"source": "Product Hunt"
-},
-{
 "title": "AI isn’t to blame. The people who own it are.",
 "url": "https://uxdesign.cc/ai-isnt-to-blame-the-people-who-own-it-are-919b53be234f?source=rss----138adf9c44c---4",
 "published": "2026-12-16T07:34:32Z",
 "summary": "",
 "source": "UX Collective"
-},
-{
-"title": "Scaling Git for Agents: inside Cloudflare’s 40 Million Repository Architecture",
-"url": "https://www.infoq.com/news/2026/12/cloudflare-git/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-"published": "2026-12-16T07:00:00Z",
-"summary": "Cloudflare has shared the engineering work behind scaling Artifacts, its Git hosting service, to more than 40 million repositories following a fivefold increase in just 90 days. The company now…",
-"source": "InfoQ"
 },
 {
 "title": "Junior designers: what on earth should they do in 2027? We asked seniors for their advice",
@@ -1977,17 +2124,17 @@
 "source": "Creative Bloq"
 },
 {
-"title": "SideChime",
-"url": "https://www.producthunt.com/products/sidechime",
-"published": "2026-12-16T06:34:33Z",
-"summary": "Find your next customers in social conversations Discussion | Link",
+"title": "B8Grid",
+"url": "https://www.producthunt.com/products/b8grid",
+"published": "2026-12-16T04:57:09Z",
+"summary": "Source control for parallel AI coding agents Discussion | Link",
 "source": "Product Hunt"
 },
 {
-"title": "Vocci",
-"url": "https://www.producthunt.com/products/vocci",
-"published": "2026-12-16T03:22:52Z",
-"summary": "Turn conversations into tasks for Claude or Codex Discussion | Link",
+"title": "Nabbra",
+"url": "https://www.producthunt.com/products/nabbra",
+"published": "2026-12-16T01:09:55Z",
+"summary": "Clearer speech for people with hearing loss, on your phone Discussion | Link",
 "source": "Product Hunt"
 },
 {
@@ -2017,13 +2164,6 @@
 "published": "2026-12-15T23:04:40Z",
 "summary": "",
 "source": "UX Collective"
-},
-{
-"title": "EvalRouter by Kimpton",
-"url": "https://www.producthunt.com/products/evalrouter-by-kimpton-2",
-"published": "2026-12-15T20:13:54Z",
-"summary": "One platform to run, compare and automate AI evals Discussion | Link",
-"source": "Product Hunt"
 },
 {
 "title": "Texas lawmakers beg Trump for \"Operation Warp Speed approach\" to screwworm surge",
@@ -2061,25 +2201,18 @@
 "source": "Creative Bloq"
 },
 {
+"title": "frame-sizing",
+"url": "https://css-tricks.com/almanac/properties/f/frame-sizing/",
+"published": "2026-12-15T14:50:05Z",
+"summary": "The frame-sizing CSS property makes the horizontal or vertical size of an frame-sizing originally handwritten and published with love on CSS-Tricks . You should really get the newsletter as well.",
+"source": "CSS-Tricks"
+},
+{
 "title": "My top 12 creative gifts under $50 that will deliver before Christmas",
 "url": "https://www.creativebloq.com/deals/my-top-12-creative-gifts-under-usd50-that-will-deliver-before-christmas",
 "published": "2026-12-15T14:22:52Z",
 "summary": "From Pantone mug to retro camera, it’s not too late to get the ultimate stocking stuffer.",
 "source": "Creative Bloq"
-},
-{
-"title": "Ateve",
-"url": "https://www.producthunt.com/products/ateve",
-"published": "2026-12-15T14:12:03Z",
-"summary": "Search built for AI Agents for a fraction of the cost of Exa Discussion | Link",
-"source": "Product Hunt"
-},
-{
-"title": "Maptera",
-"url": "https://www.producthunt.com/products/maptera",
-"published": "2026-12-15T14:01:46Z",
-"summary": "A map of places chosen by people you trust Discussion | Link",
-"source": "Product Hunt"
 },
 {
 "title": "These 10 indie video games reminded me why I love video games",
@@ -2089,13 +2222,6 @@
 "source": "Creative Bloq"
 },
 {
-"title": "The Download: Teaching robots to move and the AI clone economy",
-"url": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/",
-"published": "2026-12-15T13:10:00Z",
-"summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI taught robots to think. Now they need to learn to move.…",
-"source": "MIT Technology Review"
-},
-{
 "title": "Maxon Cinema 4D 2027 review: Finally, some features that might make you want to leave Autodesk behind",
 "url": "https://www.creativebloq.com/reviews/maxon-cinema-4d-2027-review-finally-some-features-that-might-make-you-want-to-leave-autodesk-behind",
 "published": "2026-12-15T11:00:00Z",
@@ -2103,60 +2229,11 @@
 "source": "Creative Bloq"
 },
 {
-"title": "Bug Scouts",
-"url": "https://www.producthunt.com/products/qa-tech",
-"published": "2026-12-15T10:31:53Z",
-"summary": "Agents map every user journey and hunt for hidden bugs Discussion | Link",
-"source": "Product Hunt"
-},
-{
-"title": "AWS Previews Aurora PostgreSQL Integration with S3 Tables",
-"url": "https://www.infoq.com/news/2026/12/postgresql-s3-tables-integration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-"published": "2026-12-15T10:00:00Z",
-"summary": "AWS has introduced a fully managed integration between Amazon Aurora PostgreSQL and Amazon S3 Tables currently in preview. It continuously replicates data from Aurora PostgreSQL to S3 Tables in the…",
-"source": "InfoQ"
-},
-{
 "title": "Debugging Mobile Applications On Real Devices",
 "url": "https://smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices/",
 "published": "2026-12-15T10:00:00Z",
 "summary": "A mobile app can behave differently depending on the device, OS version, or network conditions. Here are the most common mobile app debugging challenges, along with best practices and tools for…",
 "source": "Smashing Magazine"
-},
-{
-"title": "Bezelcut",
-"url": "https://www.producthunt.com/products/bezelcut",
-"published": "2026-12-15T09:58:10Z",
-"summary": "Turn any app screen recording into a 3D demo video on Mac Discussion | Link",
-"source": "Product Hunt"
-},
-{
-"title": "Article: Building a Mobile Testing Automation Framework with Maestro and MCP",
-"url": "https://www.infoq.com/articles/building-mobile-test-automation-maestro/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-"published": "2026-12-15T09:00:00Z",
-"summary": "This article walks you through a hybrid approach to building a mobile testing automation framework. It uses Maestro flows to check what users actually see, generating those flows from rules through…",
-"source": "InfoQ"
-},
-{
-"title": "16 pro tips for better character design",
-"url": "https://www.creativebloq.com/features/16-pro-tips-for-better-character-design",
-"published": "2026-12-15T09:00:00Z",
-"summary": "Concept artist Frunze Babakhanyan shows how he turns simple ideas into cool character designs, from silhouettes to colour and final presentation.",
-"source": "Creative Bloq"
-},
-{
-"title": "Huion's new Kamvas 12 (Gen 3) brings pro-level pen tech to a beginner drawing tablet",
-"url": "https://www.creativebloq.com/news/huions-new-kamvas-12-gen-3-brings-pro-level-pen-tech-to-a-beginner-drawing-tablet",
-"published": "2026-12-15T08:00:00Z",
-"summary": "Huion's latest compact pen display gets 16,384 pressure levels, colour-accurate glass and physical dials, making it an interesting first step into digital art.",
-"source": "Creative Bloq"
-},
-{
-"title": "Iconic music festival's anti-AI logo sparks fierce debate",
-"url": "https://www.creativebloq.com/news/historic-music-festivals-anti-ai-logo-sparks-fierce-debate",
-"published": "2026-12-15T08:00:00Z",
-"summary": "Critics mock, but the viral design's already made its point.",
-"source": "Creative Bloq"
 },
 {
 "title": "How to prevent drift in your Design System",
@@ -2194,6 +2271,20 @@
 "source": "Sidebar"
 },
 {
+"title": "Wandeo",
+"url": "https://www.producthunt.com/products/wandeo",
+"published": "2026-12-15T02:46:41Z",
+"summary": "Your end-to-end AI director for product videos Discussion | Link",
+"source": "Product Hunt"
+},
+{
+"title": "KADS",
+"url": "https://www.producthunt.com/products/kads",
+"published": "2026-12-15T02:32:07Z",
+"summary": "Turn your AI into a top 1% performance marketer Discussion | Link",
+"source": "Product Hunt"
+},
+{
 "title": "Behind the curtain: the importance of transparency in gamification and AI",
 "url": "https://uxdesign.cc/seeing-the-system-behind-the-curtain-the-importance-of-transparency-in-gamification-and-ai-ead3c0fe52b7?source=rss----138adf9c44c---4",
 "published": "2026-12-14T21:16:33Z",
@@ -2208,53 +2299,11 @@
 "source": "UX Collective"
 },
 {
-"title": "Could Miss Minutes be in Avengers Doomsday? - We created an animated countdown using Adobe After Effects",
-"url": "https://www.creativebloq.com/how-to/could-miss-minutes-be-in-avengers-doomsday-we-created-an-animated-countdown-using-adobe-after-effects",
-"published": "2026-12-14T16:00:00Z",
-"summary": "Just days remain until the Marvel blockbuster hits our screens.",
-"source": "Creative Bloq"
-},
-{
-"title": "Everything that hasn’t changed",
-"url": "https://lethain.com/everything-that-hasnt-changed/",
-"published": "2026-12-14T09:06:20Z",
-"summary": "Each time I log into Twitter X, I am bombarded by the idea that the world has changed.",
-"source": "Sidebar"
-},
-{
-"title": "Look harder",
-"url": "https://tympanus.net/codrops/2026/12/06/anton-sokolov-look-harder/",
-"published": "2026-12-14T09:05:16Z",
-"summary": "Tokyo-based designer Anton Sokolov on keeping a journal in 3D, building his own tools, and rebuilding the places he can no longer walk back into.",
-"source": "Sidebar"
-},
-{
-"title": "Visualizing code helps a lot",
-"url": "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot",
-"published": "2026-12-14T09:04:26Z",
-"summary": "I’m extremely fatigued by the Text Dumps LLMs throw at me whenever I ask it to explain code.",
-"source": "Sidebar"
-},
-{
-"title": "Lost Memories",
-"url": "https://www.lostmemories.space/",
-"published": "2026-12-14T09:03:54Z",
-"summary": "A collection of photos and film I found traveling the world. What are the stories these photos tell?",
-"source": "Sidebar"
-},
-{
-"title": "AI design process",
-"url": "https://vanjek.co/bits/design-process",
-"published": "2026-12-14T09:03:13Z",
-"summary": "My design process, step by step: from a scribble on paper to a coded prototype with comments on it.",
-"source": "Sidebar"
-},
-{
-"title": "Infino for OpenSearch",
-"url": "https://www.producthunt.com/products/infino-ai",
-"published": "2026-12-14T06:30:40Z",
-"summary": "OpenSearch at 1/10th the cost. Same APIs, no Lucene Discussion | Link",
-"source": "Product Hunt"
+"title": "Clarifying random() Cache",
+"url": "https://css-tricks.com/css-random-cache/",
+"published": "2026-12-14T14:48:55Z",
+"summary": "\"Cache\" is a loaded dev term and we have to put on a different mental hat to unpack what it means in the context of randomly-returned values in CSS, as opposed to say, serving a cached stylesheet.…",
+"source": "CSS-Tricks"
 }
 ]
 }
