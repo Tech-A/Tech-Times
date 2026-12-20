@@ -1,7 +1,14 @@
 {
-"updated": "2026-12-20T02:12:53.558583Z",
-"count": 305,
+"updated": "2026-12-20T08:38:31.301528Z",
+"count": 295,
 "items": [
+{
+"title": "Tarry",
+"url": "https://www.producthunt.com/products/tarry",
+"published": "2026-12-20T06:19:19Z",
+"summary": "A personal assistant that runs the AI on your own PC Discussion | Link",
+"source": "Product Hunt"
+},
 {
 "title": "What do the different lines mean on Google Maps?",
 "url": "https://www.engadget.com/2345348/google-maps-different-lines-meaning/",
@@ -472,17 +479,17 @@
 "source": "Tom's Hardware"
 },
 {
-"title": "The Best Sonos Deals (2026): 30% Off Soundbars and Speakers",
-"url": "https://www.wired.com/story/best-sonos-deals-december-2026/",
-"published": "2026-12-19T11:00:00Z",
-"summary": "Give the gift of sound (or upgrade your own) with big discounts on our favorite soundbars and home speakers from the brand.",
-"source": "Wired"
-},
-{
 "title": "The ‘Dune’ Universe Hates AI Weapons. We All Should",
 "url": "https://www.wired.com/story/dune-ai-weapons-warfare/",
 "published": "2026-12-19T11:00:00Z",
 "summary": "Frank Herbert’s Dune novels take place in a universe where “thinking machines” are banned. Maybe 21st-century humans should pay attention.",
+"source": "Wired"
+},
+{
+"title": "The Best Sonos Deals (2026): 30% Off Soundbars and Speakers",
+"url": "https://www.wired.com/story/best-sonos-deals-december-2026/",
+"published": "2026-12-19T11:00:00Z",
+"summary": "Give the gift of sound (or upgrade your own) with big discounts on our favorite soundbars and home speakers from the brand.",
 "source": "Wired"
 },
 {
@@ -1109,6 +1116,13 @@
 "source": "9to5Mac"
 },
 {
+"title": "Aureum",
+"url": "https://www.producthunt.com/products/aureum-3",
+"published": "2026-12-18T15:05:40Z",
+"summary": "Talk to satellites. Track what’s really happening on Earth. Discussion | Link",
+"source": "Product Hunt"
+},
+{
 "title": "Chatbots Are Your Frontline and Your Biggest Risk",
 "url": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
 "published": "2026-12-18T15:00:10Z",
@@ -1242,17 +1256,17 @@
 "source": "The Register"
 },
 {
-"title": "The Physics Behind How Sandworms in ‘Dune: Part Three’ Traverse the Arrakis Desert",
-"url": "https://www.wired.com/story/physics-behind-dune-part-three-sandworms-traverse-arrakis/",
-"published": "2026-12-18T11:30:00Z",
-"summary": "Sand and water have more in common than you may think.",
-"source": "Wired"
-},
-{
 "title": "The Best Internet and Cell Phone Bundles (2026)",
 "url": "https://www.wired.com/story/best-internet-and-cell-phone-bundles/",
 "published": "2026-12-18T11:30:00Z",
 "summary": "I dug through the fine print to find out what major carriers’ bundles actually cost, who qualifies, and what happens when the discounts end.",
+"source": "Wired"
+},
+{
+"title": "The Physics Behind How Sandworms in ‘Dune: Part Three’ Traverse the Arrakis Desert",
+"url": "https://www.wired.com/story/physics-behind-dune-part-three-sandworms-traverse-arrakis/",
+"published": "2026-12-18T11:30:00Z",
+"summary": "Sand and water have more in common than you may think.",
 "source": "Wired"
 },
 {
@@ -1263,17 +1277,17 @@
 "source": "BleepingComputer"
 },
 {
-"title": "The Best Gifts Under $25 for Everyone on Your List (2026)",
-"url": "https://www.wired.com/story/best-gifts-under-25-2026/",
-"published": "2026-12-18T11:00:00Z",
-"summary": "We found genuinely good presents for home cooks, teens, coffee lovers, and the person who already has everything.",
-"source": "Wired"
-},
-{
 "title": "20 Best TV Shows About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
 "url": "https://www.wired.com/story/the-20-most-wired-tv-shows-of-all-time/",
 "published": "2026-12-18T11:00:00Z",
 "summary": "The best television shows reflect our fears and give shape to our ambitions. They also keep us informed, entertained, and—OK, we’ll admit it—soothed.",
+"source": "Wired"
+},
+{
+"title": "The Best Gifts Under $25 for Everyone on Your List (2026)",
+"url": "https://www.wired.com/story/best-gifts-under-25-2026/",
+"published": "2026-12-18T11:00:00Z",
+"summary": "We found genuinely good presents for home cooks, teens, coffee lovers, and the person who already has everything.",
 "source": "Wired"
 },
 {
@@ -1473,6 +1487,13 @@
 "source": "Creative Bloq"
 },
 {
+"title": "Rocky",
+"url": "https://www.producthunt.com/products/rocky-2",
+"published": "2026-12-18T07:54:06Z",
+"summary": "AI Code Review With Your Own Models & Cloud Discussion | Link",
+"source": "Product Hunt"
+},
+{
 "title": "Three critical VMware vulns allow attackers to execute code on the host",
 "url": "https://www.theregister.com/virtualization/2026/12/18/three-critical-vmware-vulns-allow-attackers-to-execute-code-on-the-host/5317592",
 "published": "2026-12-18T06:11:16Z",
@@ -1480,32 +1501,11 @@
 "source": "The Register"
 },
 {
-"title": "TinySearch",
-"url": "https://www.producthunt.com/products/tinysearch",
-"published": "2026-12-18T05:44:34Z",
-"summary": "Web search API built for agents Discussion | Link",
-"source": "Product Hunt"
-},
-{
 "title": "Micron says memory prices will keep rising, DRAM supply will get worse, and it’s sold next year’s HBM already",
 "url": "https://www.theregister.com/systems/2026/12/18/micron-says-memory-prices-will-keep-rising-dram-supply-will-get-worse-and-its-sold-next-years-hbm-already/5317583",
 "published": "2026-12-18T05:24:13Z",
 "summary": "No wonder revenue grew 366 percent and margins were vast",
 "source": "The Register"
-},
-{
-"title": "FindMeProfit",
-"url": "https://www.producthunt.com/products/findmeprofit",
-"published": "2026-12-18T03:03:11Z",
-"summary": "Your second set of eyes at every garage sale. Discussion | Link",
-"source": "Product Hunt"
-},
-{
-"title": "Revolte 2.0",
-"url": "https://www.producthunt.com/products/revolte",
-"published": "2026-12-18T02:10:14Z",
-"summary": "Your always-on software factory. You approve what ships. Discussion | Link",
-"source": "Product Hunt"
 },
 {
 "title": "Thinking Machines launches its real-time AI model in limited preview",
@@ -1597,13 +1597,6 @@
 "published": "2026-12-17T22:55:45Z",
 "summary": "The single-vehicle crash, which did not result in any injuries, occurred in a recently expanded service area.",
 "source": "TechCrunch"
-},
-{
-"title": "Cubicles",
-"url": "https://www.producthunt.com/products/cubicles-lol",
-"published": "2026-12-17T22:35:20Z",
-"summary": "A world for builders to showcase, explore, and connect Discussion | Link",
-"source": "Product Hunt"
 },
 {
 "title": "Inception joins the ARTEX hacking party",
@@ -1704,6 +1697,13 @@
 "source": "Wired"
 },
 {
+"title": "Hue",
+"url": "https://www.producthunt.com/products/hue-5",
+"published": "2026-12-17T20:33:13Z",
+"summary": "Test your AI agent in simulated Gmail, Slack and more Discussion | Link",
+"source": "Product Hunt"
+},
+{
 "title": "Imagine a social network without the surveillance",
 "url": "https://www.theregister.com/security/2026/12/17/nodle-uses-mutual-contact-discovery-mcd-protocol-to-create-a-social-network-without-the-surveillance/5317494",
 "published": "2026-12-17T20:32:23Z",
@@ -1723,6 +1723,13 @@
 "published": "2026-12-17T20:17:50Z",
 "summary": "You can now rerun failed checks and manage reviews more easily from the new pull request Overview page. The post Rerun checks and manage reviews from pull request Overview appeared first on The…",
 "source": "GitHub Changelog"
+},
+{
+"title": "FolderKlick",
+"url": "https://www.producthunt.com/products/folderklick",
+"published": "2026-12-17T20:06:11Z",
+"summary": "Click a Finder window and your save dialog jumps there Discussion | Link",
+"source": "Product Hunt"
 },
 {
 "title": "Apple and Micron announce $8.5 billion deal for American-made memory",
@@ -1760,13 +1767,6 @@
 "source": "BleepingComputer"
 },
 {
-"title": "stepinside",
-"url": "https://www.producthunt.com/products/stepinside",
-"published": "2026-12-17T19:22:40Z",
-"summary": "Turn a real estate listing into a walkable 3D home tour Discussion | Link",
-"source": "Product Hunt"
-},
-{
 "title": "Congress Quietly Bans Chinese Car Sales From the US for at Least 15 Years",
 "url": "https://www.wired.com/story/congress-quietly-bans-chinese-car-sales-from-the-us-for-at-least-15-years/",
 "published": "2026-12-17T19:02:36Z",
@@ -1793,13 +1793,6 @@
 "published": "2026-12-17T18:41:52Z",
 "summary": "The crafters’ favourite deserves a place in your studio too.",
 "source": "Creative Bloq"
-},
-{
-"title": "NanoCorp",
-"url": "https://www.producthunt.com/products/nanocorp",
-"published": "2026-12-17T18:31:26Z",
-"summary": "AI agents that build, launch and run your online business Discussion | Link",
-"source": "Product Hunt"
 },
 {
 "title": "Longevity seekers are usually the bad guys. One couple wants to flip the script.",
@@ -1998,13 +1991,6 @@
 "source": "UX Collective"
 },
 {
-"title": "Habit Spatial",
-"url": "https://www.producthunt.com/products/rtrvr-ai",
-"published": "2026-12-16T22:02:53Z",
-"summary": "RL environments that train AI on 3D CAD and real physics Discussion | Link",
-"source": "Product Hunt"
-},
-{
 "title": "How to use evals to make GitHub Copilot more effective",
 "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
 "published": "2026-12-16T17:31:44Z",
@@ -2040,13 +2026,6 @@
 "source": "MIT Technology Review"
 },
 {
-"title": "Agentrail",
-"url": "https://www.producthunt.com/products/agentrail-2",
-"published": "2026-12-16T14:07:16Z",
-"summary": "Analytics, Evals & Gateway for AI Agent Users Discussion | Link",
-"source": "Product Hunt"
-},
-{
 "title": "Bots have taken over the internet. The data confirms it",
 "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
 "published": "2026-12-16T14:00:00Z",
@@ -2075,13 +2054,6 @@
 "source": "Creative Bloq"
 },
 {
-"title": "FeatureTape",
-"url": "https://www.producthunt.com/products/featuretape",
-"published": "2026-12-16T12:24:34Z",
-"summary": "Automate your products videos with prompts E2E! Discussion | Link",
-"source": "Product Hunt"
-},
-{
 "title": "Bill Sienkiewicz's Hawaiian Islands Comic Art Festival is a tribute to lettering and geography",
 "url": "https://www.creativebloq.com/news/bill-sienkiewiczs-hawaiian-islands-comic-art-festival-is-a-tribute-to-lettering-and-geography",
 "published": "2026-12-16T10:00:00Z",
@@ -2094,48 +2066,6 @@
 "published": "2026-12-16T09:00:00Z",
 "summary": "Did you spot the Dune 3 logo’s clever Easter egg?",
 "source": "Creative Bloq"
-},
-{
-"title": "You too need a design factory",
-"url": "https://sidebar.io/out/50249?ref=rss",
-"published": "2026-12-16T07:44:03Z",
-"summary": "Ramp’s brand team showed what a design factory can do.",
-"source": "Sidebar"
-},
-{
-"title": "The best movie posters of 2026",
-"url": "https://sidebar.io/out/50248?ref=rss",
-"published": "2026-12-16T07:43:31Z",
-"summary": "Nothing sells tickets like good old-fashioned word of mouth.",
-"source": "Sidebar"
-},
-{
-"title": "Touch Pianist",
-"url": "https://sidebar.io/out/50247?ref=rss",
-"published": "2026-12-16T07:42:38Z",
-"summary": "A musical toy / instrument that allows the user to perform hard-to-play classical piano music favorites.",
-"source": "Sidebar"
-},
-{
-"title": "The “can’t they just” conundrum",
-"url": "https://sidebar.io/out/50246?ref=rss",
-"published": "2026-12-16T07:41:59Z",
-"summary": "Hannah Wagner explores how the phrase “Can’t they just...” reveals systemic accessibility failures, not individual malice.",
-"source": "Sidebar"
-},
-{
-"title": "iPhone Emulator",
-"url": "https://sidebar.io/out/50245?ref=rss",
-"published": "2026-12-16T07:41:27Z",
-"summary": "Try the original 2007 iPhone in your browser. Slide to unlock, explore iPhone OS 1.0, and use classic apps in a real WebAssembly emulator.",
-"source": "Sidebar"
-},
-{
-"title": "AI isn’t to blame. The people who own it are.",
-"url": "https://uxdesign.cc/ai-isnt-to-blame-the-people-who-own-it-are-919b53be234f?source=rss----138adf9c44c---4",
-"published": "2026-12-16T07:34:32Z",
-"summary": "",
-"source": "UX Collective"
 }
 ]
 }
