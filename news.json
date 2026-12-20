@@ -1,7 +1,49 @@
 {
-"updated": "2026-12-19T23:19:54.735768Z",
-"count": 307,
+"updated": "2026-12-20T02:12:53.558583Z",
+"count": 305,
 "items": [
+{
+"title": "What do the different lines mean on Google Maps?",
+"url": "https://www.engadget.com/2345348/google-maps-different-lines-meaning/",
+"published": "2026-12-20T01:30:00Z",
+"summary": "Google Maps uses colors to indicate how quickly traffic is moving, which are intuitive enough. But what do the thinner blue and green lines mean?",
+"source": "Engadget"
+},
+{
+"title": "What does it mean when your Roku player has a red light?",
+"url": "https://www.engadget.com/2345343/red-light-on-roku-player-meaning/",
+"published": "2026-12-20T01:00:00Z",
+"summary": "Figure out how to get your streamer running like new.",
+"source": "Engadget"
+},
+{
+"title": "These Chromebooks will stop getting updates in 2027",
+"url": "https://www.engadget.com/2345332/chromebooks-stop-getting-updates-2027/",
+"published": "2026-12-20T00:30:00Z",
+"summary": "You can keep using your Chromebook, but there are some things to consider as updates end.",
+"source": "Engadget"
+},
+{
+"title": "9 things you should never do with lithium-ion batteries",
+"url": "https://www.engadget.com/2345023/lithium-ion-batteries-things-you-should-never-do/",
+"published": "2026-12-20T00:15:00Z",
+"summary": "Batteries can create major dangers if something goes wrong, so you should know how to treat them properly.",
+"source": "Engadget"
+},
+{
+"title": "You can turn your old DVD player into a media center using Raspberry Pi",
+"url": "https://www.engadget.com/2345330/turn-old-dvd-player-into-media-center-using-raspberry-pi/",
+"published": "2026-12-20T00:00:00Z",
+"summary": "Who's up for a good DIY project?",
+"source": "Engadget"
+},
+{
+"title": "How big is Tesla's Supercharger network (and can any EV use it)?",
+"url": "https://www.engadget.com/2345322/how-big-teslas-supercharger-network-is/",
+"published": "2026-12-19T23:30:00Z",
+"summary": "Capable of adding up to 200 miles of range in as little as 15 minutes, Tesla's Superchargers are everywhere. Can any EV use them? It's complicated.",
+"source": "Engadget"
+},
 {
 "title": "The keyboard settings you should be using on your Apple TV 4K for faster typing",
 "url": "https://www.engadget.com/2345315/use-keyboard-settings-apple-tv-4k-faster-typing/",
@@ -171,32 +213,11 @@
 "source": "TechCrunch"
 },
 {
-"title": "6 Subaru Trailseeker features we wish every car had",
-"url": "https://www.engadget.com/2343104/subaru-trailseeker-features-wish-every-car-had/",
-"published": "2026-12-19T18:00:00Z",
-"summary": "Subaru's 2026 Trailseeker has a lot of technical features we demand to see in other cars.",
-"source": "Engadget"
-},
-{
 "title": "Perplexity for Mac can now import your Codex and Claude Code setup",
 "url": "https://9to5mac.com/2026/12/19/perplexity-for-mac-import-codex-claude-code/",
 "published": "2026-12-19T17:55:45Z",
 "summary": "Perplexity launched its own AI coding agent this week. If you already use OpenAI’s Codex or Anthropic’s Claude Code, Perplexity for Mac also now offers to import your projects, skills, and…",
 "source": "9to5Mac"
-},
-{
-"title": "Extended warranties aren't always the best bang for the buck – do this instead",
-"url": "https://www.engadget.com/2345257/extended-warranty-alternatives-best-value/",
-"published": "2026-12-19T17:45:00Z",
-"summary": "Extended warranties are a profitable upsell for retailers, but they rarely pay off for shoppers. Here's what to know before you say yes at checkout.",
-"source": "Engadget"
-},
-{
-"title": "3 under-the-radar Roku features you should know about",
-"url": "https://www.engadget.com/2345254/overlooked-roku-features-to-know/",
-"published": "2026-12-19T17:30:00Z",
-"summary": "Roku does more than play your shows. Here are three easy-to-miss features that can make streaming simpler for you and your household, plus how to use them.",
-"source": "Engadget"
 },
 {
 "title": "The best gadgets to make traveling easier this holiday season",
@@ -213,32 +234,11 @@
 "source": "Creative Bloq"
 },
 {
-"title": "10 fun gadgets under $50 that are actually useful",
-"url": "https://www.engadget.com/2345018/gadgets-under-50-actually-useful/",
-"published": "2026-12-19T17:15:00Z",
-"summary": "You don't have to spend a lot to find fun devices that you'll appreciate using - sometimes every day.",
-"source": "Engadget"
-},
-{
-"title": "Don't get rid of your old Amazon Echo, do this instead",
-"url": "https://www.engadget.com/2345251/amazon-echo-dont-get-rid-of-do-this-instead/",
-"published": "2026-12-19T17:15:00Z",
-"summary": "An older speaker can still be useful, even if it isn't getting the latest feature updates.",
-"source": "Engadget"
-},
-{
 "title": "Grok Build can now run Xcode on a virtual Mac",
 "url": "https://9to5mac.com/2026/12/19/grok-build-virtual-mac-iphone-apps/",
 "published": "2026-12-19T17:00:55Z",
 "summary": "Grok Build now gives its AI coding agents their own virtual Macs to build and test iPhone apps. You can even take over the Mac and try the app yourself. more…",
 "source": "9to5Mac"
-},
-{
-"title": "How to recover deleted texts on your iPhone or Android",
-"url": "https://www.engadget.com/2345241/how-to-recover-deleted-texts-iphone-android/",
-"published": "2026-12-19T17:00:00Z",
-"summary": "Deleting texts can feel liberating - until you realize you shouldn't have done so. Thankfully, you can recover them, provided you don't wait too long.",
-"source": "Engadget"
 },
 {
 "title": "Raspberry Pi confirms it will close its flagship store in Cambridge",
@@ -1242,17 +1242,17 @@
 "source": "The Register"
 },
 {
-"title": "The Best Internet and Cell Phone Bundles (2026)",
-"url": "https://www.wired.com/story/best-internet-and-cell-phone-bundles/",
-"published": "2026-12-18T11:30:00Z",
-"summary": "I dug through the fine print to find out what major carriers’ bundles actually cost, who qualifies, and what happens when the discounts end.",
-"source": "Wired"
-},
-{
 "title": "The Physics Behind How Sandworms in ‘Dune: Part Three’ Traverse the Arrakis Desert",
 "url": "https://www.wired.com/story/physics-behind-dune-part-three-sandworms-traverse-arrakis/",
 "published": "2026-12-18T11:30:00Z",
 "summary": "Sand and water have more in common than you may think.",
+"source": "Wired"
+},
+{
+"title": "The Best Internet and Cell Phone Bundles (2026)",
+"url": "https://www.wired.com/story/best-internet-and-cell-phone-bundles/",
+"published": "2026-12-18T11:30:00Z",
+"summary": "I dug through the fine print to find out what major carriers’ bundles actually cost, who qualifies, and what happens when the discounts end.",
 "source": "Wired"
 },
 {
@@ -1263,17 +1263,17 @@
 "source": "BleepingComputer"
 },
 {
-"title": "20 Best TV Shows About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
-"url": "https://www.wired.com/story/the-20-most-wired-tv-shows-of-all-time/",
-"published": "2026-12-18T11:00:00Z",
-"summary": "The best television shows reflect our fears and give shape to our ambitions. They also keep us informed, entertained, and—OK, we’ll admit it—soothed.",
-"source": "Wired"
-},
-{
 "title": "The Best Gifts Under $25 for Everyone on Your List (2026)",
 "url": "https://www.wired.com/story/best-gifts-under-25-2026/",
 "published": "2026-12-18T11:00:00Z",
 "summary": "We found genuinely good presents for home cooks, teens, coffee lovers, and the person who already has everything.",
+"source": "Wired"
+},
+{
+"title": "20 Best TV Shows About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
+"url": "https://www.wired.com/story/the-20-most-wired-tv-shows-of-all-time/",
+"published": "2026-12-18T11:00:00Z",
+"summary": "The best television shows reflect our fears and give shape to our ambitions. They also keep us informed, entertained, and—OK, we’ll admit it—soothed.",
 "source": "Wired"
 },
 {
@@ -1480,18 +1480,18 @@
 "source": "The Register"
 },
 {
+"title": "TinySearch",
+"url": "https://www.producthunt.com/products/tinysearch",
+"published": "2026-12-18T05:44:34Z",
+"summary": "Web search API built for agents Discussion | Link",
+"source": "Product Hunt"
+},
+{
 "title": "Micron says memory prices will keep rising, DRAM supply will get worse, and it’s sold next year’s HBM already",
 "url": "https://www.theregister.com/systems/2026/12/18/micron-says-memory-prices-will-keep-rising-dram-supply-will-get-worse-and-its-sold-next-years-hbm-already/5317583",
 "published": "2026-12-18T05:24:13Z",
 "summary": "No wonder revenue grew 366 percent and margins were vast",
 "source": "The Register"
-},
-{
-"title": "Ichi Go",
-"url": "https://www.producthunt.com/products/ichi-go",
-"published": "2026-12-18T04:14:56Z",
-"summary": "From a prompt to a 3D house and permit plans Discussion | Link",
-"source": "Product Hunt"
 },
 {
 "title": "FindMeProfit",
@@ -1513,13 +1513,6 @@
 "published": "2026-12-18T01:32:25Z",
 "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
 "source": "TechCrunch"
-},
-{
-"title": "Suzu Transcribe",
-"url": "https://www.producthunt.com/products/suzu-transcribe",
-"published": "2026-12-18T01:10:03Z",
-"summary": "Turn a song into sheet music for every instrument Discussion | Link",
-"source": "Product Hunt"
 },
 {
 "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
@@ -1604,6 +1597,13 @@
 "published": "2026-12-17T22:55:45Z",
 "summary": "The single-vehicle crash, which did not result in any injuries, occurred in a recently expanded service area.",
 "source": "TechCrunch"
+},
+{
+"title": "Cubicles",
+"url": "https://www.producthunt.com/products/cubicles-lol",
+"published": "2026-12-17T22:35:20Z",
+"summary": "A world for builders to showcase, explore, and connect Discussion | Link",
+"source": "Product Hunt"
 },
 {
 "title": "Inception joins the ARTEX hacking party",
@@ -1760,10 +1760,10 @@
 "source": "BleepingComputer"
 },
 {
-"title": "Snap by Brila",
-"url": "https://www.producthunt.com/products/snap-by-brila",
-"published": "2026-12-17T19:11:12Z",
-"summary": "Build a website from a single video of your business Discussion | Link",
+"title": "stepinside",
+"url": "https://www.producthunt.com/products/stepinside",
+"published": "2026-12-17T19:22:40Z",
+"summary": "Turn a real estate listing into a walkable 3D home tour Discussion | Link",
 "source": "Product Hunt"
 },
 {
@@ -1793,6 +1793,13 @@
 "published": "2026-12-17T18:41:52Z",
 "summary": "The crafters’ favourite deserves a place in your studio too.",
 "source": "Creative Bloq"
+},
+{
+"title": "NanoCorp",
+"url": "https://www.producthunt.com/products/nanocorp",
+"published": "2026-12-17T18:31:26Z",
+"summary": "AI agents that build, launch and run your online business Discussion | Link",
+"source": "Product Hunt"
 },
 {
 "title": "Longevity seekers are usually the bad guys. One couple wants to flip the script.",
@@ -1856,20 +1863,6 @@
 "published": "2026-12-17T16:38:25Z",
 "summary": "The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web…",
 "source": "BleepingComputer"
-},
-{
-"title": "ulpaso",
-"url": "https://www.producthunt.com/products/ulpaso-2",
-"published": "2026-12-17T14:27:12Z",
-"summary": "Make a song with AI and edit it track by track Discussion | Link",
-"source": "Product Hunt"
-},
-{
-"title": "Inflow AI",
-"url": "https://www.producthunt.com/products/meridian-16",
-"published": "2026-12-17T13:48:13Z",
-"summary": "Bring AI to every text field for context aware output Discussion | Link",
-"source": "Product Hunt"
 },
 {
 "title": "TanStack Start 1.0 Ships as Stable, Pitching Explicit APIs and 5.5x SSR Throughput Gains",
@@ -1984,13 +1977,6 @@
 "source": "Creative Bloq"
 },
 {
-"title": "OpenQodex",
-"url": "https://www.producthunt.com/products/openqodex",
-"published": "2026-12-17T07:37:07Z",
-"summary": "Open source AI code review with your own AI subscription Discussion | Link",
-"source": "Product Hunt"
-},
-{
 "title": "Rust Anything Automates Incremental Rust Migrations Using Behavioral Recording and Replay",
 "url": "https://www.infoq.com/news/2026/12/automated-rust-transcoding/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
 "published": "2026-12-17T06:06:00Z",
@@ -2010,6 +1996,13 @@
 "published": "2026-12-16T22:41:46Z",
 "summary": "Why I stopped a test our rules seemed to win, and what we’re trying instead of a better model. Continue reading on UX Collective »",
 "source": "UX Collective"
+},
+{
+"title": "Habit Spatial",
+"url": "https://www.producthunt.com/products/rtrvr-ai",
+"published": "2026-12-16T22:02:53Z",
+"summary": "RL environments that train AI on 3D CAD and real physics Discussion | Link",
+"source": "Product Hunt"
 },
 {
 "title": "How to use evals to make GitHub Copilot more effective",
@@ -2068,13 +2061,6 @@
 "source": "Creative Bloq"
 },
 {
-"title": "Proto-Mind",
-"url": "https://www.producthunt.com/products/proto-mind",
-"published": "2026-12-16T13:59:13Z",
-"summary": "Turn a screen recording into a prototype you can try in chat Discussion | Link",
-"source": "Product Hunt"
-},
-{
 "title": "Modernizing enterprise infrastructure for AI",
 "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
 "published": "2026-12-16T13:30:00Z",
@@ -2087,6 +2073,13 @@
 "published": "2026-12-16T13:00:00Z",
 "summary": "The original PS4 horror hit used Guerrilla Games' Decima engine, but its sequel is taking a different approach.",
 "source": "Creative Bloq"
+},
+{
+"title": "FeatureTape",
+"url": "https://www.producthunt.com/products/featuretape",
+"published": "2026-12-16T12:24:34Z",
+"summary": "Automate your products videos with prompts E2E! Discussion | Link",
+"source": "Product Hunt"
 },
 {
 "title": "Bill Sienkiewicz's Hawaiian Islands Comic Art Festival is a tribute to lettering and geography",
@@ -2143,13 +2136,6 @@
 "published": "2026-12-16T07:34:32Z",
 "summary": "",
 "source": "UX Collective"
-},
-{
-"title": "B8Grid",
-"url": "https://www.producthunt.com/products/b8grid",
-"published": "2026-12-16T04:57:09Z",
-"summary": "Source control for parallel AI coding agents Discussion | Link",
-"source": "Product Hunt"
 }
 ]
 }
