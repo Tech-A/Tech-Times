@@ -1,20 +1,83 @@
 {
-"updated": "2026-12-22T01:14:43.531930Z",
-"count": 294,
+"updated": "2026-12-22T07:51:12.447267Z",
+"count": 269,
 "items": [
+{
+"title": "How to innovate?",
+"url": "https://sidebar.io/out/50265?ref=rss",
+"published": "2026-12-22T05:01:00Z",
+"summary": "Thoughts on innovation and how to do it.",
+"source": "Sidebar"
+},
+{
+"title": "AI can’t see (yet)",
+"url": "https://sidebar.io/out/50267?ref=rss",
+"published": "2026-12-22T05:01:00Z",
+"summary": "LLMs can describe an image, but that’s not the same as actually seeing it. The difference explains why AI can solve advanced math problems, but still can’t design.",
+"source": "Sidebar"
+},
+{
+"title": "Microinteraction examples in CSS & JS",
+"url": "https://sidebar.io/out/50266?ref=rss",
+"published": "2026-12-22T05:01:00Z",
+"summary": "Explore interactive UI microinteractions with live demos, timing notes, accessibility considerations, and copyable HTML, CSS, and JavaScript.",
+"source": "Sidebar"
+},
+{
+"title": "The collapse of insects",
+"url": "https://sidebar.io/out/50268?ref=rss",
+"published": "2026-12-22T05:01:00Z",
+"summary": "The most diverse group of organisms on the planet are in trouble and the consequences could be dire.",
+"source": "Sidebar"
+},
+{
+"title": "Compressing the world",
+"url": "https://sidebar.io/out/50269?ref=rss",
+"published": "2026-12-22T05:01:00Z",
+"summary": "How pre-training moves from language to code and scientific data, with Claude models learning protein sequences and 3D structure.",
+"source": "Sidebar"
+},
+{
+"title": "House votes in favor of bill banning prediction market bets on deaths and wars",
+"url": "https://www.engadget.com/2353629/house-votes-in-favor-of-death-bets-act/",
+"published": "2026-12-22T05:00:39Z",
+"summary": "The US Congress has approved the Death Bets Act, which prohibits prediction market wagers on wars, terrorism and deaths.",
+"source": "Engadget"
+},
+{
+"title": "Is SpaceX's Starship finally \"operational\"? Yes, with a few caveats.",
+"url": "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/",
+"published": "2026-12-22T03:49:39Z",
+"summary": "\"This vehicle, it’s operational, and it’s time to really start to scale.\"",
+"source": "Ars Technica"
+},
+{
+"title": "FTC accuses Roblox of making misleading safety claims to appeal to kids and their parents",
+"url": "https://www.engadget.com/2353611/ftc-roblox-lawsuit/",
+"published": "2026-12-22T03:11:41Z",
+"summary": "The FTC has filed a lawsuit against Roblox, calling its safety measures 'empty promises.'",
+"source": "Engadget"
+},
+{
+"title": "SpaceX recovers Super Heavy booster in its second Starship double catch attempt",
+"url": "https://www.engadget.com/2353604/spacex-recovers-super-heavy-booster-flight-16/",
+"published": "2026-12-22T02:11:05Z",
+"summary": "SpaceX has successfully captured Flight 16's Super Heavy booster. It will try to catch Starship next.",
+"source": "Engadget"
+},
+{
+"title": "5 reasons you should start using a VPN",
+"url": "https://www.engadget.com/2347320/reasons-start-using-vpn/",
+"published": "2026-12-22T01:30:00Z",
+"summary": "Easily keep your data secure and view region-locked content with a VPN.",
+"source": "Engadget"
+},
 {
 "title": "Improve your Apple TV 4K experience by doing these simple things",
 "url": "https://www.engadget.com/2347326/improve-apple-tv-4k-experience-doing-simple-things/",
 "published": "2026-12-22T00:30:00Z",
 "summary": "Apple TV works well out of the box, but its menus hide plenty of tricks. None of them take more than a minute or two, so you can start tonight on the couch.",
 "source": "Engadget"
-},
-{
-"title": "Two more alleged ShinyHunters named while accusations fly of murder-for-hire plot against ex-Google threat hunter",
-"url": "https://www.theregister.com/security/2026/12/22/two-more-alleged-shinyhunters-named-while-accusations-fly-of-murder-for-hire-plot-against-ex-google-threat-hunter/5318089",
-"published": "2026-12-22T00:02:45Z",
-"summary": "All of those 'we don't hurt people' claims seem a little suspect",
-"source": "The Register"
 },
 {
 "title": "Meta launches Muse Network, letting users' personal AI agents work together",
@@ -101,13 +164,6 @@
 "source": "9to5Mac"
 },
 {
-"title": "Anthropic's AI-first language rattles suspicious programmers",
-"url": "https://www.theregister.com/devops/2026/12/21/anthropics-ai-first-language-rattles-suspicious-programmers/5318058",
-"published": "2026-12-21T22:07:38Z",
-"summary": "Rattle aims to cut down on bugs with contracts, but haters gonna hate",
-"source": "The Register"
-},
-{
 "title": "Why fashion designers sketch in fabric, not pixels",
 "url": "https://uxdesign.cc/why-fashion-designers-sketch-in-fabric-not-pixels-90d8bdb6640b?source=rss----138adf9c44c---4",
 "published": "2026-12-21T22:01:16Z",
@@ -146,7 +202,7 @@
 "title": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
 "url": "https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/",
 "published": "2026-12-21T21:46:02Z",
-"summary": "Syitren's N200 Bluetooth speaker will give your office setup a fun, early-Internet-era feel.",
+"summary": "Syitren's N200 Bluetooth speaker will give your office setup a fun, early-internet-era feel.",
 "source": "TechCrunch"
 },
 {
@@ -204,13 +260,6 @@
 "published": "2026-12-21T21:22:23Z",
 "summary": "iOS 27 is packed with new features, including several for the Find My app . One upgrade to Find My—custom sharing durations—grants a feature request I’ve had for years. more…",
 "source": "9to5Mac"
-},
-{
-"title": "GPT-6.2 Cyber is really good at make-me-root exploit chains",
-"url": "https://www.theregister.com/security/2026/12/21/gpt-62-cyber-is-really-good-at-make-me-root-exploit-chains/5318047",
-"published": "2026-12-21T21:18:51Z",
-"summary": "The model is the problem and the solution",
-"source": "The Register"
 },
 {
 "title": "X for iPhone gets its long-overdue Liquid Glass redesign",
@@ -339,13 +388,6 @@
 "source": "MIT Technology Review"
 },
 {
-"title": "OpenAI dangles experimental models in front of ROI-thirsty enterprises",
-"url": "https://www.theregister.com/ai-and-ml/2026/12/21/openai-dangles-experimental-models-in-front-of-roi-thirsty-enterprises/5318017",
-"published": "2026-12-21T19:22:25Z",
-"summary": "Altman and crew claim GPT-Ada delivers big gains for chip design, layout, GPU optimization, robotics and more",
-"source": "The Register"
-},
-{
 "title": "AT&T will pay out millions of dollars following two massive data breaches",
 "url": "https://www.engadget.com/2353080/att-will-pay-out-millions-of-dollars-following-two-massive-data-breaches/",
 "published": "2026-12-21T19:22:04Z",
@@ -472,13 +514,6 @@
 "source": "TechCrunch"
 },
 {
-"title": "In sometimes-you-just-want-a-toaster-to-make-toast news, Microsoft adds calculator actions to Windows Search",
-"url": "https://www.theregister.com/os-platforms/2026/12/21/in-sometimes-you-just-want-a-toaster-to-make-toast-news-microsoft-adds-calculator-actions-to-windows-search/5317968",
-"published": "2026-12-21T17:33:00Z",
-"summary": "Microsoft's experimental Search can now calculate, convert units, launch VPNs, and more",
-"source": "The Register"
-},
-{
 "title": "Highlights from Git 2.98",
 "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
 "published": "2026-12-21T17:30:16Z",
@@ -563,13 +598,6 @@
 "source": "9to5Mac"
 },
 {
-"title": "Chip industry raking in cash ... for now, thanks to AI. But the future looks uncertain",
-"url": "https://www.theregister.com/systems/2026/12/21/chip-industry-raking-in-cash-for-now-thanks-to-ai-but-the-future-looks-uncertain/5317945",
-"published": "2026-12-21T16:31:00Z",
-"summary": "AI silicon delivers 81% revenue growth, but tighter US export controls and falling consumer demand lie ahead",
-"source": "The Register"
-},
-{
 "title": "Renegade modder unlocks an NVIDIA A30X to double the GPU core count using a $5 Raspberry Pi",
 "url": "https://www.tomshardware.com/pc-components/gpus/renegade-modder-unlocks-an-nvidia-a30x-to-double-the-gpu-core-count-using-a-usd5-raspberry-pi-hacked-ga100-jumps-from-56-to-112-sms-out-speccing-a-stock-a100",
 "published": "2026-12-21T16:30:00Z",
@@ -633,13 +661,6 @@
 "source": "Tom's Hardware"
 },
 {
-"title": "Why longer lifecycles, not bigger budgets, are the answer to rising infrastructure hardware costs",
-"url": "https://www.theregister.com/storage/2026/12/21/sponsored-why-longer-lifecycles-not-bigger-budgets-are-the-answer-to-rising-infrastructure-hardware-costs/5317236",
-"published": "2026-12-21T16:00:00Z",
-"summary": "SPONSORED FEATURE: The era of all-in-one suites and ‘cloud-first’ mandates is passing. Enterprises are decoupling storage arrays to regain flexibility and cost control, says Nutanix.",
-"source": "The Register"
-},
-{
 "title": "These are the Copilot skills GitHub employees use every day",
 "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
 "published": "2026-12-21T16:00:00Z",
@@ -666,13 +687,6 @@
 "published": "2026-12-21T15:42:24Z",
 "summary": "It’s time to finish up your holiday shopping, whether you’re pulling together some loose ends to buy for others, or you’re looking to get in on deals for yourself before they expire. For those who…",
 "source": "The Verge"
-},
-{
-"title": "Failed December update install? Microsoft suggests the nuclear option: reinstall Windows",
-"url": "https://www.theregister.com/os-platforms/2026/12/21/failed-december-update-install-microsoft-suggests-the-nuclear-option-reinstall-windows/5317933",
-"published": "2026-12-21T15:39:00Z",
-"summary": "The last resort if all else fails to cure your 99% hang. Sounds familiar...",
-"source": "The Register"
 },
 {
 "title": "Storybook Releases Version 11 with Agent Skills, CSF 4 Factories and a Headless CLI",
@@ -759,13 +773,6 @@
 "source": "TechCrunch"
 },
 {
-"title": "The cost of flat-screen TVs in 1998 vs. 2026",
-"url": "https://www.engadget.com/2345596/flat-screen-tv-1998-vs-2026-how-much-cost/",
-"published": "2026-12-21T14:45:00Z",
-"summary": "Television technology has come a long way since the '90s, even as prices have plummeted. Here's how much a flat-screen would cost you in 1998.",
-"source": "Engadget"
-},
-{
 "title": "GPT-Ada is now in private preview for GitHub Copilot",
 "url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/",
 "published": "2026-12-21T14:43:59Z",
@@ -822,25 +829,11 @@
 "source": "9to5Mac"
 },
 {
-"title": "Royal College of Surgeons scrubs IT systems after cyberattack",
-"url": "https://www.theregister.com/cyber-crime/2026/12/21/royal-college-of-surgeons-scrubs-it-systems-after-cyberattack/5317923",
-"published": "2026-12-21T14:28:00Z",
-"summary": "Trainee doctors face weeks without access to training records as assessments are postponed",
-"source": "The Register"
-},
-{
 "title": "How to use Claude to check for redundant Mac apps and login items",
 "url": "https://9to5mac.com/2026/12/21/how-to-use-claude-to-check-for-redundant-mac-apps-and-login-items/",
 "published": "2026-12-21T14:22:52Z",
 "summary": "I recently needed to add a login item in System Settings on my Mac, and while I was there, decided to review the existing ones. Not only were some of them ones I no longer needed, but there were some…",
 "source": "9to5Mac"
-},
-{
-"title": "Can 'always-on' USB ports drain your laptop's battery?",
-"url": "https://www.engadget.com/2345590/can-always-on-usb-ports-drain-laptop-battery/",
-"published": "2026-12-21T14:15:00Z",
-"summary": "Many laptops have USB ports that are always delivering power, even when your machine is asleep. Here's how to stop them from draining your PC's battery.",
-"source": "Engadget"
 },
 {
 "title": "Beyond GPUs in the Zettascale Era — AI-assisted software, CPUs, and specialized accelerators challenge Nvidia's dominance",
@@ -857,25 +850,11 @@
 "source": "Tom's Hardware"
 },
 {
-"title": "Here's how much an iPod cost in 2001 vs 2026",
-"url": "https://www.engadget.com/2345551/how-much-apple-ipod-cost-2001-vs-2026/",
-"published": "2026-12-21T13:45:00Z",
-"summary": "The iPod started as a pricey 5GB music player and ended as a cheaper touch. See how Apple's lineup changed, and whether an old one is worth buying today.",
-"source": "Engadget"
-},
-{
 "title": "PlayStation deletes nostalgic Christmas post about games under the tree after massive backlash over 2028 disc-free plans",
 "url": "https://www.tomshardware.com/video-games/console-gaming/you-really-must-be-out-of-your-minds-playstation-tried-to-make-everyone-nostalgic-but-it-backfired-massively",
 "published": "2026-12-21T13:39:06Z",
 "summary": "PlayStation Germany shared a nostalgia-inducing post about getting games for Christmas, and the backlash was intense.",
 "source": "Tom's Hardware"
-},
-{
-"title": "ESA BepiColombo suffers sunshield attachment issues",
-"url": "https://www.theregister.com/science/2026/12/21/esa-bepicolombo-suffers-sunshield-attachment-issues/5317887",
-"published": "2026-12-21T13:35:00Z",
-"summary": "There's nothing worse than that guest who won't take the hint",
-"source": "The Register"
 },
 {
 "title": "OpenAI’s Skydive ‘gives great demo’ on iPhone and Mac, as Steve might have said",
@@ -890,13 +869,6 @@
 "published": "2026-12-21T13:20:00Z",
 "summary": "An update to Epic Games' terms of service bans users from using its code or content as training data or prompt inputs for generative AI, despite its otherwise pro-AI stance.",
 "source": "Tom's Hardware"
-},
-{
-"title": "5 common problems with the Xbox Series X and how to fix them",
-"url": "https://www.engadget.com/2345548/common-problems-xbox-series-x-how-to-fix/",
-"published": "2026-12-21T13:15:00Z",
-"summary": "Is your Xbox Series X overheating or refusing to power on? Learn how to troubleshoot common hardware failures and avoid expensive repair fees.",
-"source": "Engadget"
 },
 {
 "title": "The Download: AI’s hidden methane problem and our hunt for young innovators",
@@ -932,13 +904,6 @@
 "published": "2026-12-21T12:34:55Z",
 "summary": "Featuring a Lumina OLED screen and revolutionary AI, power your ambition with a ProArt laptop",
 "source": "Creative Bloq"
-},
-{
-"title": "Eurostar passengers taken for a ride in pre-Christmas data breach",
-"url": "https://www.theregister.com/cyber-crime/2026/12/21/eurostar-passengers-taken-for-a-ride-in-pre-christmas-data-breach/5317895",
-"published": "2026-12-21T12:32:00Z",
-"summary": "Rail operator warns customer and booking details may have been exposed in third-party software compromise",
-"source": "The Register"
 },
 {
 "title": "Even the London Eye is getting AI slop allegations",
@@ -1032,13 +997,6 @@
 "source": "BleepingComputer"
 },
 {
-"title": "It's not the end of the world as we know it, and we don't feel fine",
-"url": "https://www.theregister.com/ai-and-ml/2026/12/21/its-not-the-end-of-the-world-as-we-know-it-and-we-dont-feel-fine/5317810",
-"published": "2026-12-21T11:31:00Z",
-"summary": "The Kettle crew looks back at all the apocalypses that didn't happen in 2026",
-"source": "The Register"
-},
-{
 "title": "What’s the Winter Solstice? Celebrations, Science, Livestream",
 "url": "https://www.wired.com/story/winter-solstice/",
 "published": "2026-12-21T11:30:00Z",
@@ -1060,13 +1018,6 @@
 "source": "InfoQ"
 },
 {
-"title": "2026 Was the Year of ‘Too Big to Fire’",
-"url": "https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo/",
-"published": "2026-12-21T11:00:00Z",
-"summary": "It used to be that when a tech CEO resigned following a blunder, they stayed gone. Not anymore. Just ask Jensen Huang.",
-"source": "Wired"
-},
-{
 "title": "Rich People Can’t Buy Elections Like They Used To",
 "url": "https://www.wired.com/story/expired-tired-wired-elon-musk-political-donations/",
 "published": "2026-12-21T11:00:00Z",
@@ -1085,6 +1036,13 @@
 "url": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
 "published": "2026-12-21T11:00:00Z",
 "summary": "For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods empowered by the data centers themselves.",
+"source": "Wired"
+},
+{
+"title": "2026 Was the Year of ‘Too Big to Fire’",
+"url": "https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo/",
+"published": "2026-12-21T11:00:00Z",
+"summary": "It used to be that when a tech CEO resigned following a blunder, they stayed gone. Not anymore. Just ask Jensen Huang.",
 "source": "Wired"
 },
 {
@@ -1123,13 +1081,6 @@
 "source": "Wired"
 },
 {
-"title": "Santa has a database... But how does it work?",
-"url": "https://www.theregister.com/databases/2026/12/21/santa-has-a-database-but-how-does-it-work/5317407",
-"published": "2026-12-21T10:34:00Z",
-"summary": "El Reg recruits experts to answer every year's thorniest computer challenge: making the naughty-vs-nice list and getting presents under the right trees. For 2 billion children. In 1 day",
-"source": "The Register"
-},
-{
 "title": "How to Get the Best AT&T Trade-In Deal",
 "url": "https://www.wired.com/story/best-att-trade-in-deals/",
 "published": "2026-12-21T10:30:00Z",
@@ -1158,13 +1109,6 @@
 "source": "Creative Bloq"
 },
 {
-"title": "Hey, AI labs. We have something you need and this time you can't steal it",
-"url": "https://www.theregister.com/columnists/2026/12/21/hey-ai-labs-we-have-something-you-need-and-this-time-you-cant-steal-it/5317615",
-"published": "2026-12-21T09:30:00Z",
-"summary": "Make us an offer. It's payback time",
-"source": "The Register"
-},
-{
 "title": "Kiro Crew Keeps a Software Factory Stable at 1,000 PRs a Week",
 "url": "https://www.infoq.com/news/2026/12/kiro-crew-software-factory/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
 "published": "2026-12-21T09:00:00Z",
@@ -1191,13 +1135,6 @@
 "published": "2026-12-21T08:46:08Z",
 "summary": "You can now tell when GitHub code scanning has finished processing a SARIF upload without polling the API. The code_scanning_analysis webhook sends a completed event when processing ends, whether it……",
 "source": "GitHub Changelog"
-},
-{
-"title": "Tech support chap built The Great Wall of Floppy Disks to hide his boss",
-"url": "https://www.theregister.com/storage/2026/12/21/tech-support-chap-built-the-great-wall-of-floppy-disks-to-hide-his-boss/5317193",
-"published": "2026-12-21T08:35:00Z",
-"summary": "Another reader played God with floppies",
-"source": "The Register"
 },
 {
 "title": "How to engineer brand visual design",
@@ -1473,13 +1410,6 @@
 "source": "Creative Bloq"
 },
 {
-"title": "Go vs. Rust: PlanetScale programmer helps you pick your poison",
-"url": "https://www.theregister.com/devops/2026/12/20/go-vs-rust-planetscale-programmer-helps-you-pick-your-poison/5317840",
-"published": "2026-12-20T13:30:00Z",
-"summary": "Sluggish builds or garbage-collected chaos",
-"source": "The Register"
-},
-{
 "title": "The Best AT&T iPhone Deals: Trade-Ins, Plans, and iPhone Models",
 "url": "https://www.wired.com/story/best-atandt-iphone-deal/",
 "published": "2026-12-20T12:30:00Z",
@@ -1662,13 +1592,6 @@
 "source": "Wired"
 },
 {
-"title": "Never-before-seen cyberweapon used in US water system attacks",
-"url": "https://www.theregister.com/security/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/5317848",
-"published": "2026-12-19T10:39:00Z",
-"summary": "Turntag is the tenth known strain of ICS malware",
-"source": "The Register"
-},
-{
 "title": "Cloudflare Introduces Spending Limits for Workers and Durable Objects",
 "url": "https://www.infoq.com/news/2026/12/cloudflare-spending-limits/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
 "published": "2026-12-19T10:29:00Z",
@@ -1697,13 +1620,6 @@
 "source": "Creative Bloq"
 },
 {
-"title": "British space worms splash down to help long-term space missions",
-"url": "https://www.theregister.com/science/2026/12/19/british-space-worms-splash-down-to-help-long-term-space-missions/5317706",
-"published": "2026-12-19T09:19:00Z",
-"summary": "Tiny wrigglers return from ISS as part of UK project to help improve human health in space flight",
-"source": "The Register"
-},
-{
 "title": "From Alien to The Witcher, this artist's pencil sketches capture movie and game characters in a different light",
 "url": "https://www.creativebloq.com/features/from-alien-to-the-witcher-this-artists-pencil-sketches-capture-movie-and-game-characters-in-a-different-light",
 "published": "2026-12-19T09:00:00Z",
@@ -1718,10 +1634,10 @@
 "source": "Creative Bloq"
 },
 {
-"title": "DAZN Promo Code & Deals: Get an 8-Day Free Trial January 2027",
-"url": "https://www.wired.com/story/dazn-promo-code/",
+"title": "Vevor Coupon Codes & Discounts for January 2027",
+"url": "https://www.wired.com/story/vevor-promo-code/",
 "published": "2026-12-19T06:00:00Z",
-"summary": "Streaming live boxing, MMA, and global sports is more affordable when you use a DAZN promo code or leverage the latest Pay-Per-View free trial offers.",
+"summary": "Learn how to maximize your savings on machinery, home tools, and heavy-duty equipment using verified Vevor promo codes and checkout strategies.",
 "source": "Wired"
 },
 {
@@ -1753,13 +1669,6 @@
 "source": "Ars Technica"
 },
 {
-"title": "Perplexity's new agent collaborates with a medley of models",
-"url": "https://www.theregister.com/ai-and-ml/2026/12/18/perplexitys-new-agent-collaborates-with-a-medley-of-models/5317816",
-"published": "2026-12-18T21:24:17Z",
-"summary": "Perplexity for Engineering adds to its namesake company's confusing product lineup",
-"source": "The Register"
-},
-{
 "title": "FreshBooks takes accounting platform offline after security threat",
 "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
 "published": "2026-12-18T21:11:31Z",
@@ -1779,20 +1688,6 @@
 "published": "2026-12-18T20:53:06Z",
 "summary": "Deadlines, exceptions, and… other exceptions Continue reading on UX Collective »",
 "source": "UX Collective"
-},
-{
-"title": "State Department takes systems offline amid cybersecurity investigation",
-"url": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/",
-"published": "2026-12-18T20:48:59Z",
-"summary": "The shutdown comes amid active exploitation of a critical Windows flaw.",
-"source": "Ars Technica"
-},
-{
-"title": "Open-weight models as good as frontier LLMs for diagnosing outages",
-"url": "https://www.theregister.com/ai-and-ml/2026/12/18/open-weight-models-as-good-as-frontier-llms-for-diagnosing-outages/5317820",
-"published": "2026-12-18T20:47:01Z",
-"summary": "Turns out LLMs are far better at pinning down problems when the clues are already in context",
-"source": "The Register"
 },
 {
 "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
@@ -1823,32 +1718,11 @@
 "source": "GitHub Changelog"
 },
 {
-"title": "Five charged with selling US security clearances to fed jobseekers for as much as $3,500 a pop",
-"url": "https://www.theregister.com/security/2026/12/18/five-charged-with-selling-us-security-clearances-to-fed-jobseekers-for-as-much-as-3500-a-pop/5317773",
-"published": "2026-12-18T18:06:04Z",
-"summary": "Around 240 allegedly used their clearances for government work, including 180 working for the Pentagon",
-"source": "The Register"
-},
-{
 "title": "Disconnect this Christmas with these inspirational analogue gift ideas",
 "url": "https://www.creativebloq.com/deals/disconnect-this-christmas-with-these-inspirational-analogue-gift-ideas",
 "published": "2026-12-18T17:00:00Z",
 "summary": "From games to crafts, 15 creative gifts for a digital detox.",
 "source": "Creative Bloq"
-},
-{
-"title": "If Google can turn off AI Overviews for school kids, what about the rest of us?",
-"url": "https://www.theregister.com/ai-and-ml/2026/12/18/if-google-can-turn-off-ai-overviews-for-school-kids-what-about-the-rest-of-us/5317788",
-"published": "2026-12-18T16:55:00Z",
-"summary": "The EFF wants to know",
-"source": "The Register"
-},
-{
-"title": "Anthropic offers scientists $100 million to find out whether its AI is talking nonsense",
-"url": "https://www.theregister.com/science/2026/12/18/anthropic-offers-scientists-100-million-to-find-out-whether-its-ai-is-talking-nonsense/5317779",
-"published": "2026-12-18T16:23:46Z",
-"summary": "AI biz enlists scientists to test hundreds of unproven theories about the natural world",
-"source": "The Register"
 },
 {
 "title": "QCon AI NY 2026 - When Software Becomes a User: Identity and Authorization for Agents in Production",
@@ -1879,13 +1753,6 @@
 "source": "Product Hunt"
 },
 {
-"title": "1Password to ditch corporate Linux devices after bogus job interview led to breach",
-"url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
-"published": "2026-12-18T14:27:00Z",
-"summary": "Password manager's postmortem reveals holes in endpoint security and software release controls",
-"source": "The Register"
-},
-{
 "title": "LinkedIn Uses Database PIN to Preserve Consistency During Live Database Migrations",
 "url": "https://www.infoq.com/news/2026/12/linkedin-database-pin-migration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
 "published": "2026-12-18T14:16:00Z",
@@ -1914,13 +1781,6 @@
 "source": "GitHub Changelog"
 },
 {
-"title": "Qualcomm puts Alphawave jobs on the chopping block a year after $2.4B takeover",
-"url": "https://www.theregister.com/systems/2026/12/18/qualcomm-puts-alphawave-jobs-on-the-chopping-block-a-year-after-24b-takeover/5317696",
-"published": "2026-12-18T13:29:00Z",
-"summary": "Not much Christmas cheer for staff at chipmaker's datacenter business",
-"source": "The Register"
-},
-{
 "title": "An unprecedented year in audio – here's my list of the best headphones and IEMs of 2026",
 "url": "https://www.creativebloq.com/features/an-unprecedented-year-in-audio-heres-my-list-of-the-best-headphones-and-iems-of-2026",
 "published": "2026-12-18T13:28:26Z",
@@ -1935,13 +1795,6 @@
 "source": "MIT Technology Review"
 },
 {
-"title": "'Techflation' will swallow much of next year's IT budget increases",
-"url": "https://www.theregister.com/on-prem/2026/12/18/techflation-will-swallow-much-of-next-years-it-budget-increases/5317619",
-"published": "2026-12-18T12:29:00Z",
-"summary": "IDC reckons higher prices will absorb 40% of extra spending among firms planning significant rises",
-"source": "The Register"
-},
-{
 "title": "GitLab Demonstrates Governed Agentic Engineering across the Software Development Lifecycle",
 "url": "https://www.infoq.com/news/2026/12/gitlab-agentic-engineering-sdlc/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
 "published": "2026-12-18T12:00:00Z",
@@ -1949,32 +1802,11 @@
 "source": "InfoQ"
 },
 {
-"title": "Three UK councils suffer disruption amid suspected NemesIIS fallout",
-"url": "https://www.theregister.com/security/2026/12/18/three-uk-councils-suffer-disruption-amid-suspected-nemesiis-fallout/5317639",
-"published": "2026-12-18T11:45:00Z",
-"summary": "South Cambridgeshire restores services while Cambridge and Huntingdonshire work through remaining outages",
-"source": "The Register"
-},
-{
-"title": "Enterprises eye PostgreSQL escape route from Oracle",
-"url": "https://www.theregister.com/databases/2026/12/18/enterprises-eye-postgresql-escape-route-from-oracle/5317213",
-"published": "2026-12-18T11:00:00Z",
-"summary": "Survey finds strong interest in open source database, but skills gaps and application compatibility complicate the move",
-"source": "The Register"
-},
-{
 "title": "Presentation: Use For",
 "url": "https://www.infoq.com/presentations/rust-lifetimes-polonius-variance-guide/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
 "published": "2026-12-18T11:00:00Z",
 "summary": "Ethan Brierley shares an origin-based model for mastering Rust lifetimes using Polonius and sets of loans. Moving beyond basic scope lines, he breaks down the mechanics of referencing, covariance…",
 "source": "InfoQ"
-},
-{
-"title": "When changing a Windows network setting could set your laptop on fire",
-"url": "https://www.theregister.com/offbeat/2026/12/18/when-changing-a-windows-network-setting-could-set-your-laptop-on-fire/5317284",
-"published": "2026-12-18T10:15:00Z",
-"summary": "One developer needed ten computers to fix a bug with a hardware body count",
-"source": "The Register"
 },
 {
 "title": "Why people aren’t always on board with longevity research",
@@ -1996,13 +1828,6 @@
 "published": "2026-12-18T10:00:00Z",
 "summary": "From a new racing game by former Forza Horizon developers to a long-lost RPG finally returning, these are the games I'm most excited to play in 2027.",
 "source": "Creative Bloq"
-},
-{
-"title": "Blue Badge holders' personal details exposed in parking supplier breach",
-"url": "https://www.theregister.com/security/2026/12/18/blue-badge-holders-personal-details-exposed-in-parking-supplier-breach/5317266",
-"published": "2026-12-18T09:30:00Z",
-"summary": "APCOA warns customers addresses, vehicle registrations, and transaction histories affected, but payment data untouched",
-"source": "The Register"
 },
 {
 "title": "Huion’s Christmas sale cuts up to £600 off its best drawing tablets",
