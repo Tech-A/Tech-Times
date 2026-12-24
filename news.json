@@ -1,7 +1,84 @@
 {
-"updated": "2026-12-24T01:46:35.367731Z",
-"count": 313,
+"updated": "2026-12-24T08:30:32.076425Z",
+"count": 325,
 "items": [
+{
+"title": "'Twas The Night Before Tom's Christmas 2026",
+"url": "https://www.tomshardware.com/tech-industry/twas-the-night-before-toms-christmas-2026",
+"published": "2026-12-24T08:01:00Z",
+"summary": "Enjoy the 2026 holiday poem from the editors of Tom's Hardware.",
+"source": "Tom's Hardware"
+},
+{
+"title": "Filament vs Resin: The 3D printing debate unpacked",
+"url": "https://www.creativebloq.com/features/filament-vs-resin-the-3d-printing-debate-unpacked",
+"published": "2026-12-24T08:00:00Z",
+"summary": "Filament and resin materials offer distinct advantages and disadvantages when it comes to 3D printing. We unpack the major differences and explore considerations of materials, safety, and space.",
+"source": "Creative Bloq"
+},
+{
+"title": "SpaceX says it throttled Ukraine's Starlink connection due to unauthorized drone use",
+"url": "https://www.engadget.com/2356123/spacex-throttled-ukraine-starlink-connection-unauthorized-drone-use/",
+"published": "2026-12-24T07:53:55Z",
+"summary": "SpaceX has issued a lengthy explanation on why it slowed down Ukraine's Starlink internet connection.",
+"source": "Engadget"
+},
+{
+"title": "Skullet: A New Open-Source Library for Smart Skeleton States Across React, Vue, and Svelte",
+"url": "https://www.infoq.com/news/2026/12/skullet-skeleton-loader-react/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+"published": "2026-12-24T07:19:00Z",
+"summary": "Skullet is an open-source library by Lochie Axon that generates skeleton loading states automatically. It measures content rendered unseen, using sample data, and traces a matching placeholder. It…",
+"source": "InfoQ"
+},
+{
+"title": "A language for nobody",
+"url": "https://sidebar.io/out/50275?ref=rss",
+"published": "2026-12-24T05:01:00Z",
+"summary": "Agents now fork Rust's compiler and build whole languages for other agents, raising the question of what happens to human language.",
+"source": "Sidebar"
+},
+{
+"title": "Nocamera: a MacBook that sees color through its screen",
+"url": "https://sidebar.io/out/50276?ref=rss",
+"published": "2026-12-24T05:01:00Z",
+"summary": "Hold anything against a MacBook's screen and nocamera tells you its color, read by the light sensor beside the camera. The camera stays off. Free and open source.",
+"source": "Sidebar"
+},
+{
+"title": "Books from the Steve Jobs archive",
+"url": "https://sidebar.io/out/50277?ref=rss",
+"published": "2026-12-24T05:01:00Z",
+"summary": "Includes Make Something Wonderful, a curated collection of speeches, correspondence, and photographs from Steve Jobs revealing his approach to life and work with Apple and Pixar.",
+"source": "Sidebar"
+},
+{
+"title": "Absorbing friction for others",
+"url": "https://sidebar.io/out/50278?ref=rss",
+"published": "2026-12-24T05:01:00Z",
+"summary": "Designers absorb friction so users don't feel it, which makes good design hard to notice, measure or reward compared to shipping code.",
+"source": "Sidebar"
+},
+{
+"title": "Brutalism and the Walkman inform design of Nothing's first AI product",
+"url": "https://sidebar.io/out/50279?ref=rss",
+"published": "2026-12-24T05:01:00Z",
+"summary": "How Brutalism and the Walkman shaped the look of Nothing's first AI product, a pair of earbuds, as covered by Dezeen.",
+"source": "Sidebar"
+},
+{
+"title": "Skylight",
+"url": "https://www.producthunt.com/products/skylight-5",
+"published": "2026-12-24T03:10:34Z",
+"summary": "An open source island for Windows, Mac and Linux Discussion | Link",
+"source": "Product Hunt"
+},
+{
+"title": "PlainReq",
+"url": "https://www.producthunt.com/products/plainreq",
+"published": "2026-12-24T01:44:01Z",
+"summary": "Local Git-native .http API client for VS Code & Cursor Discussion | Link",
+"source": "Product Hunt"
+},
 {
 "title": "In Memoriam: Clint Eastwood",
 "url": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
@@ -122,6 +199,20 @@
 "source": "BleepingComputer"
 },
 {
+"title": "Fastdive",
+"url": "https://www.producthunt.com/products/fastdive",
+"published": "2026-12-23T20:16:52Z",
+"summary": "Talk to your Mac: it sees your screen and does the work Discussion | Link",
+"source": "Product Hunt"
+},
+{
+"title": "Clips Collect",
+"url": "https://www.producthunt.com/products/clips-collect",
+"published": "2026-12-23T20:02:40Z",
+"summary": "Chord diagrams that sync to your guitar videos Discussion | Link",
+"source": "Product Hunt"
+},
+{
 "title": "YouTuber plays GTA 6 on a pregnancy test before Rockstar announces the PC version — custom software sends Xbox gameplay to a 160 x 80 screen",
 "url": "https://www.tomshardware.com/video-games/pc-gaming/youtuber-plays-gta-6-on-a-pregnancy-test-before-rockstar-announces-the-pc-version-custom-software-sends-xbox-gameplay-to-a-160-x-80-screen",
 "published": "2026-12-23T20:00:00Z",
@@ -220,11 +311,39 @@
 "source": "The Register"
 },
 {
+"title": "n8n Werk",
+"url": "https://www.producthunt.com/products/n8n-io",
+"published": "2026-12-23T18:21:45Z",
+"summary": "Run coding agents and bots in one open-source workspace Discussion | Link",
+"source": "Product Hunt"
+},
+{
+"title": "Railway Express",
+"url": "https://www.producthunt.com/products/railway-2",
+"published": "2026-12-23T18:20:09Z",
+"summary": "Give every coding agent its own copy of your cloud stack Discussion | Link",
+"source": "Product Hunt"
+},
+{
 "title": "Netflix just dropped an action-packed trailer for season two of 3 Body Problem",
 "url": "https://www.engadget.com/2355619/netflix-just-dropped-an-action-packed-trailer-for-season-two-of-3-body-problem/",
 "published": "2026-12-23T18:20:02Z",
 "summary": "It premieres January 14.",
 "source": "Engadget"
+},
+{
+"title": "Stream My Drone",
+"url": "https://www.producthunt.com/products/dji-live-bridge",
+"published": "2026-12-23T18:16:17Z",
+"summary": "Live stream your DJI drone from your phone, no computer Discussion | Link",
+"source": "Product Hunt"
+},
+{
+"title": "Flights by The Weather Channel",
+"url": "https://www.producthunt.com/products/flights-by-the-weather-channel",
+"published": "2026-12-23T18:15:22Z",
+"summary": "Know why your flight is late, not only that it is Discussion | Link",
+"source": "Product Hunt"
 },
 {
 "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
@@ -269,6 +388,13 @@
 "source": "Engadget"
 },
 {
+"title": "Roblox Build",
+"url": "https://www.producthunt.com/products/roblox",
+"published": "2026-12-23T17:44:23Z",
+"summary": "Describe a game and Roblox builds it, right on your phone Discussion | Link",
+"source": "Product Hunt"
+},
+{
 "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
 "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
 "published": "2026-12-23T17:40:49Z",
@@ -281,6 +407,13 @@
 "published": "2026-12-23T17:40:00Z",
 "summary": "Acer delivers a professional monitor with 5K 5120x2880 pixels that’s suitable for casual gaming with a 72 Hz refresh rate and 144 Hz in QHD resolution. It also has factory-calibrated color modes…",
 "source": "Tom's Hardware"
+},
+{
+"title": "21st",
+"url": "https://www.producthunt.com/products/21st-dev-the-npm-for-design-engineers",
+"published": "2026-12-23T17:39:21Z",
+"summary": "Teach your coding agent your design taste Discussion | Link",
+"source": "Product Hunt"
 },
 {
 "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
@@ -575,6 +708,13 @@
 "published": "2026-12-23T13:30:00Z",
 "summary": "Identity and access management firm Okta has detected a new pattern of agentic AI-driven attacks against semiconductor companies and U.S. government institutions from a group that it believes is…",
 "source": "Tom's Hardware"
+},
+{
+"title": "OpenSurgery",
+"url": "https://www.producthunt.com/products/opensurgery",
+"published": "2026-12-23T13:19:59Z",
+"summary": "Take over a simulated gallbladder operation in your browser Discussion | Link",
+"source": "Product Hunt"
 },
 {
 "title": "Latest SteamOS preview makes Nvidia GPUs workable at last",
@@ -892,6 +1032,20 @@
 "source": "Product Hunt"
 },
 {
+"title": "ChatGPT Dot for Meetings",
+"url": "https://www.producthunt.com/products/openai",
+"published": "2026-12-23T05:49:32Z",
+"summary": "An AI meeting assistant that acts on your next steps Discussion | Link",
+"source": "Product Hunt"
+},
+{
+"title": "Prismfold",
+"url": "https://www.producthunt.com/products/prismfold",
+"published": "2026-12-23T05:20:00Z",
+"summary": "A kaleidoscope camera you play by folding your iPhone Discussion | Link",
+"source": "Product Hunt"
+},
+{
 "title": "We are entering the software singularity",
 "url": "https://sidebar.io/out/50270?ref=rss",
 "published": "2026-12-23T05:01:00Z",
@@ -1067,13 +1221,6 @@
 "source": "9to5Mac"
 },
 {
-"title": "Bob",
-"url": "https://www.producthunt.com/products/bob-6",
-"published": "2026-12-22T21:58:17Z",
-"summary": "Open-source 3D engine your AI agent can drive Discussion | Link",
-"source": "Product Hunt"
-},
-{
 "title": "Devin for iPhone and iPad",
 "url": "https://www.producthunt.com/products/devin-by-cognition",
 "published": "2026-12-22T21:58:12Z",
@@ -1228,13 +1375,6 @@
 "source": "BleepingComputer"
 },
 {
-"title": "SpareScope",
-"url": "https://www.producthunt.com/products/sparescope",
-"published": "2026-12-22T18:04:56Z",
-"summary": "Turn a spare phone into a PCB microscope in your browser Discussion | Link",
-"source": "Product Hunt"
-},
-{
 "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
 "url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
 "published": "2026-12-22T18:00:43Z",
@@ -1246,13 +1386,6 @@
 "url": "https://www.engadget.com/2354266/fitbit-inspire-3-still-worth-buying-2026/",
 "published": "2026-12-22T18:00:00Z",
 "summary": "You have a lot of fitness tracker options, and the Google Fitbit Inspire 3 remains a contender. Whether it's still worth it depends on your fitness needs.",
-"source": "Engadget"
-},
-{
-"title": "Thin laptops are great, but there are a few drawbacks to consider before buying",
-"url": "https://www.engadget.com/2347923/thin-laptop-drawbacks-to-consider-before-buying/",
-"published": "2026-12-22T17:45:00Z",
-"summary": "Ultralight laptops have fixed most of their old flaws, yet a few trade-offs remain that could matter depending on how you work and how long you keep one.",
 "source": "Engadget"
 },
 {
@@ -1466,13 +1599,6 @@
 "source": "InfoQ"
 },
 {
-"title": "Gigabyte laptop owner wakes up to bubbled, melted keycaps after leaving laptop asleep overnight",
-"url": "https://www.tomshardware.com/laptops/gigabyte-laptop-owner-wakes-up-to-bubbled-melted-keycaps-after-leaving-laptop-asleep-overnight-fans-stay-off-in-modern-standby-as-pbt-keys-start-melting-at-40-c",
-"published": "2026-12-22T13:47:40Z",
-"summary": "A Gigabyte Aorus 15 XE4 was found with its keycaps warped and melted after being left closed without being shut down overnight.",
-"source": "Tom's Hardware"
-},
-{
 "title": "Speechless",
 "url": "https://www.producthunt.com/products/speechless-2",
 "published": "2026-12-22T13:45:16Z",
@@ -1599,13 +1725,6 @@
 "source": "Creative Bloq"
 },
 {
-"title": "Starship Tracker",
-"url": "https://www.producthunt.com/products/starship-tracker",
-"published": "2026-12-22T11:56:36Z",
-"summary": "See where SpaceX's Starship is and replay every flight Discussion | Link",
-"source": "Product Hunt"
-},
-{
 "title": "Workplaces Are Cracking Down on Jerks Who Hog the EV Chargers",
 "url": "https://www.wired.com/story/workplaces-are-cracking-down-on-jerks-who-hog-the-ev-chargers/",
 "published": "2026-12-22T11:30:00Z",
@@ -1674,13 +1793,6 @@
 "published": "2026-12-22T10:34:00Z",
 "summary": "The 'more eyes on the code' idea is amplified with LLMs",
 "source": "The Register"
-},
-{
-"title": "MusicXML Singer",
-"url": "https://www.producthunt.com/products/musicxml-singer",
-"published": "2026-12-22T10:03:41Z",
-"summary": "Hear every choir part sung, by you or by your AI agent Discussion | Link",
-"source": "Product Hunt"
 },
 {
 "title": "Pebble Time 2 Review: Long Battery Life and Open-Source Fun",
@@ -1753,13 +1865,6 @@
 "source": "InfoQ"
 },
 {
-"title": "Playyy",
-"url": "https://www.producthunt.com/products/playyy",
-"published": "2026-12-22T07:01:36Z",
-"summary": "Create editable designs, decks & sites on one AI canvas Discussion | Link",
-"source": "Product Hunt"
-},
-{
 "title": "Claude 3D Builds",
 "url": "https://www.producthunt.com/products/claude",
 "published": "2026-12-22T06:55:12Z",
@@ -1781,17 +1886,17 @@
 "source": "Sidebar"
 },
 {
-"title": "The collapse of insects",
-"url": "https://sidebar.io/out/50268?ref=rss",
-"published": "2026-12-22T05:01:00Z",
-"summary": "The most diverse group of organisms on the planet are in trouble and the consequences could be dire.",
-"source": "Sidebar"
-},
-{
 "title": "Microinteraction examples in CSS & JS",
 "url": "https://sidebar.io/out/50266?ref=rss",
 "published": "2026-12-22T05:01:00Z",
 "summary": "Explore interactive UI microinteractions with live demos, timing notes, accessibility considerations, and copyable HTML, CSS, and JavaScript.",
+"source": "Sidebar"
+},
+{
+"title": "The collapse of insects",
+"url": "https://sidebar.io/out/50268?ref=rss",
+"published": "2026-12-22T05:01:00Z",
+"summary": "The most diverse group of organisms on the planet are in trouble and the consequences could be dire.",
 "source": "Sidebar"
 },
 {
@@ -1928,6 +2033,13 @@
 "source": "InfoQ"
 },
 {
+"title": "git.gp",
+"url": "https://www.producthunt.com/products/git-gp",
+"published": "2026-12-21T18:15:49Z",
+"summary": "Turn your GitHub commits into a racing game Discussion | Link",
+"source": "Product Hunt"
+},
+{
 "title": "A Far-Right Hero Emerged in Arizona Over the Weekend. It Wasn’t JD Vance",
 "url": "https://www.wired.com/story/a-far-right-hero-emerged-in-arizona-over-the-weekend-it-wasnt-jd-vance/",
 "published": "2026-12-21T18:11:26Z",
@@ -1977,13 +2089,6 @@
 "source": "Creative Bloq"
 },
 {
-"title": "Mistral 5",
-"url": "https://www.producthunt.com/products/mistral-7b",
-"published": "2026-12-21T16:03:01Z",
-"summary": "Open-weight frontier models for agentic and coding workloads Discussion | Link",
-"source": "Product Hunt"
-},
-{
 "title": "Why longer lifecycles, not bigger budgets, are the answer to rising infrastructure hardware costs",
 "url": "https://www.theregister.com/storage/2026/12/21/sponsored-why-longer-lifecycles-not-bigger-budgets-are-the-answer-to-rising-infrastructure-hardware-costs/5317236",
 "published": "2026-12-21T16:00:00Z",
@@ -2003,13 +2108,6 @@
 "published": "2026-12-21T15:39:00Z",
 "summary": "The last resort if all else fails to cure your 99% hang. Sounds familiar...",
 "source": "The Register"
-},
-{
-"title": "Storybook Releases Version 11 with Agent Skills, CSF 4 Factories and a Headless CLI",
-"url": "https://www.infoq.com/news/2026/12/storybook-11-agent-skills/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-"published": "2026-12-21T15:39:00Z",
-"summary": "Chromatic has released Storybook 11, which adds support for AI coding agents. It includes four agent skills, a headless CLI, stable CSF 4 type-safe stories, and improved docgen across major…",
-"source": "InfoQ"
 },
 {
 "title": "Adobe listened – NYT lifts Photoshop ban after addition of 'AI-off switch'",
@@ -2103,13 +2201,6 @@
 "source": "Creative Bloq"
 },
 {
-"title": "2026 was the year Apple finally became fun again",
-"url": "https://www.creativebloq.com/news/2026-was-the-year-apple-finally-became-fun-again",
-"published": "2026-12-21T09:00:00Z",
-"summary": "From the iPhone Duo to the MacBook Neo, Apple finally flipped the hardware script this year.",
-"source": "Creative Bloq"
-},
-{
 "title": "Code scanning webhook for completed SARIF uploads",
 "url": "https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion/",
 "published": "2026-12-21T08:46:08Z",
@@ -2166,10 +2257,10 @@
 "source": "Sidebar"
 },
 {
-"title": "Browser use Permission Layer for agents",
-"url": "https://www.producthunt.com/products/browser-use-permission-layer-for-agents",
-"published": "2026-12-20T23:08:44Z",
-"summary": "De-risk browser use for your agents Discussion | Link",
+"title": "Pulse Browser",
+"url": "https://www.producthunt.com/products/rescuetime",
+"published": "2026-12-21T03:12:35Z",
+"summary": "Scroll with purpose. Browse with focus Discussion | Link",
 "source": "Product Hunt"
 },
 {
@@ -2184,13 +2275,6 @@
 "url": "https://www.producthunt.com/products/tracex",
 "published": "2026-12-20T09:21:54Z",
 "summary": "Record a bug, get the root cause and the fix Discussion | Link",
-"source": "Product Hunt"
-},
-{
-"title": "Statefold",
-"url": "https://www.producthunt.com/products/statefold-2",
-"published": "2026-12-20T08:33:55Z",
-"summary": "Run Claude Code, Codex and more in the cloud, on your plan Discussion | Link",
 "source": "Product Hunt"
 }
 ]
