@@ -1,7 +1,168 @@
 {
-"updated": "2026-12-24T16:13:40.525294Z",
+"updated": "2026-12-24T21:23:49.932223Z",
 "count": 321,
 "items": [
+{
+"title": "iOS 27 added a handy iCloud Photos feature that’s perfect for the holidays",
+"url": "https://9to5mac.com/2026/12/24/ios-27-icloud-photos-sync-immediately/",
+"published": "2026-12-24T21:04:38Z",
+"summary": "Ever take a photo on your iPhone and reach for your iPad or Mac to edit it, only to discover that it hasn’t synced to iCloud yet? iOS 27 introduces a solution that’s especially useful around the…",
+"source": "9to5Mac"
+},
+{
+"title": "4 new Tesla models making their debut in 2027",
+"url": "https://www.engadget.com/2356089/tesla-new-models-debut-2027/",
+"published": "2026-12-24T21:00:00Z",
+"summary": "What does Tesla have in store for 2027? Minor tweaks, a new model variant, a brand-new car and a final farewell to one of the most divisive vehicles ever.",
+"source": "Engadget"
+},
+{
+"title": "OpenFrogNano-4B is a Tiny Coding Agents Built Using Loop RL that Outperforms its Qwen3.5-4 Foundatio",
+"url": "https://www.infoq.com/news/2026/12/openfrognano-4b-coding-agent/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+"published": "2026-12-24T21:00:00Z",
+"summary": "OpenFrogNano-4B is an open-source, 4-billion-parameter coding agent based on Qwen3.5-4. It reproduces and extends Microsoft's FrogNano-4B research by releasing the complete training pipeline…",
+"source": "InfoQ"
+},
+{
+"title": "AI tech companies now seek up to 7-year long-term memory supply agreements, report says — customers from mobile, automotive industries also locking down multi-year contracts to secure memory chips",
+"url": "https://www.tomshardware.com/tech-industry/semiconductors/ai-tech-companies-now-seek-up-to-7-year-long-term-memory-supply-agreements-report-says-customers-from-mobile-automotive-industries-also-locking-down-multi-year-contracts-to-secure-memory-chips",
+"published": "2026-12-24T21:00:00Z",
+"summary": "AI tech companies want to ensure that they have a continuous supply of memory chips to avoid costly delays for their data center projects because of a lack of supply.",
+"source": "Tom's Hardware"
+},
+{
+"title": "Two Apple TV fireplace apps to make your home feel a little more festive",
+"url": "https://9to5mac.com/2026/12/24/best-apple-tv-fireplace-apps/",
+"published": "2026-12-24T20:41:10Z",
+"summary": "One of my favorite things about the Apple TV 4K around Christmas is turning the biggest screen in the house into a fireplace. Judging by the App Store charts on Christmas Eve, I’m not alone.…",
+"source": "9to5Mac"
+},
+{
+"title": "Singapore healthcare data breach impacts 1.1 million people",
+"url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+"published": "2026-12-24T20:35:45Z",
+"summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack.…",
+"source": "BleepingComputer"
+},
+{
+"title": "Buyer opens used MSI GTX 1650 to find double-sided tape ‘cooling’ the VRAM chips — uneven strips sit atop leftover thermal pad material",
+"url": "https://www.tomshardware.com/pc-components/gpus/used-msi-geforce-gtx-1650-teardown-uncovers-double-sided-tape-cooling-the-vram-uneven-strips-sit-atop-worn-thermal-pads",
+"published": "2026-12-24T20:30:00Z",
+"summary": "A Redditor repasting a second-hand MSI GeForce GTX 1650 Ventus found double-sided tape on the card’s VRAM.",
+"source": "Tom's Hardware"
+},
+{
+"title": "Brand-new Android handhelds ship with up to 60% storage wear, pointing to reused flash in new devices — FlashScope flags Samsung UFS chips from 2021 and 2022",
+"url": "https://www.tomshardware.com/video-games/handheld-gaming/brand-new-android-handhelds-report-up-to-60-percent-flash-wear-pointing-to-used-flash-in-new-devices-flashscope-flags-samsung-ufs-chips-from-2021-and-2022-in-anbernic-and-mangmi-devices",
+"published": "2026-12-24T20:00:00Z",
+"summary": "It's not completely clear that this is a problem, so far, but it's also not certain that it isn't.",
+"source": "Tom's Hardware"
+},
+{
+"title": "Dutch court bans Meta 'pervert glasses'",
+"url": "https://www.theregister.com/personal-tech/2026/12/24/dutch-court-bans-meta-pervert-glasses/5318437",
+"published": "2026-12-24T19:46:48Z",
+"summary": "He sees you when you're sleeping. He knows when you're awake. But, at least in the Netherlands, Santa's elves won't be using Meta Ray-Bans to do it",
+"source": "The Register"
+},
+{
+"title": "Automations cron trigger and more in Copilot for JetBrains",
+"url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/",
+"published": "2026-12-24T19:35:18Z",
+"summary": "This update brings inline chat handoff, more scheduling options for automations, and new ways to start remote sessions in GitHub Copilot for JetBrains. It also adds MCP elicitation support and lets…",
+"source": "GitHub Changelog"
+},
+{
+"title": "Apple TV reportedly cancels multiple shows, including ‘Dark Matter’ and ‘Loot’",
+"url": "https://9to5mac.com/2026/12/24/apple-tv-reportedly-cancels-multiple-shows-including-dark-matter-and-loot/",
+"published": "2026-12-24T19:29:29Z",
+"summary": "After canceling Palm Royale and deciding not to move forward with a second season of Dope Thief earlier this year, Apple TV has reportedly pulled the plug on nine more shows. Here’s the full list.…",
+"source": "9to5Mac"
+},
+{
+"title": "ARTEX agents posed as an Air Force colonel to self-register on a DoD platform",
+"url": "https://www.theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429",
+"published": "2026-12-24T19:24:22Z",
+"summary": "AI tools followed penetration-testing safety protocols while targeting organizations that never authorized the tests",
+"source": "The Register"
+},
+{
+"title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
+"url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
+"published": "2026-12-24T18:44:38Z",
+"summary": "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs",
+"source": "Ars Technica"
+},
+{
+"title": "South Korean memory giant SK Hynix earmarks $10B for AI expansion",
+"url": "https://www.theregister.com/systems/2026/12/24/south-korean-memory-giant-sk-hynix-earmarks-10b-for-ai-expansion/5318424",
+"published": "2026-12-24T18:28:16Z",
+"summary": "Oh, you thought this was good news for memory pricing? Check back in three to five years",
+"source": "The Register"
+},
+{
+"title": "Apple Watch gets new fitness-focused ad: ‘Quitting is comfortable. Don’t give in.’",
+"url": "https://9to5mac.com/2026/12/24/apple-watch-gets-new-fitness-focused-ad-quitting-is-comfortable-dont-give-in/",
+"published": "2026-12-24T18:08:37Z",
+"summary": "Apple is getting a head start on New Year’s resolutions with a new video promoting the Apple Watch Series 12 ( $309, reg. $399 ). The emphasis this time is on sticking with your fitness goals…",
+"source": "9to5Mac"
+},
+{
+"title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+"url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+"published": "2026-12-24T18:00:00Z",
+"summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic…",
+"source": "The Verge"
+},
+{
+"title": "4 downsides of using solar thermal energy you should know about",
+"url": "https://www.engadget.com/2349952/downsides-of-using-solar-thermal-energy/",
+"published": "2026-12-24T17:45:00Z",
+"summary": "Heating with solar thermal energy has some efficiency benefits, but it also comes with limitations and costs that may make the investment not worth it.",
+"source": "Engadget"
+},
+{
+"title": "What Santa Claus can teach brands about staying true without standing still",
+"url": "https://www.creativebloq.com/features/what-santa-claus-can-teach-brands-about-staying-true-without-standing-still",
+"published": "2026-12-24T17:00:00Z",
+"summary": "There’s a lot to learn from the many faces of St. Nick.",
+"source": "Creative Bloq"
+},
+{
+"title": "What happens when our tools start thinking with us?",
+"url": "https://uxdesign.cc/what-happens-when-our-tools-start-thinking-with-us-f18eefa17e6c?source=rss----138adf9c44c---4",
+"published": "2026-12-24T16:51:28Z",
+"summary": "On the things we think with, the conditions in which ideas emerge, and the kinds of creators we might become. Continue reading on UX Collective »",
+"source": "UX Collective"
+},
+{
+"title": "Apply mitigations now for this unpatched Windows SMB bug",
+"url": "https://www.theregister.com/security/2026/12/24/apply-mitigations-now-for-this-unpatched-windows-smb-bug/5318418",
+"published": "2026-12-24T16:48:25Z",
+"summary": "Publicly disclosed, but no known exploitation - yet",
+"source": "The Register"
+},
+{
+"title": "Microsoft to bring native NVMe driver to Windows 11, dramatically improving SSD performance and reducing CPU usage — new driver ships alongside improvements for psuedo-SLC drives to Windows Insiders",
+"url": "https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders",
+"published": "2026-12-24T16:43:48Z",
+"summary": "After introducing a native NVMe driver to Windows Server last year, Microsoft confirms it's working on bringing the driver to Windows 11. In early tests, the driver shows significant improvements in…",
+"source": "Tom's Hardware"
+},
+{
+"title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
+"url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
+"published": "2026-12-24T16:38:02Z",
+"summary": "Maven Pet turns your pet's collar into a Fitbit with a chatbot.",
+"source": "TechCrunch"
+},
+{
+"title": "Singapore plans charges against Megaspeed",
+"url": "https://www.engadget.com/2356265/singapore-plans-charges-against-megaspeed/",
+"published": "2026-12-24T16:13:19Z",
+"summary": "Singaporean authorities have been investigating the company at the center of the NVIDIA scandal since 2025.",
+"source": "Engadget"
+},
 {
 "title": "Why tech made us feel insane this year",
 "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
@@ -10,7 +171,7 @@
 "source": "TechCrunch"
 },
 {
-"title": "120-year-old Xerox's shares rocket 110% as printed documents expected to protect against AI-powered cyberattacks — investors turn to offline paper and Kodak's 500-year microfilm as digital security hedges",
+"title": "120-year-old Xerox's shares rocket 110% as printed documents expected to protect against AI-powered cyberattacks",
 "url": "https://www.tomshardware.com/tech-industry/cyber-security/120-year-old-xeroxs-shares-rocket-110-percent-as-printed-documents-expected-to-protect-against-ai-powered-cyberattacks-investors-turn-to-offline-paper-and-kodaks-500-year-microfilm-as-digital-security-hedges",
 "published": "2026-12-24T15:50:00Z",
 "summary": "Investors are betting that printed paper could protect companies against cyberattack-driven data loss.",
@@ -45,7 +206,7 @@
 "source": "The Verge"
 },
 {
-"title": "Pentagon bans US military from buying Bambu Lab, Creality, and Elegoo 3D printers — bars military purchases of popular Chinese brands with no expiration date, no general waiver",
+"title": "Pentagon bans US military from buying Bambu Lab, Creality, and Elegoo 3D printers",
 "url": "https://www.tomshardware.com/3d-printing/pentagon-bans-us-military-from-buying-bambu-lab-creality-and-elegoo-3d-printers-bars-military-purchases-of-popular-chinese-brands-with-no-expiration-date-no-general-waiver",
 "published": "2026-12-24T15:20:00Z",
 "summary": "The Pentagon just released a memo detailing how Section 849 of the 2026 NDAA, which bans certain 3D printers from military use, should be implemented.",
@@ -472,10 +633,10 @@
 "source": "Engadget"
 },
 {
-"title": "Google wins the award for 2026's most subtle logo redesign",
+"title": "The Google logo redesign is so subtle that almost nobody noticed",
 "url": "https://www.creativebloq.com/news/google-wins-the-award-for-2026s-most-subtle-logo-redesign",
 "published": "2026-12-24T09:00:00Z",
-"summary": "The changes were so small almost nobody noticed.",
+"summary": "Tiny refinements align the design with the rest of Google's branding.",
 "source": "Creative Bloq"
 },
 {
@@ -743,13 +904,6 @@
 "published": "2026-12-23T18:51:10Z",
 "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers…",
 "source": "TechCrunch"
-},
-{
-"title": "The Kobo Libra Colour is a great Kindle alternative that’s $30 off today",
-"url": "https://www.theverge.com/gadgets/1062176/kobo-libra-colour-e-reader-holiday-2026-deal-sale",
-"published": "2026-12-23T18:47:35Z",
-"summary": "Whether you’re looking for something to keep you entertained on a long flight or you’re resolved to read more in the new year, the Kobo Libra Colour is one of the more versatile e-readers you can…",
-"source": "The Verge"
 },
 {
 "title": "6 things to consider before building a website with AI",
@@ -1130,25 +1284,11 @@
 "source": "BleepingComputer"
 },
 {
-"title": "China-aligned hacking group reportedly deploys agentic AI attacks against chipmakers and government agencies in the US",
-"url": "https://www.tomshardware.com/tech-industry/cyber-security/china-aligned-hacking-group-reportedly-deploys-agentic-ai-attacks-against-chipmakers-and-government-agencies-in-the-us-artex-pentesting-tool-exploits-poor-security-policies-to-gain-access-at-a-range-of-institutions",
-"published": "2026-12-23T13:30:00Z",
-"summary": "Identity and access management firm Okta has detected a new pattern of agentic AI-driven attacks against semiconductor companies and U.S. government institutions from a group that it believes is…",
-"source": "Tom's Hardware"
-},
-{
 "title": "OpenSurgery",
 "url": "https://www.producthunt.com/products/opensurgery",
 "published": "2026-12-23T13:19:59Z",
 "summary": "Take over a simulated gallbladder operation in your browser Discussion | Link",
 "source": "Product Hunt"
-},
-{
-"title": "Latest SteamOS preview makes Nvidia GPUs workable at last",
-"url": "https://www.tomshardware.com/software/linux/latest-steamos-preview-makes-nvidia-gpus-workable-at-last-near-stable-support-comes-with-the-caveat-of-an-awkward-installation-process",
-"published": "2026-12-23T13:18:13Z",
-"summary": "Valve bills SteamOS 3.10.2 as \"a small update,\" but Reddit users say it unlocks near-stable Nvidia GPU support and doesn't require any hacky workarounds. It's a meaningful step toward the…",
-"source": "Tom's Hardware"
 },
 {
 "title": "Are you wasting money on subscriptions? Make these three checks",
@@ -1177,27 +1317,6 @@
 "published": "2026-12-23T13:03:00Z",
 "summary": "It was acceptable in the '80s: Imagine being tasked with explaining what this mysterious beeping box could actually do...",
 "source": "The Register"
-},
-{
-"title": "Tech's biggest winners of 2026",
-"url": "https://www.engadget.com/2354734/tech-biggest-winners-of-2026/",
-"published": "2026-12-23T13:00:00Z",
-"summary": "From a cheaper MacBook to weird little AI guys, here's what caught our eye this year.",
-"source": "Engadget"
-},
-{
-"title": "Kioxia is teaching off-the-shelf SSDs to self-heal at up to 150°C in orbit",
-"url": "https://www.tomshardware.com/pc-components/ssds/kioxia-is-teaching-off-the-shelf-ssds-to-self-heal-at-up-to-150-c-in-orbit-japan-backed-project-targets-orbiting-data-centers-and-cosmic-ray-resilience",
-"published": "2026-12-23T13:00:00Z",
-"summary": "Kioxia won JAXA funding to develop SSD firmware that uses high temperatures in low-Earth orbit to restore worn flash memory.",
-"source": "Tom's Hardware"
-},
-{
-"title": "Save $456 on a new PC build with 32GB of memory with this bundle",
-"url": "https://www.tomshardware.com/pc-components/save-usd456-on-a-new-pc-build-with-32gb-of-memory-with-this-bundle-ddr5-6000-ram-amd-ryzen-7-9800x3d-and-msi-mag-b850-tomahawk-for-usd849",
-"published": "2026-12-23T12:50:00Z",
-"summary": "Best Buy bundle gets you started on a powerful new gaming PC for $849",
-"source": "Tom's Hardware"
 },
 {
 "title": "FTC sues Roblox for ‘devastating consequences’ of failing to protect children",
@@ -1240,13 +1359,6 @@
 "published": "2026-12-23T12:00:00Z",
 "summary": "From pottery to candle making, these gift cards come by email, so there's no delivery to worry about.",
 "source": "Creative Bloq"
-},
-{
-"title": "Samsung Display teases bigger and brighter QD-OLED TVs for CES 2027",
-"url": "https://www.engadget.com/2355057/samsung-display-bigger-and-brighter-qd-oled-ces-2027/",
-"published": "2026-12-23T11:47:23Z",
-"summary": "Samsung Display's latest QD-OLED panel can reach a peak brightness of 5,200 nits and will eventually arrive in four sizes, including 83 inches.",
-"source": "Engadget"
 },
 {
 "title": "Stratospheric Airships Might Finally Be Ready for Prime Time",
@@ -1403,13 +1515,6 @@
 "source": "InfoQ"
 },
 {
-"title": "Grammarly agrees to pay up to $3.5 million to settle lawsuit over 'expert review' AI tool",
-"url": "https://www.engadget.com/2354978/grammarly-settle-lawsuit-expert-review-ai-tool/",
-"published": "2026-12-23T07:12:08Z",
-"summary": "Grammarly and its parent company Superhuman are paying between $3 million and $3.5 million to settle the class-action lawsuit.",
-"source": "Engadget"
-},
-{
 "title": "Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place",
 "url": "https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place/",
 "published": "2026-12-23T07:00:00Z",
@@ -1478,13 +1583,6 @@
 "published": "2026-12-23T03:34:27Z",
 "summary": "Snowy for Mac, the free app I wrote about last Christmas , now lets you fling snow around your desktop. more…",
 "source": "9to5Mac"
-},
-{
-"title": "Osaurus for iPhone and iPad",
-"url": "https://www.producthunt.com/products/osaurus",
-"published": "2026-12-23T03:26:03Z",
-"summary": "Call your agents running locally and have them call you back Discussion | Link",
-"source": "Product Hunt"
 },
 {
 "title": "Snugward",
@@ -1578,48 +1676,6 @@
 "source": "9to5Mac"
 },
 {
-"title": "Devin for iPhone and iPad",
-"url": "https://www.producthunt.com/products/devin-by-cognition",
-"published": "2026-12-22T21:58:12Z",
-"summary": "Start, steer and merge coding agent work from your phone Discussion | Link",
-"source": "Product Hunt"
-},
-{
-"title": "iPhone Duo keeps getting better with these Apple Arcade game updates",
-"url": "https://9to5mac.com/2026/12/22/iphone-duo-apple-arcade-game-updates/",
-"published": "2026-12-22T21:48:30Z",
-"summary": "Two more Apple Arcade games now take advantage of both displays on iPhone Duo. We’ve found 45 games with Duo support so far, and Apple’s App Store data points to 31 more. more…",
-"source": "9to5Mac"
-},
-{
-"title": "iOS 27.3.1 fixes iPhone flaw linked to ‘extremely sophisticated attack’",
-"url": "https://9to5mac.com/2026/12/22/ios-27-3-1-iphone-backup-flaw/",
-"published": "2026-12-22T21:43:27Z",
-"summary": "Apple says an iPhone backup flaw may have been used in an “extremely sophisticated attack” against specific individuals. The fix arrived yesterday with iOS 27.3.1 and iPadOS 27.3.1. more…",
-"source": "9to5Mac"
-},
-{
-"title": "Apple News+ subscribers just got a new perk with macOS 27.3",
-"url": "https://9to5mac.com/2026/12/22/apple-news-subscribers-just-got-a-new-perk-with-macos-27-3/",
-"published": "2026-12-22T21:39:27Z",
-"summary": "With macOS 27.3 released last week, Apple News+ subscribers in select regions can finally enjoy a feature that has been available on the iPhone for years. Here’s what’s new. more…",
-"source": "9to5Mac"
-},
-{
-"title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
-"url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
-"published": "2026-12-22T21:25:12Z",
-"summary": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several…",
-"source": "BleepingComputer"
-},
-{
-"title": "Siri AI on HomePod comes with a catch for some smart home accessories",
-"url": "https://9to5mac.com/2026/12/22/siri-ai-homepod-smart-home-accessories/",
-"published": "2026-12-22T21:21:35Z",
-"summary": "Apple says turning on Siri AI in the Home app could leave some third-party smart home accessories without Siri. The warning comes a week after HomePod software 27.3 brought Siri AI to HomePod mini 2.…",
-"source": "9to5Mac"
-},
-{
 "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
 "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
 "published": "2026-12-22T21:13:30Z",
@@ -1639,13 +1695,6 @@
 "published": "2026-12-22T20:43:51Z",
 "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
 "source": "TechCrunch"
-},
-{
-"title": "An 8-year-old Linux kernel flaw gives attackers root access",
-"url": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/",
-"published": "2026-12-22T20:30:45Z",
-"summary": "The privilege escalation flaw dates back to December 2018.",
-"source": "Ars Technica"
 },
 {
 "title": "SpaceX recovered Starship and its booster together for the first time",
@@ -1674,13 +1723,6 @@
 "published": "2026-12-22T18:00:43Z",
 "summary": "Anthropic’s Claude is getting better at writing decent patches for software vulnerabilities, not just finding bugs. But the latest numbers show defenders are still overwhelmed by flaws.",
 "source": "Wired"
-},
-{
-"title": "Ideogram 4.6 Layerize",
-"url": "https://www.producthunt.com/products/ideogram",
-"published": "2026-12-22T17:38:42Z",
-"summary": "Turn any flat image into editable layers, text included Discussion | Link",
-"source": "Product Hunt"
 },
 {
 "title": "6 benefits of building a website with WordPress",
@@ -1823,13 +1865,6 @@
 "source": "The Register"
 },
 {
-"title": "Cherrypick",
-"url": "https://www.producthunt.com/products/cherrypick-2",
-"published": "2026-12-22T13:29:56Z",
-"summary": "Turn visual references into AI-ready design instructions Discussion | Link",
-"source": "Product Hunt"
-},
-{
 "title": "ISS has cooling loop issues, 'nauts reconfigure jumper cables to shift thermal load",
 "url": "https://www.theregister.com/science/2026/12/22/iss-has-cooling-loop-issues-nauts-reconfigure-jumper-cables-to-shift-thermal-load/5318141",
 "published": "2026-12-22T13:21:56Z",
@@ -1886,13 +1921,6 @@
 "source": "The Register"
 },
 {
-"title": "SpaceX launches Starship and catches a Super Heavy Booster",
-"url": "https://www.theregister.com/science/2026/12/22/spacex-launches-starship-and-catches-a-super-heavy-booster/5318101",
-"published": "2026-12-22T12:02:00Z",
-"summary": "Whoa, we're halfway there...",
-"source": "The Register"
-},
-{
 "title": "I Don’t Have to Touch My Toilet, and Neither Should You",
 "url": "https://www.wired.com/story/i-dont-have-to-touch-my-toilet-and-neither-should-you/",
 "published": "2026-12-22T12:00:00Z",
@@ -1907,6 +1935,13 @@
 "source": "Creative Bloq"
 },
 {
+"title": "Starship Tracker",
+"url": "https://www.producthunt.com/products/starship-tracker",
+"published": "2026-12-22T11:56:36Z",
+"summary": "See where SpaceX's Starship is and replay every flight Discussion | Link",
+"source": "Product Hunt"
+},
+{
 "title": "Workplaces Are Cracking Down on Jerks Who Hog the EV Chargers",
 "url": "https://www.wired.com/story/workplaces-are-cracking-down-on-jerks-who-hog-the-ev-chargers/",
 "published": "2026-12-22T11:30:00Z",
@@ -1919,13 +1954,6 @@
 "published": "2026-12-22T11:30:00Z",
 "summary": "Despite its humble looks, Anthros' office chair is supportive, comfortable and supremely well-made, but it comes at a cost.",
 "source": "Creative Bloq"
-},
-{
-"title": "Ivanti down and out: Pulls IT service management cloud offline after AI-powered attack",
-"url": "https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108",
-"published": "2026-12-22T11:26:00Z",
-"summary": "Stolen application credentials used to rifle through customers' Microsoft environments, with no timeline for service restoration",
-"source": "The Register"
 },
 {
 "title": "The USAID Files Are Turning Into a Debacle for the Trump Administration",
@@ -1970,13 +1998,6 @@
 "source": "Wired"
 },
 {
-"title": "Open source is a big advantage for vuln detection, PostgreSQL core team member says",
-"url": "https://www.theregister.com/ai-and-ml/2026/12/22/open-source-is-a-big-advantage-for-vuln-detection-postgresql-core-team-member-says/5317930",
-"published": "2026-12-22T10:34:00Z",
-"summary": "The 'more eyes on the code' idea is amplified with LLMs",
-"source": "The Register"
-},
-{
 "title": "Pebble Time 2 Review: Long Battery Life and Open-Source Fun",
 "url": "https://www.wired.com/review/pebble-time-2/",
 "published": "2026-12-22T10:00:00Z",
@@ -1996,20 +2017,6 @@
 "published": "2026-12-22T10:00:00Z",
 "summary": "As a newsroom covering emerging technology, we were relentlessly busy in 2026. We published magazine issues on innovation, crime, nature, engineering, kids, and impossible ideas. We hosted 13…",
 "source": "MIT Technology Review"
-},
-{
-"title": "Zero coal in prod: Nine nines SLA uptime for Santa",
-"url": "https://www.theregister.com/databases/2026/12/22/zero-coal-in-prod-nine-nines-sla-uptime-for-santa/5317636",
-"published": "2026-12-22T09:30:00Z",
-"summary": "The next in our series of festive database solutions for Christmas present delivery",
-"source": "The Register"
-},
-{
-"title": "Article: AI-Assisted Discovery of Legacy Systems: Recovering Business Context and System Structure in Apache OFBiz",
-"url": "https://www.infoq.com/articles/ai-legacy-system-discovery-ofbiz/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-"published": "2026-12-22T09:00:00Z",
-"summary": "Modernizing legacy systems starts with discovery - and AI agents can speed it up without replacing human judgment. This Apache OFBiz case study covers anchoring scope to business goals, having agents…",
-"source": "InfoQ"
 },
 {
 "title": "Lego and the Design Museum is a match made in heaven",
@@ -2103,13 +2110,6 @@
 "source": "GitHub Changelog"
 },
 {
-"title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-"url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-"published": "2026-12-21T21:55:48Z",
-"summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
-"source": "TechCrunch"
-},
-{
 "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
 "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
 "published": "2026-12-21T21:52:38Z",
@@ -2159,6 +2159,13 @@
 "source": "Creative Bloq"
 },
 {
+"title": "Mistral 5",
+"url": "https://www.producthunt.com/products/mistral-7b",
+"published": "2026-12-21T16:03:01Z",
+"summary": "Open-weight frontier models for agentic and coding workloads Discussion | Link",
+"source": "Product Hunt"
+},
+{
 "title": "These are the Copilot skills GitHub employees use every day",
 "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
 "published": "2026-12-21T16:00:00Z",
@@ -2180,13 +2187,6 @@
 "source": "GitHub Changelog"
 },
 {
-"title": "Laptops made for creators: keep the creativity flowing with ProArt",
-"url": "https://www.creativebloq.com/features/laptops-made-for-creators-keep-the-creativity-flowing-with-proart",
-"published": "2026-12-21T12:34:55Z",
-"summary": "Featuring a Lumina OLED screen and revolutionary AI, power your ambition with a ProArt laptop",
-"source": "Creative Bloq"
-},
-{
 "title": "Human in the loop, GTA VI, Your idea sucks",
 "url": "https://uxdesign.cc/human-in-the-loop-gta-vi-your-idea-sucks-8583397916e3?source=rss----138adf9c44c---4",
 "published": "2026-12-21T12:07:04Z",
@@ -2205,13 +2205,6 @@
 "url": "https://uxdesign.cc/how-to-engineer-brand-visual-design-28827d8fbff5?source=rss----138adf9c44c---4",
 "published": "2026-12-21T07:56:42Z",
 "summary": "When the branding rules live inside a generator, anyone can make something new that still belongs to the brand Continue reading on UX Collective »",
-"source": "UX Collective"
-},
-{
-"title": "Speech is the next major frontier for UX and design",
-"url": "https://uxdesign.cc/speech-is-the-next-major-frontier-for-ux-and-design-4fd277226e94?source=rss----138adf9c44c---4",
-"published": "2026-12-21T07:55:56Z",
-"summary": "Why UIs may be shifting away from something you touch to something you talk to. Continue reading on UX Collective »",
 "source": "UX Collective"
 },
 {
@@ -2248,6 +2241,13 @@
 "published": "2026-12-21T05:01:00Z",
 "summary": "An L0 to L3 scale for how much a product team's worldview shifts from experience, and how tools and processes can cap that learning.",
 "source": "Sidebar"
+},
+{
+"title": "Pulse Browser",
+"url": "https://www.producthunt.com/products/rescuetime",
+"published": "2026-12-21T03:12:35Z",
+"summary": "Scroll with purpose. Browse with focus Discussion | Link",
+"source": "Product Hunt"
 }
 ]
 }
