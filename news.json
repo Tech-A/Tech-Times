@@ -1,7 +1,42 @@
 {
-"updated": "2026-12-25T01:37:35.264385Z",
-"count": 322,
+"updated": "2026-12-25T08:46:12.307431Z",
+"count": 316,
 "items": [
+{
+"title": "BOFH: O Christmas tree, O Christmas tree, how lethal are your branches",
+"url": "https://www.theregister.com/bofh/2026/12/25/bofh-o-christmas-tree-o-christmas-tree-how-lethal-are-your-branches/5316958",
+"published": "2026-12-25T08:31:00Z",
+"summary": "God rest ye merry gentlemen. Until 3am",
+"source": "The Register"
+},
+{
+"title": "AWS Previews Database Cluster Groups for Aurora MySQL and PostgreSQL",
+"url": "https://www.infoq.com/news/2026/12/aurora-database-cluster-groups/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+"published": "2026-12-25T07:09:00Z",
+"summary": "AWS recently introduced Database Cluster Groups in preview for Aurora MySQL and PostgreSQL, allowing multiple independent database clusters to be managed as a single group. The feature coordinates…",
+"source": "InfoQ"
+},
+{
+"title": "Hardwood 1.1 Evolves the AI-Native Parquet Reader Into a Parallel Writer for Local and S3 Storage",
+"url": "https://www.infoq.com/news/2026/12/java-parquet-writer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+"published": "2026-12-25T06:06:00Z",
+"summary": "Hardwood 1.1, a JVM library for Apache Parquet, adds multi-threaded writing to local storage and S3 alongside its existing reader. It includes faster reads, new format features such as ALP encoding…",
+"source": "InfoQ"
+},
+{
+"title": "The Brother Bellissimo CT1 is compact, quick, quiet and beginner-friendly – as long as you’re happy to work from your phone or tablet",
+"url": "https://www.creativebloq.com/reviews/the-brother-bellissimo-ct1-is-compact-quick-quiet-and-beginner-friendly-as-long-as-youre-happy-to-work-from-your-phone-or-tablet",
+"published": "2026-12-25T06:00:00Z",
+"summary": "It's perfect for crafters who want to spend more time creating stickers and decals and less time worrying about settings.",
+"source": "Creative Bloq"
+},
+{
+"title": "Neutrino-2",
+"url": "https://www.producthunt.com/products/neutrino-2",
+"published": "2026-12-25T03:25:06Z",
+"summary": "Frontier 26B reasoning in 4.8GB Discussion | Link",
+"source": "Product Hunt"
+},
 {
 "title": "iPhone 20 Pro leak offers a closer look at rumored quad-curved glass",
 "url": "https://9to5mac.com/2026/12/24/iphone-20-pro-quad-curved-leak/",
@@ -36,6 +71,13 @@
 "published": "2026-12-24T21:30:00Z",
 "summary": "New government restrictions on AI chip exports have created a sudden high-supply window for Nvidia chips, disrupting operations for resellers and brokers who'd export chips to Chinese companies.",
 "source": "Tom's Hardware"
+},
+{
+"title": "Hey Mint",
+"url": "https://www.producthunt.com/products/hey-mint",
+"published": "2026-12-24T21:16:34Z",
+"summary": "Open-source voice assistant that lives in your Mac's notch Discussion | Link",
+"source": "Product Hunt"
 },
 {
 "title": "iOS 27 added a handy iCloud Photos feature that’s perfect for the holidays",
@@ -164,6 +206,20 @@
 "source": "Creative Bloq"
 },
 {
+"title": "Bun 1.5",
+"url": "https://www.producthunt.com/products/bun-4",
+"published": "2026-12-24T16:59:58Z",
+"summary": "Compile TypeScript and JavaScript to native executables Discussion | Link",
+"source": "Product Hunt"
+},
+{
+"title": "Comilla",
+"url": "https://www.producthunt.com/products/comilla",
+"published": "2026-12-24T16:55:54Z",
+"summary": "Type on your Mac by moving your lips, no microphone Discussion | Link",
+"source": "Product Hunt"
+},
+{
 "title": "What happens when our tools start thinking with us?",
 "url": "https://uxdesign.cc/what-happens-when-our-tools-start-thinking-with-us-f18eefa17e6c?source=rss----138adf9c44c---4",
 "published": "2026-12-24T16:51:28Z",
@@ -190,6 +246,13 @@
 "published": "2026-12-24T16:38:02Z",
 "summary": "Maven Pet turns your pet's collar into a Fitbit with a chatbot.",
 "source": "TechCrunch"
+},
+{
+"title": "Vercel Drives",
+"url": "https://www.producthunt.com/products/vercel",
+"published": "2026-12-24T16:22:47Z",
+"summary": "Persistent file storage for AI agents without a sandbox Discussion | Link",
+"source": "Product Hunt"
 },
 {
 "title": "Singapore plans charges against Megaspeed",
@@ -330,6 +393,13 @@
 "published": "2026-12-24T13:55:27Z",
 "summary": "The FCC has banned sales of Xtra cameras and products from eight drone companies it says are \"rebranded\" DJI gear.",
 "source": "Engadget"
+},
+{
+"title": "Apps in ElevenCreative",
+"url": "https://www.producthunt.com/products/elevencreative-by-elevenlabs",
+"published": "2026-12-24T13:52:45Z",
+"summary": "Turn the creative work you repeat into a one-click tool Discussion | Link",
+"source": "Product Hunt"
 },
 {
 "title": "AMD’s decade+ old Piledriver and Excavator CPUs get up to 6.5X performance boosts after AI uncovers code compiler optimizations",
@@ -589,6 +659,13 @@
 "published": "2026-12-24T10:45:00Z",
 "summary": "These floorstanding, organic-sounding speakers offer the design of pricier models without compromising sound quality.",
 "source": "Wired"
+},
+{
+"title": "Sound Generation in ChatGPT and Codex",
+"url": "https://www.producthunt.com/products/openai-o3-mini",
+"published": "2026-12-24T10:32:34Z",
+"summary": "Generate realistic sound for games, videos and animations Discussion | Link",
+"source": "Product Hunt"
 },
 {
 "title": "Pebble Index 01 Review: The Smart Ring for Voice Notes",
@@ -1431,6 +1508,13 @@
 "source": "Creative Bloq"
 },
 {
+"title": "Airgen",
+"url": "https://www.producthunt.com/products/airgen",
+"published": "2026-12-23T10:49:38Z",
+"summary": "Self-improving AI agent teams in your own cloud Discussion | Link",
+"source": "Product Hunt"
+},
+{
 "title": "Bose Lifestyle Ultra Speaker Review: Modern Makeover",
 "url": "https://www.wired.com/review/bose-lifestyle-ultra-speaker/",
 "published": "2026-12-23T10:45:00Z",
@@ -1515,17 +1599,17 @@
 "source": "InfoQ"
 },
 {
-"title": "How Lord of the Rings: The Rings of Power brought Middle-earth to life",
-"url": "https://www.creativebloq.com/features/how-dneg-brought-middle-earth-to-life-in-lord-of-the-rings-the-rings-of-power",
-"published": "2026-12-23T09:00:00Z",
-"summary": "DNEG's VFX Supervisor Greg Butler reveals the secrets behind Season 3's incredible effects.",
-"source": "Creative Bloq"
-},
-{
 "title": "2026 was the year the logo took a back seat in brand design",
 "url": "https://www.creativebloq.com/news/2026-was-the-year-the-logo-took-a-back-seat-in-brand-design",
 "published": "2026-12-23T09:00:00Z",
 "summary": "From Coca-Cola to Tinder, brands overhauled their identities without touching their logos.",
+"source": "Creative Bloq"
+},
+{
+"title": "How Lord of the Rings: The Rings of Power brought Middle-earth to life",
+"url": "https://www.creativebloq.com/features/how-dneg-brought-middle-earth-to-life-in-lord-of-the-rings-the-rings-of-power",
+"published": "2026-12-23T09:00:00Z",
+"summary": "DNEG's VFX Supervisor Greg Butler reveals the secrets behind Season 3's incredible effects.",
 "source": "Creative Bloq"
 },
 {
@@ -1555,13 +1639,6 @@
 "published": "2026-12-23T07:00:00Z",
 "summary": "Design icons should look to their heritage.",
 "source": "Creative Bloq"
-},
-{
-"title": "Lelu",
-"url": "https://www.producthunt.com/products/lelu-ai",
-"published": "2026-12-23T06:23:35Z",
-"summary": "Guardrails for Claude Code, Codex and AI Agents Discussion | Link",
-"source": "Product Hunt"
 },
 {
 "title": "ChatGPT Dot for Meetings",
@@ -1618,20 +1695,6 @@
 "published": "2026-12-23T03:34:27Z",
 "summary": "Snowy for Mac, the free app I wrote about last Christmas , now lets you fling snow around your desktop. more…",
 "source": "9to5Mac"
-},
-{
-"title": "Osaurus for iPhone and iPad",
-"url": "https://www.producthunt.com/products/osaurus",
-"published": "2026-12-23T03:26:03Z",
-"summary": "Call your agents running locally and have them call you back Discussion | Link",
-"source": "Product Hunt"
-},
-{
-"title": "Snugward",
-"url": "https://www.producthunt.com/products/snugward",
-"published": "2026-12-23T02:41:06Z",
-"summary": "Find leaked API keys on your Mac and clear out the junk Discussion | Link",
-"source": "Product Hunt"
 },
 {
 "title": "OLED iPad Air could be just a few months away, here’s what to expect",
@@ -1704,13 +1767,6 @@
 "source": "UX Collective"
 },
 {
-"title": "Bob",
-"url": "https://www.producthunt.com/products/bob-6",
-"published": "2026-12-22T21:58:17Z",
-"summary": "Open-source 3D engine your AI agent can drive Discussion | Link",
-"source": "Product Hunt"
-},
-{
 "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
 "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
 "published": "2026-12-22T21:13:30Z",
@@ -1744,13 +1800,6 @@
 "published": "2026-12-22T19:20:23Z",
 "summary": "Most of the restrictions were already in force, and what remained were threats of action to be determined at a later date",
 "source": "The Register"
-},
-{
-"title": "Things MCP",
-"url": "https://www.producthunt.com/products/things",
-"published": "2026-12-22T18:59:34Z",
-"summary": "Let your AI assistant organize your to-dos in Things Discussion | Link",
-"source": "Product Hunt"
 },
 {
 "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
@@ -1872,20 +1921,6 @@
 "source": "The Register"
 },
 {
-"title": "Anthropic Scales Code Review with Outcome-Driven Policies, Cutting Reverts by Two-Thirds",
-"url": "https://www.infoq.com/news/2026/12/ai-code-review/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-"published": "2026-12-22T14:14:00Z",
-"summary": "Anthropic redesigned code review after pull request volume surged. It built Claude Approvals, a beta policy engine that routes changes to zero, one, or two human reviewers and runs daily audits of…",
-"source": "InfoQ"
-},
-{
-"title": "Speechless",
-"url": "https://www.producthunt.com/products/speechless-2",
-"published": "2026-12-22T13:45:16Z",
-"summary": "Silent Dictation for Mac Discussion | Link",
-"source": "Product Hunt"
-},
-{
 "title": "AI layoffs could deprive the UK of enough tax to pay all the bills",
 "url": "https://www.theregister.com/ai-and-ml/2026/12/22/ai-layoffs-could-deprive-the-uk-of-enough-tax-to-pay-all-the-bills/5317982",
 "published": "2026-12-22T13:30:00Z",
@@ -1905,13 +1940,6 @@
 "published": "2026-12-22T13:10:00Z",
 "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The six worst technologies of 2026 It’s time for MIT…",
 "source": "MIT Technology Review"
-},
-{
-"title": "Strands Evals Harness Optimization Improves Agent Success Rates While Reducing Token Usage",
-"url": "https://www.infoq.com/news/2026/12/strands-harness-optimizer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-"published": "2026-12-22T13:00:00Z",
-"summary": "AWS released harness optimization for Strands Evals, a feature that automatically tunes agent harness settings and prompts to maximize a target objective subject to constraints. By applying the…",
-"source": "InfoQ"
 },
 {
 "title": "Designing AI Recommendations Users Can Own",
@@ -1942,13 +1970,6 @@
 "source": "Wired"
 },
 {
-"title": "Apple wraps up another iPhone zero-day just in time for Christmas",
-"url": "https://www.theregister.com/security/2026/12/22/apple-wraps-up-another-iphone-zero-day-just-in-time-for-christmas/5318126",
-"published": "2026-12-22T12:18:08Z",
-"summary": "OpenAI and Citizen Lab credited with uncovering suspected in-the-wild exploit, but no sign of a fix for publicly disclosed sandbox escape",
-"source": "The Register"
-},
-{
 "title": "I Don’t Have to Touch My Toilet, and Neither Should You",
 "url": "https://www.wired.com/story/i-dont-have-to-touch-my-toilet-and-neither-should-you/",
 "published": "2026-12-22T12:00:00Z",
@@ -1961,13 +1982,6 @@
 "published": "2026-12-22T12:00:00Z",
 "summary": "No parcels, no packing, no panic: Here are 6 gifts for creatives you can buy online right now.",
 "source": "Creative Bloq"
-},
-{
-"title": "Starship Tracker",
-"url": "https://www.producthunt.com/products/starship-tracker",
-"published": "2026-12-22T11:56:36Z",
-"summary": "See where SpaceX's Starship is and replay every flight Discussion | Link",
-"source": "Product Hunt"
 },
 {
 "title": "Workplaces Are Cracking Down on Jerks Who Hog the EV Chargers",
@@ -1991,17 +2005,17 @@
 "source": "Wired"
 },
 {
-"title": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
-"url": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
-"published": "2026-12-22T11:00:00Z",
-"summary": "Some of 2026’s biggest movies at the box office—The Odyssey, Backrooms, Dune: Part Three—looked nothing like the slop filling social media feeds. Filmmakers should take note.",
-"source": "Wired"
-},
-{
 "title": "MAGA Is Dead. The Battle for ‘America First’ Has Begun",
 "url": "https://www.wired.com/story/expired-tired-wired-far-right-2027/",
 "published": "2026-12-22T11:00:00Z",
 "summary": "The far-right movement suffered serious blows in 2026. Rather than slink away, they’re resurrecting an old standby that inspired Trumpism in the first place.",
+"source": "Wired"
+},
+{
+"title": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
+"url": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
+"published": "2026-12-22T11:00:00Z",
+"summary": "Some of 2026’s biggest movies at the box office—The Odyssey, Backrooms, Dune: Part Three—looked nothing like the slop filling social media feeds. Filmmakers should take note.",
 "source": "Wired"
 },
 {
@@ -2026,13 +2040,6 @@
 "source": "Wired"
 },
 {
-"title": "MusicXML Singer",
-"url": "https://www.producthunt.com/products/musicxml-singer",
-"published": "2026-12-22T10:03:41Z",
-"summary": "Hear every choir part sung, by you or by your AI agent Discussion | Link",
-"source": "Product Hunt"
-},
-{
 "title": "Pebble Time 2 Review: Long Battery Life and Open-Source Fun",
 "url": "https://www.wired.com/review/pebble-time-2/",
 "published": "2026-12-22T10:00:00Z",
@@ -2054,13 +2061,6 @@
 "source": "MIT Technology Review"
 },
 {
-"title": "This artist captures Slavic fantasy and folklore in epic pencil sketches",
-"url": "https://www.creativebloq.com/features/this-artist-captures-slavic-fantasy-and-folklore-in-epic-pencil-sketches",
-"published": "2026-12-22T09:00:00Z",
-"summary": "Take a peek inside Tomek Larek's sketchbook.",
-"source": "Creative Bloq"
-},
-{
 "title": "Lego and the Design Museum is a match made in heaven",
 "url": "https://www.creativebloq.com/news/lego-and-the-design-museum-is-a-match-made-in-heaven",
 "published": "2026-12-22T09:00:00Z",
@@ -2068,11 +2068,11 @@
 "source": "Creative Bloq"
 },
 {
-"title": "Playyy",
-"url": "https://www.producthunt.com/products/playyy",
-"published": "2026-12-22T07:01:36Z",
-"summary": "Create editable designs, decks & sites on one AI canvas Discussion | Link",
-"source": "Product Hunt"
+"title": "This artist captures Slavic fantasy and folklore in epic pencil sketches",
+"url": "https://www.creativebloq.com/features/this-artist-captures-slavic-fantasy-and-folklore-in-epic-pencil-sketches",
+"published": "2026-12-22T09:00:00Z",
+"summary": "Take a peek inside Tomek Larek's sketchbook.",
+"source": "Creative Bloq"
 },
 {
 "title": "How to innovate?",
@@ -2194,11 +2194,11 @@
 "source": "GitHub Blog"
 },
 {
-"title": "Adobe listened – NYT lifts Photoshop ban after addition of 'AI-off switch'",
-"url": "https://www.creativebloq.com/news/adobe-listened-nyt-lifts-photoshop-ban-after-addition-of-ai-off-switch",
-"published": "2026-12-21T15:00:00Z",
-"summary": "The decision shows traditional artists and photographers are still important.",
-"source": "Creative Bloq"
+"title": "Diffkind",
+"url": "https://www.producthunt.com/products/diffkind",
+"published": "2026-12-21T15:35:16Z",
+"summary": "Catch broken API calls and get draft PRs when APIs change Discussion | Link",
+"source": "Product Hunt"
 },
 {
 "title": "GPT-Ada is now in private preview for GitHub Copilot",
@@ -2213,48 +2213,6 @@
 "published": "2026-12-21T12:07:04Z",
 "summary": "",
 "source": "UX Collective"
-},
-{
-"title": "Code scanning webhook for completed SARIF uploads",
-"url": "https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion/",
-"published": "2026-12-21T08:46:08Z",
-"summary": "You can now tell when GitHub code scanning has finished processing a SARIF upload without polling the API. The code_scanning_analysis webhook sends a completed event when processing ends, whether it……",
-"source": "GitHub Changelog"
-},
-{
-"title": "My new job is figuring out my new job",
-"url": "https://sidebar.io/out/50264?ref=rss",
-"published": "2026-12-21T05:01:00Z",
-"summary": "Can software engineers harness AI for speed and control?",
-"source": "Sidebar"
-},
-{
-"title": "What we want from work in 2026",
-"url": "https://sidebar.io/out/50261?ref=rss",
-"published": "2026-12-21T05:01:00Z",
-"summary": "42% of designers and PMs aren't satisfied at work, four in ten are burnt out, and enjoying the work matters most, with purpose and fair pay about equal.",
-"source": "Sidebar"
-},
-{
-"title": "Good Rag",
-"url": "https://sidebar.io/out/50262?ref=rss",
-"published": "2026-12-21T05:01:00Z",
-"summary": "An automated typesetting tool for better paragraph rags.",
-"source": "Sidebar"
-},
-{
-"title": "Clackety",
-"url": "https://sidebar.io/out/50263?ref=rss",
-"published": "2026-12-21T05:01:00Z",
-"summary": "Try 23 mechanical keyboard sounds. Pick sites in Chrome or add typing sounds to your app with the Clackety JavaScript library.",
-"source": "Sidebar"
-},
-{
-"title": "Learning depth",
-"url": "https://sidebar.io/out/50260?ref=rss",
-"published": "2026-12-21T05:01:00Z",
-"summary": "An L0 to L3 scale for how much a product team's worldview shifts from experience, and how tools and processes can cap that learning.",
-"source": "Sidebar"
 }
 ]
 }
