@@ -1,7 +1,28 @@
 {
-"updated": "2026-12-26T01:37:25.512386Z",
-"count": 307,
+"updated": "2026-12-26T08:23:10.987740Z",
+"count": 299,
 "items": [
+{
+"title": "Cloudflare Radar 2026: Bots Outnumber Humans, Claude Tops Agentic Requests, and PQ-TLS Reaches 73%",
+"url": "https://www.infoq.com/news/2026/12/cloudflare-radar-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+"published": "2026-12-26T07:07:00Z",
+"summary": "Cloudflare's 2026 Radar Year in Review reports that bots made up about 60% of HTML requests on its network. Automated requests rose 94% from January to November, while human requests rose 27%.…",
+"source": "InfoQ"
+},
+{
+"title": "AWS Introduces Usage-Based EBS Storage and Multi-AZ Volumes",
+"url": "https://www.infoq.com/news/2026/12/aws-ebs-adaptive-volumes/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+"published": "2026-12-26T05:09:00Z",
+"summary": "AWS has introduced two new features for Amazon EBS: Adaptive Volumes (gp3a and io2a), which charge based on the actual data stored rather than provisioned capacity, reducing storage costs for…",
+"source": "InfoQ"
+},
+{
+"title": "What the App Store reveals about how people spent Christmas Day",
+"url": "https://9to5mac.com/2026/12/25/christmas-day-app-store-charts-2026/",
+"published": "2026-12-26T03:14:29Z",
+"summary": "One of the more interesting things about the iPhone App Store charts on Christmas Day is how much you can learn about what people received for Christmas. A lot of consumer electronics these days…",
+"source": "9to5Mac"
+},
 {
 "title": "A look back at the European unicorns of 2026",
 "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
@@ -29,6 +50,13 @@
 "published": "2026-12-25T21:00:00Z",
 "summary": "Bluetooth power tools have some legitimate perks, but not everyone needs to purchase them.",
 "source": "Engadget"
+},
+{
+"title": "Google Stitch Skills",
+"url": "https://www.producthunt.com/products/stitch-by-google",
+"published": "2026-12-25T19:48:52Z",
+"summary": "Give AI coding agents the power of Google Stitch Discussion | Link",
+"source": "Product Hunt"
 },
 {
 "title": "A product manager’s 24 reflections on 2026",
@@ -141,6 +169,13 @@
 "published": "2026-12-25T13:00:00Z",
 "summary": "Ampixa Labs has fit its open-source sanoTTS text-to-speech model, all 8,979 parameters of it, into one 2,795-byte QR code.",
 "source": "Tom's Hardware"
+},
+{
+"title": "Google Flow Agent",
+"url": "https://www.producthunt.com/products/google",
+"published": "2026-12-25T12:39:59Z",
+"summary": "Make a 60-second video with voice and music in one chat Discussion | Link",
+"source": "Product Hunt"
 },
 {
 "title": "Trump to sign sweeping AI chip and tool export bill despite economic warnings",
@@ -302,6 +337,13 @@
 "published": "2026-12-25T06:00:00Z",
 "summary": "It's perfect for crafters who want to spend more time creating stickers and decals and less time worrying about settings.",
 "source": "Creative Bloq"
+},
+{
+"title": "SolidCraft",
+"url": "https://www.producthunt.com/products/solidcraft",
+"published": "2026-12-25T04:18:39Z",
+"summary": "Open-source 3D CAD for you and your coding agent Discussion | Link",
+"source": "Product Hunt"
 },
 {
 "title": "Neutrino-2",
@@ -1067,13 +1109,6 @@
 "source": "Sidebar"
 },
 {
-"title": "Skylight",
-"url": "https://www.producthunt.com/products/skylight-5",
-"published": "2026-12-24T03:10:34Z",
-"summary": "The best open source dynamic island for Windows, Mac & Linux Discussion | Link",
-"source": "Product Hunt"
-},
-{
 "title": "PlainReq",
 "url": "https://www.producthunt.com/products/plainreq",
 "published": "2026-12-24T01:44:01Z",
@@ -1186,13 +1221,6 @@
 "source": "Product Hunt"
 },
 {
-"title": "Clips Collect",
-"url": "https://www.producthunt.com/products/clips-collect",
-"published": "2026-12-23T20:02:40Z",
-"summary": "Chord diagrams that sync to your guitar videos Discussion | Link",
-"source": "Product Hunt"
-},
-{
 "title": "iOS 27.4 release date: Here’s when to expect new iPhone features",
 "url": "https://9to5mac.com/2026/12/23/ios-27-4-release-date-heres-when-to-expect-new-iphone-features/",
 "published": "2026-12-23T19:45:07Z",
@@ -1277,20 +1305,6 @@
 "source": "The Register"
 },
 {
-"title": "n8n Werk",
-"url": "https://www.producthunt.com/products/n8n-io",
-"published": "2026-12-23T18:21:45Z",
-"summary": "Run coding agents and bots in one open-source workspace Discussion | Link",
-"source": "Product Hunt"
-},
-{
-"title": "Railway Express",
-"url": "https://www.producthunt.com/products/railway-2",
-"published": "2026-12-23T18:20:09Z",
-"summary": "Give every coding agent its own copy of your cloud stack Discussion | Link",
-"source": "Product Hunt"
-},
-{
 "title": "Netflix just dropped an action-packed trailer for season two of 3 Body Problem",
 "url": "https://www.engadget.com/2355619/netflix-just-dropped-an-action-packed-trailer-for-season-two-of-3-body-problem/",
 "published": "2026-12-23T18:20:02Z",
@@ -1302,13 +1316,6 @@
 "url": "https://www.producthunt.com/products/dji-live-bridge",
 "published": "2026-12-23T18:16:17Z",
 "summary": "Live stream your DJI drone from your phone, no computer Discussion | Link",
-"source": "Product Hunt"
-},
-{
-"title": "Flights by The Weather Channel",
-"url": "https://www.producthunt.com/products/the-weather-channel",
-"published": "2026-12-23T18:15:22Z",
-"summary": "Know why your flight is late, not only that it is Discussion | Link",
 "source": "Product Hunt"
 },
 {
@@ -1361,13 +1368,6 @@
 "source": "BleepingComputer"
 },
 {
-"title": "21st",
-"url": "https://www.producthunt.com/products/21st-dev-the-npm-for-design-engineers",
-"published": "2026-12-23T17:39:21Z",
-"summary": "Teach your coding agent your design taste Discussion | Link",
-"source": "Product Hunt"
-},
-{
 "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
 "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
 "published": "2026-12-23T17:22:03Z",
@@ -1408,6 +1408,13 @@
 "published": "2026-12-23T17:00:00Z",
 "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez…",
 "source": "MIT Technology Review"
+},
+{
+"title": "Loglane",
+"url": "https://www.producthunt.com/products/polylane",
+"published": "2026-12-23T16:50:35Z",
+"summary": "OpenTelemetry observability for you and your agents Discussion | Link",
+"source": "Product Hunt"
 },
 {
 "title": "Pluribus season 2 gets new update as higher episode count revealed",
@@ -1718,20 +1725,6 @@
 "source": "The Register"
 },
 {
-"title": "Article: Your Evals Are Lying to You: Debugging LLM-as-Judge and RAG Evaluations Before Wrong Answers Ship",
-"url": "https://www.infoq.com/articles/your-evals-are-lying-to-you-debugging-llm-as-judge-and-rag/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-"published": "2026-12-23T09:00:00Z",
-"summary": "As software development teams start to leverage AI software factories, how fast code gets written stops being the problem. The problem is whether anybody can tell that the code is right. In this…",
-"source": "InfoQ"
-},
-{
-"title": "HashiCorp Suspends HCP Terraform After CI Credential Theft",
-"url": "https://www.infoq.com/news/2026/12/hashicorp-ci-credential-theft/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-"published": "2026-12-23T09:00:00Z",
-"summary": "Compromised HashiCorp automation accounts were used to run credential-stealing code, exposing release-signing keys, cloud credentials and other secrets used to build and distribute Terraform, Vault…",
-"source": "InfoQ"
-},
-{
 "title": "How Lord of the Rings: The Rings of Power brought Middle-earth to life",
 "url": "https://www.creativebloq.com/features/how-dneg-brought-middle-earth-to-life-in-lord-of-the-rings-the-rings-of-power",
 "published": "2026-12-23T09:00:00Z",
@@ -1765,13 +1758,6 @@
 "published": "2026-12-23T07:00:00Z",
 "summary": "Design icons should look to their heritage.",
 "source": "Creative Bloq"
-},
-{
-"title": "Prismfold",
-"url": "https://www.producthunt.com/products/prismfold",
-"published": "2026-12-23T05:20:00Z",
-"summary": "A kaleidoscope camera you play by folding your iPhone Discussion | Link",
-"source": "Product Hunt"
 },
 {
 "title": "We are entering the software singularity",
@@ -1809,17 +1795,17 @@
 "source": "Sidebar"
 },
 {
+"title": "Second Brain for AI 4.2",
+"url": "https://www.producthunt.com/products/second-brain-cloudflare",
+"published": "2026-12-23T04:26:12Z",
+"summary": "One open-source memory for Claude, ChatGPT and Cursor Discussion | Link",
+"source": "Product Hunt"
+},
+{
 "title": "This free Mac app lets you fling snow off your Dock and windows",
 "url": "https://9to5mac.com/2026/12/22/snowy-for-mac-christmas-sweaters/",
 "published": "2026-12-23T03:34:27Z",
 "summary": "Snowy for Mac, the free app I wrote about last Christmas , now lets you fling snow around your desktop. more…",
-"source": "9to5Mac"
-},
-{
-"title": "OLED iPad Air could be just a few months away, here’s what to expect",
-"url": "https://9to5mac.com/2026/12/22/oled-ipad-air-2027-rumors/",
-"published": "2026-12-23T02:08:58Z",
-"summary": "Apple still plans to introduce an OLED iPad Air in the first half of 2027, according to a new report from DigiTimes . Both the 11-inch and 13-inch models are expected to make the switch from LCD to…",
 "source": "9to5Mac"
 },
 {
@@ -2033,13 +2019,6 @@
 "source": "Creative Bloq"
 },
 {
-"title": "HNPeek",
-"url": "https://www.producthunt.com/products/hnpeek",
-"published": "2026-12-22T12:57:08Z",
-"summary": "A friendlier way to read Hacker News’s comment section Discussion | Link",
-"source": "Product Hunt"
-},
-{
 "title": "UK tax collector gambled on delaying 6-year-old patch – and lost 8.5M customer records",
 "url": "https://www.theregister.com/public-sector/2026/12/22/uk-tax-collector-gambled-on-delaying-6-year-old-patch-and-lost-85m-customer-records/5317960",
 "published": "2026-12-22T12:32:00Z",
@@ -2089,10 +2068,10 @@
 "source": "Wired"
 },
 {
-"title": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
-"url": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
+"title": "MAGA Is Dead. The Battle for ‘America First’ Has Begun",
+"url": "https://www.wired.com/story/expired-tired-wired-far-right-2027/",
 "published": "2026-12-22T11:00:00Z",
-"summary": "Some of 2026’s biggest movies at the box office—The Odyssey, Backrooms, Dune: Part Three—looked nothing like the slop filling social media feeds. Filmmakers should take note.",
+"summary": "The far-right movement suffered serious blows in 2026. Rather than slink away, they’re resurrecting an old standby that inspired Trumpism in the first place.",
 "source": "Wired"
 },
 {
@@ -2115,41 +2094,6 @@
 "published": "2026-12-22T10:00:00Z",
 "summary": "As a newsroom covering emerging technology, we were relentlessly busy in 2026. We published magazine issues on innovation, crime, nature, engineering, kids, and impossible ideas. We hosted 13…",
 "source": "MIT Technology Review"
-},
-{
-"title": "How to innovate?",
-"url": "https://sidebar.io/out/50265?ref=rss",
-"published": "2026-12-22T05:01:00Z",
-"summary": "Thoughts on innovation and how to do it.",
-"source": "Sidebar"
-},
-{
-"title": "AI can’t see (yet)",
-"url": "https://sidebar.io/out/50267?ref=rss",
-"published": "2026-12-22T05:01:00Z",
-"summary": "LLMs can describe an image, but that’s not the same as actually seeing it. The difference explains why AI can solve advanced math problems, but still can’t design.",
-"source": "Sidebar"
-},
-{
-"title": "Microinteraction examples in CSS & JS",
-"url": "https://sidebar.io/out/50266?ref=rss",
-"published": "2026-12-22T05:01:00Z",
-"summary": "Explore interactive UI microinteractions with live demos, timing notes, accessibility considerations, and copyable HTML, CSS, and JavaScript.",
-"source": "Sidebar"
-},
-{
-"title": "The collapse of insects",
-"url": "https://sidebar.io/out/50268?ref=rss",
-"published": "2026-12-22T05:01:00Z",
-"summary": "The most diverse group of organisms on the planet are in trouble and the consequences could be dire.",
-"source": "Sidebar"
-},
-{
-"title": "Compressing the world",
-"url": "https://sidebar.io/out/50269?ref=rss",
-"published": "2026-12-22T05:01:00Z",
-"summary": "How pre-training moves from language to code and scientific data, with Claude models learning protein sequences and 3D structure.",
-"source": "Sidebar"
 }
 ]
 }
