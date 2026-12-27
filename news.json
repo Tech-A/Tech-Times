@@ -1,7 +1,63 @@
 {
-"updated": "2026-12-26T23:28:15.773494Z",
+"updated": "2026-12-27T02:47:04.589703Z",
 "count": 279,
 "items": [
+{
+"title": "Hands-on: Belkin’s new semi solid state batteries make for a much lighter carry",
+"url": "https://9to5mac.com/2026/12/26/belkin-semi-state-batteries-for-iphone-hands-on/",
+"published": "2026-12-27T02:12:34Z",
+"summary": "Belkin is now offering two new semi solid state batteries for your iPhone. There’s one 10,000mAh offering with a USB-C port for charging. The second is a 5,000mAh MagSafe offering , which offers 15W…",
+"source": "9to5Mac"
+},
+{
+"title": "Don't waste your money by making the wrong PC upgrades",
+"url": "https://www.engadget.com/2353278/wrong-pc-upgrades-dont-waste-money/",
+"published": "2026-12-27T01:30:00Z",
+"summary": "Certain PC hardware upgrades just aren't worth it because they don't necessarily deliver the meaningful benefits and enhancements you'd expect.",
+"source": "Engadget"
+},
+{
+"title": "How to block apps from using mobile data on your Android phone",
+"url": "https://www.engadget.com/2353198/how-to-block-apps-from-mobile-data-use-android-phone/",
+"published": "2026-12-27T01:00:00Z",
+"summary": "If the apps on your Android phone are driving up your mobile data bill, you have options for limiting it. Sometimes, you can turn off data usage entirely.",
+"source": "Engadget"
+},
+{
+"title": "Evil Martians Study Finds Static Types Do Not Help Agents Solve More Coding Problems",
+"url": "https://www.infoq.com/news/2026/12/types-make-agents-no-better/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+"published": "2026-12-27T00:40:00Z",
+"summary": "Evil Martians recently published an empirical study concluding that static types may not alter agents’ ability to solve coding problems (i.e., the pass rate). While the conclusion may or may not…",
+"source": "InfoQ"
+},
+{
+"title": "Stop using your cheap smart plugs — they could be a security risk",
+"url": "https://www.engadget.com/2353169/stop-using-cheap-smart-plugs-security-risk/",
+"published": "2026-12-27T00:30:00Z",
+"summary": "Cheap smart plugs often have vulnerabilities that create back doors to your home network. Here are some things to check.",
+"source": "Engadget"
+},
+{
+"title": "10 devices that can be powered by an Ethernet cable",
+"url": "https://www.engadget.com/2352438/devices-you-can-power-with-ethernet/",
+"published": "2026-12-27T00:15:00Z",
+"summary": "If there's no power outlet available in a spot of your home, using a Power over Ethernet device can be an easier solution.",
+"source": "Engadget"
+},
+{
+"title": "Is it safe to leave LED lights on 24/7?",
+"url": "https://www.engadget.com/2353087/is-it-safe-leave-led-lights-on-24-7/",
+"published": "2026-12-27T00:00:00Z",
+"summary": "Modern bulbs are a big upgrade over the old incandescent kind. Here's how LEDs work and what to consider before you let one burn day and night.",
+"source": "Engadget"
+},
+{
+"title": "The QR code iPhone and Android feature most people probably overlook",
+"url": "https://www.engadget.com/2353159/wifi-sharing-qr-code-feature-android-iphone/",
+"published": "2026-12-26T23:30:00Z",
+"summary": "Your Android or iPhone can generate a QR code that you can then place around your house or text to your friends to make your life a little more simple.",
+"source": "Engadget"
+},
 {
 "title": "3 things to consider when buying a new Samsung phone",
 "url": "https://www.engadget.com/2352901/new-samsung-phone-things-to-consider-when-buying/",
@@ -150,13 +206,6 @@
 "source": "Engadget"
 },
 {
-"title": "What is Samsung's One UI Home app and do you need it?",
-"url": "https://www.engadget.com/2352656/samsung-one-ui-home-app-explained/",
-"published": "2026-12-26T19:00:00Z",
-"summary": "You may have noticed this app popping up in your battery usage report.",
-"source": "Engadget"
-},
-{
 "title": "Remembering ‘Project Bongo’: Could solid-state buttons finally debut on iPhone 20 Pro?",
 "url": "https://9to5mac.com/2026/12/26/iphone-20-pro-solid-state-buttons-possibility/",
 "published": "2026-12-26T18:53:27Z",
@@ -164,46 +213,11 @@
 "source": "9to5Mac"
 },
 {
-"title": "The One UI 9 security settings you may want to have on",
-"url": "https://www.engadget.com/2352653/one-ui-9-security-settings-have-on/",
-"published": "2026-12-26T18:45:00Z",
-"summary": "Samsung includes a good number of features that'll help make your phone more secure.",
-"source": "Engadget"
-},
-{
-"title": "Why doesn't SpaceX's Starship rocket have landing legs?",
-"url": "https://www.engadget.com/2352646/why-spacex-starship-no-landing-legs/",
-"published": "2026-12-26T18:30:00Z",
-"summary": "How do you 'catch' a spaceship? And how do you do it consistently?",
-"source": "Engadget"
-},
-{
 "title": "Study finds AI chatbots abandon safe medical advice when users push back",
 "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
 "published": "2026-12-26T18:25:12Z",
 "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
 "source": "TechCrunch"
-},
-{
-"title": "6 apps we wish we could use with Android Auto",
-"url": "https://www.engadget.com/2354311/apps-we-want-on-android-auto/",
-"published": "2026-12-26T18:15:00Z",
-"summary": "Many app categories work on Android Auto, but we'd love to see support for other apps to make their important information easily accessible.",
-"source": "Engadget"
-},
-{
-"title": "You can turn your smartphone into a satellite phone — here's how",
-"url": "https://www.engadget.com/2352641/how-to-turn-smartphone-into-satellite-phone/",
-"published": "2026-12-26T18:15:00Z",
-"summary": "Recent iPhones and some Android devices offer satellite features.",
-"source": "Engadget"
-},
-{
-"title": "Some of our favorite gadgets serve an extra purpose in winter",
-"url": "https://www.engadget.com/2352639/favorite-gadgets-serve-extra-winter-purpose/",
-"published": "2026-12-26T18:00:00Z",
-"summary": "Wear over-ear headphones and break out your styluses this holiday season.",
-"source": "Engadget"
 },
 {
 "title": "Thermalright’s new GPU support bracket packs a 4.58-inch LCD — $60 anti-sag accessory shows system stats and GIFs while propping up your graphics card",
@@ -472,17 +486,17 @@
 "source": "Tom's Hardware"
 },
 {
-"title": "AT&T vs. T-Mobile: Unlimited Plans Compared",
-"url": "https://www.wired.com/story/att-vs-tmobile/",
-"published": "2026-12-26T10:00:00Z",
-"summary": "Both AT&T and T-Mobile offer unlimited talk, text, and data, but how they do it differs. We compare their plans and offerings.",
-"source": "Wired"
-},
-{
 "title": "You’ll Need to Update Your Phone More Often Now",
 "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
 "published": "2026-12-26T10:00:00Z",
 "summary": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying.",
+"source": "Wired"
+},
+{
+"title": "AT&T vs. T-Mobile: Unlimited Plans Compared",
+"url": "https://www.wired.com/story/att-vs-tmobile/",
+"published": "2026-12-26T10:00:00Z",
+"summary": "Both AT&T and T-Mobile offer unlimited talk, text, and data, but how they do it differs. We compare their plans and offerings.",
 "source": "Wired"
 },
 {
@@ -584,17 +598,17 @@
 "source": "BleepingComputer"
 },
 {
-"title": "The best Boxing Day tech deals at Amazon UK, Argos, Currys, Very, and more",
-"url": "https://www.tomshardware.com/pc-components/the-uks-best-boxing-day-tech-deals-at-amazon-argos-currys-very-and-more-huge-price-drops-on-gaming-pcs-3d-printers-laptops-and-peripherals",
-"published": "2026-12-25T15:00:00Z",
-"summary": "Christmas gifting may be over with, so you can now guilt-free secure yourself a Boxing Day tech deal. Here's a list of the best discounts from retailers including UK outlets such as Amazon, Currys…",
-"source": "Tom's Hardware"
-},
-{
 "title": "TeamGroup T-Force Delta RGB DDR5-6400 C32 2x16GB review: The RGB diffuser is not the only bright spot",
 "url": "https://www.tomshardware.com/pc-components/ram/teamgroup-t-force-delta-rgb-ddr5-6400-c32-2x16gb-review",
 "published": "2026-12-25T15:00:00Z",
 "summary": "The T-Force Delta RGB DDR5-6400 C32 is a new memory kit that hit the market. Can it outperform the existing competition?",
+"source": "Tom's Hardware"
+},
+{
+"title": "The best Boxing Day tech deals at Amazon UK, Argos, Currys, Very, and more",
+"url": "https://www.tomshardware.com/pc-components/the-uks-best-boxing-day-tech-deals-at-amazon-argos-currys-very-and-more-huge-price-drops-on-gaming-pcs-3d-printers-laptops-and-peripherals",
+"published": "2026-12-25T15:00:00Z",
+"summary": "Christmas gifting may be over with, so you can now guilt-free secure yourself a Boxing Day tech deal. Here's a list of the best discounts from retailers including UK outlets such as Amazon, Currys…",
 "source": "Tom's Hardware"
 },
 {
@@ -1361,13 +1375,6 @@
 "source": "Sidebar"
 },
 {
-"title": "Skylight",
-"url": "https://www.producthunt.com/products/skylight-5",
-"published": "2026-12-24T03:10:34Z",
-"summary": "The best open source dynamic island for Windows, Mac & Linux Discussion | Link",
-"source": "Product Hunt"
-},
-{
 "title": "In Memoriam: Our top 12 Clint Eastwood films",
 "url": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
 "published": "2026-12-23T23:10:59Z",
@@ -1431,13 +1438,6 @@
 "source": "Ars Technica"
 },
 {
-"title": "Exact: an AI-Native Language and Framework to Build Native Cross-Platform Apps",
-"url": "https://www.infoq.com/news/2026/12/exact-cross-platform-apps/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-"published": "2026-12-23T21:00:00Z",
-"summary": "Created by the team behind the popular Expo framework for React, Exact is an \"agent native\", Rust-based framework for building cross-platform apps for iOS, Android, Linux, web, macOS, and other…",
-"source": "InfoQ"
-},
-{
 "title": "Casio says Yotpo breach exposed 1.35 million customer records",
 "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
 "published": "2026-12-23T20:56:29Z",
@@ -1457,6 +1457,13 @@
 "published": "2026-12-23T20:19:22Z",
 "summary": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]",
 "source": "BleepingComputer"
+},
+{
+"title": "Fastdive",
+"url": "https://www.producthunt.com/products/fastdive",
+"published": "2026-12-23T20:16:52Z",
+"summary": "Talk to your Mac: it sees your screen and does the work Discussion | Link",
+"source": "Product Hunt"
 },
 {
 "title": "Clips Collect",
@@ -1543,10 +1550,10 @@
 "source": "The Register"
 },
 {
-"title": "Railway Express",
-"url": "https://www.producthunt.com/products/railway-2",
-"published": "2026-12-23T18:20:09Z",
-"summary": "Give every coding agent its own copy of your cloud stack Discussion | Link",
+"title": "n8n Werk",
+"url": "https://www.producthunt.com/products/n8n-io",
+"published": "2026-12-23T18:21:45Z",
+"summary": "Run coding agents and bots in one open-source workspace Discussion | Link",
 "source": "Product Hunt"
 },
 {
@@ -1554,6 +1561,13 @@
 "url": "https://www.producthunt.com/products/dji-live-bridge",
 "published": "2026-12-23T18:16:17Z",
 "summary": "Live stream your DJI drone from your phone, no computer Discussion | Link",
+"source": "Product Hunt"
+},
+{
+"title": "Flights by The Weather Channel",
+"url": "https://www.producthunt.com/products/the-weather-channel",
+"published": "2026-12-23T18:15:22Z",
+"summary": "Know why your flight is late, not only that it is Discussion | Link",
 "source": "Product Hunt"
 },
 {
@@ -1687,13 +1701,6 @@
 "url": "https://9to5mac.com/2026/12/23/leaks-reveal-new-iphone-duo-2-and-iphone-20-pro-changes/",
 "published": "2026-12-23T15:59:03Z",
 "summary": "As the year comes to a close, more details about next year’s flagship iPhones are starting to emerge. Here are the latest leaks about iPhone Duo 2 and iPhone 20 Pro. more…",
-"source": "9to5Mac"
-},
-{
-"title": "iPhone Diary: Setting the Duo aside to see how much I miss it",
-"url": "https://9to5mac.com/2026/12/23/iphone-diary-setting-the-duo-aside-to-see-how-much-i-miss-it/",
-"published": "2026-12-23T15:38:28Z",
-"summary": "I’ve said before that the true test of a technology’s value is to live without it for a while. My iPhone Duo isn’t going back to Apple for another couple of weeks, but I decided this was the point at…",
 "source": "9to5Mac"
 },
 {
@@ -1905,13 +1912,6 @@
 "published": "2026-12-23T09:00:00Z",
 "summary": "From Coca-Cola to Tinder, brands overhauled their identities without touching their logos.",
 "source": "Creative Bloq"
-},
-{
-"title": "Prismfold",
-"url": "https://www.producthunt.com/products/prismfold",
-"published": "2026-12-23T05:20:00Z",
-"summary": "A kaleidoscope camera you play by folding your iPhone Discussion | Link",
-"source": "Product Hunt"
 },
 {
 "title": "We are entering the software singularity",
