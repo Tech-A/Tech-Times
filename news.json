@@ -1,7 +1,49 @@
 {
-"updated": "2026-12-27T02:47:04.589703Z",
-"count": 279,
+"updated": "2026-12-27T09:57:01.931364Z",
+"count": 272,
 "items": [
+{
+"title": "Got a new laptop? These post-Christmas deals on accessories will help you get the most from it",
+"url": "https://www.creativebloq.com/deals/got-a-new-laptop-these-post-christmas-deals-on-accessories-will-help-you-get-the-most-from-it",
+"published": "2026-12-27T09:38:13Z",
+"summary": "9 extras to fix the most common laptop frustrations.",
+"source": "Creative Bloq"
+},
+{
+"title": "Elon Musk is fighting over the Twitter logo again",
+"url": "https://www.creativebloq.com/news/elon-musk-is-fighting-over-the-twitter-logo-again",
+"published": "2026-12-27T08:00:00Z",
+"summary": "Another day, another bird logo lawsuit.",
+"source": "Creative Bloq"
+},
+{
+"title": "Do You Know What Claude Installs on Your Local Machine While You’re Not Looking?",
+"url": "https://www.infoq.com/news/2026/12/claude-local-machine/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+"published": "2026-12-27T06:06:00Z",
+"summary": "Giorgio Natili's audit of Claude Desktop on macOS found 23.6 GB of local data, including a 19 GB Ubuntu virtual machine used by Cowork mode. Only about 318 MB was user work. Deleting the VM's root…",
+"source": "InfoQ"
+},
+{
+"title": "Tower of HN",
+"url": "https://www.producthunt.com/products/tower-of-hn",
+"published": "2026-12-27T05:57:05Z",
+"summary": "Walk into Hacker News and hear the comments out loud Discussion | Link",
+"source": "Product Hunt"
+},
+{
+"title": "Apple brings blind boxes to Japan’s New Year sale with six AirTag cases",
+"url": "https://9to5mac.com/2026/12/26/daruma-airtag-case-japan-blind-box/",
+"published": "2026-12-27T04:47:59Z",
+"summary": "Apple is bringing blind boxes to its New Year sale in Japan. Starting January 2, Apple will sell a limited-edition Daruma AirTag case from Native Union for ¥3,800 (about $23.50). You won’t know which…",
+"source": "9to5Mac"
+},
+{
+"title": "Blood Browser",
+"url": "https://www.producthunt.com/products/blood-browser",
+"published": "2026-12-27T04:13:34Z",
+"summary": "A 26 MB headless browser written from scratch in Blood Discussion | Link",
+"source": "Product Hunt"
+},
 {
 "title": "Hands-on: Belkin’s new semi solid state batteries make for a much lighter carry",
 "url": "https://9to5mac.com/2026/12/26/belkin-semi-state-batteries-for-iphone-hands-on/",
@@ -213,6 +255,13 @@
 "source": "9to5Mac"
 },
 {
+"title": "Learning Loop Lab",
+"url": "https://www.producthunt.com/products/learning-loop-lab",
+"published": "2026-12-26T18:28:51Z",
+"summary": "AI with moving diagrams Discussion | Link",
+"source": "Product Hunt"
+},
+{
 "title": "Study finds AI chatbots abandon safe medical advice when users push back",
 "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
 "published": "2026-12-26T18:25:12Z",
@@ -246,6 +295,20 @@
 "published": "2026-12-26T16:49:38Z",
 "summary": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
 "source": "BleepingComputer"
+},
+{
+"title": "whatthefuck.in",
+"url": "https://www.producthunt.com/products/whatthefuck-in",
+"published": "2026-12-26T16:46:28Z",
+"summary": "Everyday things, cut in half. A new chart every day. Discussion | Link",
+"source": "Product Hunt"
+},
+{
+"title": "Traversal: Remote Desktop",
+"url": "https://www.producthunt.com/products/traversal-remote-desktop",
+"published": "2026-12-26T16:39:03Z",
+"summary": "Remote Desktop for Mac on iPhone Discussion | Link",
+"source": "Product Hunt"
 },
 {
 "title": "Start your AMD gaming build off right by saving $184 with this three-item bundle – speedy Ryzen 7 7800X3D CPU, 32GB V-Color DDR5-6000, and quality Asus TUF X870E motherboard at a discount",
@@ -514,11 +577,39 @@
 "source": "Creative Bloq"
 },
 {
+"title": "Reverse API Engineer",
+"url": "https://www.producthunt.com/products/reverse-api-engineer",
+"published": "2026-12-26T08:41:59Z",
+"summary": "Turn websites into typed API clients Discussion | Link",
+"source": "Product Hunt"
+},
+{
+"title": "T3 Code v0.1.18",
+"url": "https://www.producthunt.com/products/t3-code",
+"published": "2026-12-26T08:41:55Z",
+"summary": "Run all your coding agents from one open source app Discussion | Link",
+"source": "Product Hunt"
+},
+{
+"title": "KineForge Walker",
+"url": "https://www.producthunt.com/products/kineforge-walker",
+"published": "2026-12-26T08:33:41Z",
+"summary": "Watch a small robot learn to walk, live in your browser Discussion | Link",
+"source": "Product Hunt"
+},
+{
 "title": "If you must vibe code, here are some projects we'd like to see",
 "url": "https://www.theregister.com/ai-and-ml/2026/12/26/an-amiga-workbench-like-desktop-for-linux-would-be-great-fun-and-other-cool-llm-ideas/5308528",
 "published": "2026-12-26T08:32:00Z",
 "summary": "Put the bots to work reviving neglected software and tackling the unglamorous graft programmers leave behind",
 "source": "The Register"
+},
+{
+"title": "ElevenLabs Voice Design v4",
+"url": "https://www.producthunt.com/products/elevenlabs-academy",
+"published": "2026-12-26T08:17:42Z",
+"summary": "Create realistic AI voices from a simple text description Discussion | Link",
+"source": "Product Hunt"
 },
 {
 "title": "Cloudflare Radar 2026: Bots Outnumber Humans, Claude Tops Agentic Requests, and PQ-TLS Reaches 73%",
@@ -598,17 +689,17 @@
 "source": "BleepingComputer"
 },
 {
-"title": "TeamGroup T-Force Delta RGB DDR5-6400 C32 2x16GB review: The RGB diffuser is not the only bright spot",
-"url": "https://www.tomshardware.com/pc-components/ram/teamgroup-t-force-delta-rgb-ddr5-6400-c32-2x16gb-review",
-"published": "2026-12-25T15:00:00Z",
-"summary": "The T-Force Delta RGB DDR5-6400 C32 is a new memory kit that hit the market. Can it outperform the existing competition?",
-"source": "Tom's Hardware"
-},
-{
 "title": "The best Boxing Day tech deals at Amazon UK, Argos, Currys, Very, and more",
 "url": "https://www.tomshardware.com/pc-components/the-uks-best-boxing-day-tech-deals-at-amazon-argos-currys-very-and-more-huge-price-drops-on-gaming-pcs-3d-printers-laptops-and-peripherals",
 "published": "2026-12-25T15:00:00Z",
 "summary": "Christmas gifting may be over with, so you can now guilt-free secure yourself a Boxing Day tech deal. Here's a list of the best discounts from retailers including UK outlets such as Amazon, Currys…",
+"source": "Tom's Hardware"
+},
+{
+"title": "TeamGroup T-Force Delta RGB DDR5-6400 C32 2x16GB review: The RGB diffuser is not the only bright spot",
+"url": "https://www.tomshardware.com/pc-components/ram/teamgroup-t-force-delta-rgb-ddr5-6400-c32-2x16gb-review",
+"published": "2026-12-25T15:00:00Z",
+"summary": "The T-Force Delta RGB DDR5-6400 C32 is a new memory kit that hit the market. Can it outperform the existing competition?",
 "source": "Tom's Hardware"
 },
 {
@@ -969,20 +1060,6 @@
 "source": "Creative Bloq"
 },
 {
-"title": "Bun 1.5",
-"url": "https://www.producthunt.com/products/bun-4",
-"published": "2026-12-24T16:59:58Z",
-"summary": "Compile TypeScript and JavaScript to native executables Discussion | Link",
-"source": "Product Hunt"
-},
-{
-"title": "Comilla",
-"url": "https://www.producthunt.com/products/comilla",
-"published": "2026-12-24T16:55:54Z",
-"summary": "Type on your Mac by moving your lips, no microphone Discussion | Link",
-"source": "Product Hunt"
-},
-{
 "title": "What happens when our tools start thinking with us?",
 "url": "https://uxdesign.cc/what-happens-when-our-tools-start-thinking-with-us-f18eefa17e6c?source=rss----138adf9c44c---4",
 "published": "2026-12-24T16:51:28Z",
@@ -1079,13 +1156,6 @@
 "published": "2026-12-24T14:00:00Z",
 "summary": "These brands should have known better.",
 "source": "Creative Bloq"
-},
-{
-"title": "Apps in ElevenCreative",
-"url": "https://www.producthunt.com/products/elevencreative-by-elevenlabs",
-"published": "2026-12-24T13:52:45Z",
-"summary": "Turn the creative work you repeat into a one-click tool Discussion | Link",
-"source": "Product Hunt"
 },
 {
 "title": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
@@ -1249,13 +1319,6 @@
 "source": "Wired"
 },
 {
-"title": "Sound Generation in ChatGPT and Codex",
-"url": "https://www.producthunt.com/products/chatgpt",
-"published": "2026-12-24T10:32:34Z",
-"summary": "Generate realistic sound for games, videos and animations Discussion | Link",
-"source": "Product Hunt"
-},
-{
 "title": "Pebble Index 01 Review: The Smart Ring for Voice Notes",
 "url": "https://www.wired.com/review/pebble-index-01/",
 "published": "2026-12-24T10:30:00Z",
@@ -1340,6 +1403,13 @@
 "source": "InfoQ"
 },
 {
+"title": "Hy4.1-flash",
+"url": "https://www.producthunt.com/products/hunyuan-a13b",
+"published": "2026-12-24T05:17:01Z",
+"summary": "Tencent's cost-efficient 220B model, 1M context, with vision Discussion | Link",
+"source": "Product Hunt"
+},
+{
 "title": "A language for nobody",
 "url": "https://sidebar.io/out/50275?ref=rss",
 "published": "2026-12-24T05:01:00Z",
@@ -1403,13 +1473,6 @@
 "source": "The Register"
 },
 {
-"title": "QCon AI NY 2026: from One Agent to a Software Factory: Scaling AI Coding Agents across Your Org",
-"url": "https://www.infoq.com/news/2026/12/databricks-software-factory/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-"published": "2026-12-23T22:00:00Z",
-"summary": "Databricks engineers described a software factory in which a lead agent coordinates role-based coding agents through a shared ticket board. They reported about 30% average cost savings from smart…",
-"source": "InfoQ"
-},
-{
 "title": "The year AI made us rethink what designers actually do",
 "url": "https://uxdesign.cc/design-wrapped-2026-the-year-ai-made-us-rethink-what-designers-actually-do-90dae56edefe?source=rss----138adf9c44c---4",
 "published": "2026-12-23T21:29:15Z",
@@ -1457,20 +1520,6 @@
 "published": "2026-12-23T20:19:22Z",
 "summary": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]",
 "source": "BleepingComputer"
-},
-{
-"title": "Fastdive",
-"url": "https://www.producthunt.com/products/fastdive",
-"published": "2026-12-23T20:16:52Z",
-"summary": "Talk to your Mac: it sees your screen and does the work Discussion | Link",
-"source": "Product Hunt"
-},
-{
-"title": "Clips Collect",
-"url": "https://www.producthunt.com/products/clips-collect",
-"published": "2026-12-23T20:02:40Z",
-"summary": "Chord diagrams that sync to your guitar videos Discussion | Link",
-"source": "Product Hunt"
 },
 {
 "title": "iOS 27.4 release date: Here’s when to expect new iPhone features",
@@ -1550,27 +1599,6 @@
 "source": "The Register"
 },
 {
-"title": "n8n Werk",
-"url": "https://www.producthunt.com/products/n8n-io",
-"published": "2026-12-23T18:21:45Z",
-"summary": "Run coding agents and bots in one open-source workspace Discussion | Link",
-"source": "Product Hunt"
-},
-{
-"title": "Stream My Drone",
-"url": "https://www.producthunt.com/products/dji-live-bridge",
-"published": "2026-12-23T18:16:17Z",
-"summary": "Live stream your DJI drone from your phone, no computer Discussion | Link",
-"source": "Product Hunt"
-},
-{
-"title": "Flights by The Weather Channel",
-"url": "https://www.producthunt.com/products/the-weather-channel",
-"published": "2026-12-23T18:15:22Z",
-"summary": "Know why your flight is late, not only that it is Discussion | Link",
-"source": "Product Hunt"
-},
-{
 "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
 "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
 "published": "2026-12-23T18:12:10Z",
@@ -1604,13 +1632,6 @@
 "published": "2026-12-23T17:50:51Z",
 "summary": "Only a subset of cases present the random data as genuine, though.",
 "source": "Ars Technica"
-},
-{
-"title": "Roblox Build",
-"url": "https://www.producthunt.com/products/roblox",
-"published": "2026-12-23T17:44:23Z",
-"summary": "Describe a game and Roblox builds it, right on your phone Discussion | Link",
-"source": "Product Hunt"
 },
 {
 "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
@@ -1695,13 +1716,6 @@
 "published": "2026-12-23T16:01:07Z",
 "summary": "Dr. Alondra Nelson talks about how the US might handle AI regulation.",
 "source": "Ars Technica"
-},
-{
-"title": "Leaks reveal new iPhone Duo 2 and iPhone 20 Pro changes",
-"url": "https://9to5mac.com/2026/12/23/leaks-reveal-new-iphone-duo-2-and-iphone-20-pro-changes/",
-"published": "2026-12-23T15:59:03Z",
-"summary": "As the year comes to a close, more details about next year’s flagship iPhones are starting to emerge. Here are the latest leaks about iPhone Duo 2 and iPhone 20 Pro. more…",
-"source": "9to5Mac"
 },
 {
 "title": "Starship’s triumph in Texas this week is a victory for NASA, too",
@@ -1891,69 +1905,6 @@
 "published": "2026-12-23T10:00:00Z",
 "summary": "Follow these simple steps to create a whole galaxy of mini paper stars.",
 "source": "Creative Bloq"
-},
-{
-"title": "A visit to the hidden London lab that built the world's first accurate cesium clock and weighed the Concorde",
-"url": "https://www.theregister.com/offbeat/2026/12/23/a-visit-to-the-hidden-london-lab-that-built-the-worlds-first-accurate-cesium-clock-and-weighed-the-concorde/5317382",
-"published": "2026-12-23T09:30:00Z",
-"summary": "Brit innovations from a London suburb. And Windows XP",
-"source": "The Register"
-},
-{
-"title": "How Lord of the Rings: The Rings of Power brought Middle-earth to life",
-"url": "https://www.creativebloq.com/features/how-dneg-brought-middle-earth-to-life-in-lord-of-the-rings-the-rings-of-power",
-"published": "2026-12-23T09:00:00Z",
-"summary": "DNEG's VFX Supervisor Greg Butler reveals the secrets behind Season 3's incredible effects.",
-"source": "Creative Bloq"
-},
-{
-"title": "2026 was the year the logo took a back seat in brand design",
-"url": "https://www.creativebloq.com/news/2026-was-the-year-the-logo-took-a-back-seat-in-brand-design",
-"published": "2026-12-23T09:00:00Z",
-"summary": "From Coca-Cola to Tinder, brands overhauled their identities without touching their logos.",
-"source": "Creative Bloq"
-},
-{
-"title": "We are entering the software singularity",
-"url": "https://sidebar.io/out/50270?ref=rss",
-"published": "2026-12-23T05:01:00Z",
-"summary": "Boris Cherny traces programming from machine code to prompting, arguing software is becoming faster to build than to plan.",
-"source": "Sidebar"
-},
-{
-"title": "Mixtape",
-"url": "https://sidebar.io/out/50271?ref=rss",
-"published": "2026-12-23T05:01:00Z",
-"summary": "Make someone a mixtape with songs, a handwritten letter and a voice intro.",
-"source": "Sidebar"
-},
-{
-"title": "A universe for agents",
-"url": "https://sidebar.io/out/50272?ref=rss",
-"published": "2026-12-23T05:01:00Z",
-"summary": "A self-modifying browser canvas where a swarm of agents builds tools, edits each other's work and reshapes the interface itself.",
-"source": "Sidebar"
-},
-{
-"title": "Every Apple app icon since 1997",
-"url": "https://sidebar.io/out/50273?ref=rss",
-"published": "2026-12-23T05:01:00Z",
-"summary": "An unofficial archive of the icons of 499 Apple apps across 57 releases, from Rhapsody DR1 (1997) to macOS 27 (2026), extracted from the original system software.",
-"source": "Sidebar"
-},
-{
-"title": "Every blocker is a tool you haven’t built yet",
-"url": "https://sidebar.io/out/50274?ref=rss",
-"published": "2026-12-23T05:01:00Z",
-"summary": "AI helps teams decide what to build, but designers need small tools of their own to get the details right.",
-"source": "Sidebar"
-},
-{
-"title": "Second Brain for AI 4.2",
-"url": "https://www.producthunt.com/products/second-brain-cloudflare",
-"published": "2026-12-23T04:26:12Z",
-"summary": "One open-source memory for Claude, ChatGPT and Cursor Discussion | Link",
-"source": "Product Hunt"
 }
 ]
 }
