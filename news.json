@@ -1,7 +1,70 @@
 {
-"updated": "2026-12-28T01:31:32.637630Z",
-"count": 232,
+"updated": "2026-12-28T09:31:27.635462Z",
+"count": 227,
 "items": [
+{
+"title": "Got a new drawing tablet? These 9 accessories will make it even better to use",
+"url": "https://www.creativebloq.com/deals/got-a-new-drawing-tablet-these-9-accessories-will-make-it-even-better-to-use",
+"published": "2026-12-28T08:39:40Z",
+"summary": "Shortcut remotes, paper-feel nibs, stands and more for Wacom, Huion and XPPen tablets.",
+"source": "Creative Bloq"
+},
+{
+"title": "What evil lurks in the hearts of LLMs? AI forensics is on the case",
+"url": "https://www.theregister.com/columnists/2026/12/28/what-evil-lurks-in-the-hearts-of-llms-ai-forensics-is-on-the-case/5316953",
+"published": "2026-12-28T08:24:00Z",
+"summary": "Researchers are learning to trace models' inner workings. Can we please call it something better than mechanistic interpretability?",
+"source": "The Register"
+},
+{
+"title": "Willow Notetaker for iOS",
+"url": "https://www.producthunt.com/products/willow-voice",
+"published": "2026-12-28T06:49:33Z",
+"summary": "Meeting notes you can take with you Discussion | Link",
+"source": "Product Hunt"
+},
+{
+"title": "ZigZag",
+"url": "https://www.producthunt.com/products/zigzag-28f0d01e-cc3f-4e24-86c9-e98fb61b37df",
+"published": "2026-12-28T06:19:57Z",
+"summary": "Modern tools for machine embroidery Discussion | Link",
+"source": "Product Hunt"
+},
+{
+"title": "Check the Unprovable: AI and the Lean Theorem Prover Are Transforming Critical Code Verification",
+"url": "https://www.infoq.com/news/2026/12/lean-code-verification/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+"published": "2026-12-28T06:06:00Z",
+"summary": "Levent Alpöge reports using Anthropic's Claude to produce a Lean-verified proof of the Riemann Hypothesis and its generalised form, and released only the machine-checkable formalisation. The case…",
+"source": "InfoQ"
+},
+{
+"title": "Is there room in the Mac desktop lineup for an even cheaper model?",
+"url": "https://9to5mac.com/2026/12/27/should-apple-consider-making-an-even-cheaper-mac-desktop-mac-neo/",
+"published": "2026-12-28T02:39:52Z",
+"summary": "When Apple introduced the redesigned M4 Mac mini in late 2024, it came in at a stellar pricetag: $499 for education, and $599 for everyone else. That was with 16GB of unified memory, and 256GB of…",
+"source": "9to5Mac"
+},
+{
+"title": "Apple Music Club will air 12 exclusive DJ mixes for free on New Year’s Eve",
+"url": "https://9to5mac.com/2026/12/27/apple-music-club-free-new-years-eve-dj-mixes/",
+"published": "2026-12-28T02:25:44Z",
+"summary": "Apple Music Club will air 12 exclusive DJ mixes on New Year’s Eve. You can listen live for free, even if you don’t subscribe to Apple Music. more…",
+"source": "9to5Mac"
+},
+{
+"title": "The purpose of the four colored dots button on your Samsung remote",
+"url": "https://www.engadget.com/2353332/samsung-remote-four-colored-dots-button-purpose/",
+"published": "2026-12-28T02:15:00Z",
+"summary": "Samsung TV remotes have a button with four colored dots and no explanation. Here's what each color does and whether the button works on your TV.",
+"source": "Engadget"
+},
+{
+"title": "The One UI 9 features missing from the Samsung Galaxy S24 Ultra",
+"url": "https://www.engadget.com/2354146/one-ui-9-features-missing-samsung-galaxy-s24-ultra/",
+"published": "2026-12-28T01:30:00Z",
+"summary": "Despite having the hardware capabilities, the S24 isn't getting several of the new features.",
+"source": "Engadget"
+},
 {
 "title": "The sound system setup mistakes you do not want to make",
 "url": "https://www.engadget.com/2354144/sound-system-setup-mistakes/",
@@ -57,6 +120,13 @@
 "published": "2026-12-27T23:00:00Z",
 "summary": "Googlebooks work best with an Android phone. Here's what they can do, together.",
 "source": "Engadget"
+},
+{
+"title": "Grind",
+"url": "https://www.producthunt.com/products/grind-4",
+"published": "2026-12-27T22:42:07Z",
+"summary": "A macOS app for managing your beats and loops Discussion | Link",
+"source": "Product Hunt"
 },
 {
 "title": "These are the first things I do when setting up a new Mac",
@@ -178,11 +248,11 @@
 "source": "Engadget"
 },
 {
-"title": "This annoying MacBook Pro desktop feature has an easy fix",
-"url": "https://www.engadget.com/2353663/how-stop-macbook-pro-windows-disappearing-when-clicking-desktop/",
-"published": "2026-12-27T19:00:00Z",
-"summary": "By default, recent versions of macOS will hide all open windows when you click on the desktop. Not a fan? It's thankfully very easy to change.",
-"source": "Engadget"
+"title": "Claude Saved Logins",
+"url": "https://www.producthunt.com/products/claude",
+"published": "2026-12-27T19:10:47Z",
+"summary": "Let Claude sign in to websites and keep working for you Discussion | Link",
+"source": "Product Hunt"
 },
 {
 "title": "Google Enhances AI-Assisted Android Development with Android CLI and Skills Updates",
@@ -190,13 +260,6 @@
 "published": "2026-12-27T19:00:00Z",
 "summary": "Google has expanded the Android CLI and the Android skills repository to enhance AI-assisted Android development across the whole development lifecycle, from UI implementation and testing to…",
 "source": "InfoQ"
-},
-{
-"title": "Which Android phones are most similar to the Nothing Phone 4a Pro?",
-"url": "https://www.engadget.com/2354109/android-phones-most-similar-nothing-phone-4a-pro/",
-"published": "2026-12-27T18:45:00Z",
-"summary": "Nothing's Phone 4a Pro circles the $500 price point, but what are your other options?",
-"source": "Engadget"
 },
 {
 "title": "MSI's RTX 5070 gaming laptop gets massive $900 price cut at Best Buy",
@@ -386,6 +449,13 @@
 "published": "2026-12-27T13:00:00Z",
 "summary": "The best gaming laptop deals available over the holiday season. Nvidia graphics solutions and a choice of AMD or Intel-based CPUs.",
 "source": "Tom's Hardware"
+},
+{
+"title": "visiongrep",
+"url": "https://www.producthunt.com/products/visiongrep",
+"published": "2026-12-27T12:51:26Z",
+"summary": "grep for images, built for AI agents Discussion | Link",
+"source": "Product Hunt"
 },
 {
 "title": "Chinese MiniMax AI model designed a 55nm AI accelerator with China-made chip software",
@@ -836,17 +906,17 @@
 "source": "Wired"
 },
 {
-"title": "She Helped Reduce Maternal Mortality in Uganda. Then Came Climate Change",
-"url": "https://www.wired.com/story/she-helped-reduce-maternal-mortality-in-uganda-then-came-climate-change/",
-"published": "2026-12-26T10:30:00Z",
-"summary": "For two decades, Rachel Zaslow has trained midwives to provide care in remote regions of East Africa, but rising temperatures are making pregnancy and the lives of newborns deadlier.",
-"source": "Wired"
-},
-{
 "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
 "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
 "published": "2026-12-26T10:30:00Z",
 "summary": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
+"source": "Wired"
+},
+{
+"title": "She Helped Reduce Maternal Mortality in Uganda. Then Came Climate Change",
+"url": "https://www.wired.com/story/she-helped-reduce-maternal-mortality-in-uganda-then-came-climate-change/",
+"published": "2026-12-26T10:30:00Z",
+"summary": "For two decades, Rachel Zaslow has trained midwives to provide care in remote regions of East Africa, but rising temperatures are making pregnancy and the lives of newborns deadlier.",
 "source": "Wired"
 },
 {
@@ -1130,13 +1200,6 @@
 "source": "Creative Bloq"
 },
 {
-"title": "SolidCraft",
-"url": "https://www.producthunt.com/products/solidcraft",
-"published": "2026-12-25T04:18:39Z",
-"summary": "Open-source 3D CAD for you and your coding agent Discussion | Link",
-"source": "Product Hunt"
-},
-{
 "title": "iPhone 20 Pro leak offers a closer look at rumored quad-curved glass",
 "url": "https://9to5mac.com/2026/12/24/iphone-20-pro-quad-curved-leak/",
 "published": "2026-12-25T01:33:46Z",
@@ -1163,13 +1226,6 @@
 "published": "2026-12-24T21:52:13Z",
 "summary": "Around this time last year, I bought a pair of smart plugs that work with Apple Home. A year later, I’ve bought three more of the same ones. They’re easily one of the simplest and most affordable…",
 "source": "9to5Mac"
-},
-{
-"title": "Hey Mint",
-"url": "https://www.producthunt.com/products/hey-mint",
-"published": "2026-12-24T21:16:34Z",
-"summary": "Open-source voice assistant that lives in your Mac's notch Discussion | Link",
-"source": "Product Hunt"
 },
 {
 "title": "iOS 27 added a handy iCloud Photos feature that’s perfect for the holidays",
@@ -1263,13 +1319,6 @@
 "source": "Creative Bloq"
 },
 {
-"title": "Comilla",
-"url": "https://www.producthunt.com/products/comilla",
-"published": "2026-12-24T16:55:54Z",
-"summary": "Type on your Mac by moving your lips, no microphone Discussion | Link",
-"source": "Product Hunt"
-},
-{
 "title": "What happens when our tools start thinking with us?",
 "url": "https://uxdesign.cc/what-happens-when-our-tools-start-thinking-with-us-f18eefa17e6c?source=rss----138adf9c44c---4",
 "published": "2026-12-24T16:51:28Z",
@@ -1289,13 +1338,6 @@
 "published": "2026-12-24T16:38:02Z",
 "summary": "Maven Pet turns your pet's collar into a Fitbit with a chatbot.",
 "source": "TechCrunch"
-},
-{
-"title": "Vercel Drives",
-"url": "https://www.producthunt.com/products/vercel",
-"published": "2026-12-24T16:22:47Z",
-"summary": "Persistent file storage for AI agents without a sandbox Discussion | Link",
-"source": "Product Hunt"
 },
 {
 "title": "Why tech made us feel insane this year",
@@ -1366,13 +1408,6 @@
 "published": "2026-12-24T14:00:00Z",
 "summary": "These brands should have known better.",
 "source": "Creative Bloq"
-},
-{
-"title": "Apps in ElevenCreative",
-"url": "https://www.producthunt.com/products/elevencreative-by-elevenlabs",
-"published": "2026-12-24T13:52:45Z",
-"summary": "Turn the creative work you repeat into a one-click tool Discussion | Link",
-"source": "Product Hunt"
 },
 {
 "title": "Hacker couple stole CEO's business phone number by sweet-talking the carrier's customer service agent",
@@ -1494,13 +1529,6 @@
 "source": "Wired"
 },
 {
-"title": "Article: InfoQ Software Architecture and Design Trends Report - 2026",
-"url": "https://www.infoq.com/articles/architecture-trends-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-"published": "2026-12-24T11:00:00Z",
-"summary": "InfoQ's 2026 Architecture and Design Trends Report finds AI dominating the Innovators and Early Adopters categories. Key topics include AI gateways, harness engineering, continuous AI evaluation, AI…",
-"source": "InfoQ"
-},
-{
 "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
 "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
 "published": "2026-12-24T10:50:25Z",
@@ -1562,69 +1590,6 @@
 "published": "2026-12-24T09:49:51Z",
 "summary": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]",
 "source": "BleepingComputer"
-},
-{
-"title": "HPE digs not-so-secret escape tunnel for VMware inmates",
-"url": "https://www.theregister.com/virtualization/2026/12/24/hpe-digs-not-so-secret-escape-tunnel-for-vmware-inmates/5317345",
-"published": "2026-12-24T09:30:00Z",
-"summary": "Once a side project for peripheral workloads, VME now has 1.8 million cores and a taste for the main course",
-"source": "The Register"
-},
-{
-"title": "The Google logo redesign is so subtle that almost nobody noticed",
-"url": "https://www.creativebloq.com/news/google-wins-the-award-for-2026s-most-subtle-logo-redesign",
-"published": "2026-12-24T09:00:00Z",
-"summary": "Tiny refinements align the design with the rest of Google's branding.",
-"source": "Creative Bloq"
-},
-{
-"title": "Filament vs Resin: The 3D printing debate unpacked",
-"url": "https://www.creativebloq.com/features/filament-vs-resin-the-3d-printing-debate-unpacked",
-"published": "2026-12-24T08:00:00Z",
-"summary": "Filament and resin materials offer distinct advantages and disadvantages when it comes to 3D printing. We unpack the major differences and explore considerations of materials, safety, and space.",
-"source": "Creative Bloq"
-},
-{
-"title": "Hy4.1-flash",
-"url": "https://www.producthunt.com/products/hunyuan-a13b",
-"published": "2026-12-24T05:17:01Z",
-"summary": "Tencent's cost-efficient 220B model, 1M context, with vision Discussion | Link",
-"source": "Product Hunt"
-},
-{
-"title": "A language for nobody",
-"url": "https://sidebar.io/out/50275?ref=rss",
-"published": "2026-12-24T05:01:00Z",
-"summary": "Agents now fork Rust's compiler and build whole languages for other agents, raising the question of what happens to human language.",
-"source": "Sidebar"
-},
-{
-"title": "Nocamera: a MacBook that sees color through its screen",
-"url": "https://sidebar.io/out/50276?ref=rss",
-"published": "2026-12-24T05:01:00Z",
-"summary": "Hold anything against a MacBook's screen and nocamera tells you its color, read by the light sensor beside the camera. The camera stays off. Free and open source.",
-"source": "Sidebar"
-},
-{
-"title": "Books from the Steve Jobs archive",
-"url": "https://sidebar.io/out/50277?ref=rss",
-"published": "2026-12-24T05:01:00Z",
-"summary": "Includes Make Something Wonderful, a curated collection of speeches, correspondence, and photographs from Steve Jobs revealing his approach to life and work with Apple and Pixar.",
-"source": "Sidebar"
-},
-{
-"title": "Absorbing friction for others",
-"url": "https://sidebar.io/out/50278?ref=rss",
-"published": "2026-12-24T05:01:00Z",
-"summary": "Designers absorb friction so users don't feel it, which makes good design hard to notice, measure or reward compared to shipping code.",
-"source": "Sidebar"
-},
-{
-"title": "Brutalism and the Walkman inform design of Nothing's first AI product",
-"url": "https://sidebar.io/out/50279?ref=rss",
-"published": "2026-12-24T05:01:00Z",
-"summary": "How Brutalism and the Walkman shaped the look of Nothing's first AI product, a pair of earbuds, as covered by Dezeen.",
-"source": "Sidebar"
 }
 ]
 }
