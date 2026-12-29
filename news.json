@@ -1,7 +1,126 @@
 {
-"updated": "2026-12-28T20:40:21.524449Z",
-"count": 227,
+"updated": "2026-12-29T03:31:28.927727Z",
+"count": 229,
 "items": [
+{
+"title": "Pentagon removes Chinese RAM manufacturer CXMT from its blacklist",
+"url": "https://www.engadget.com/2358525/pentagon-removes-cxmt-blacklist/",
+"published": "2026-12-29T02:51:38Z",
+"summary": "The US Defense Department has removed CXMT from the list of companies with ties to the Chinese military. Apple is reportedly looking to use its memory chips.",
+"source": "Engadget"
+},
+{
+"title": "Here's how much a cell phone plan cost in 2016 vs 2026",
+"url": "https://www.engadget.com/2354122/how-much-cell-phone-plan-cost-2016-vs-2026/",
+"published": "2026-12-29T01:30:00Z",
+"summary": "While almost everything else seems to skyrocket in price, the price of a cell phone plan has actually gone down over the last 10 years.",
+"source": "Engadget"
+},
+{
+"title": "AWS has a new way to hike prices, and GPUs may just be the beginning",
+"url": "https://www.theregister.com/columnists/2026/12/29/aws-has-a-new-way-to-hike-prices-and-gpus-may-just-be-the-beginning/5318535",
+"published": "2026-12-29T01:28:51Z",
+"summary": "How many ineligible services fit on the head of a pin?",
+"source": "The Register"
+},
+{
+"title": "What actually happens when an EV runs out of battery power while you're driving?",
+"url": "https://www.engadget.com/2354127/ev-runs-out-of-battery-power-while-driving-what-happens/",
+"published": "2026-12-29T00:30:00Z",
+"summary": "Running out of juice in an EV is a very different can of worms than doing so in a gas car. Here's what actually happens when that battery reaches 0 percent.",
+"source": "Engadget"
+},
+{
+"title": "What causes your phone to get hot while charging and when should you be worried?",
+"url": "https://www.engadget.com/2354132/causes-phone-hot-while-charging/",
+"published": "2026-12-29T00:00:00Z",
+"summary": "Smartphone batteries do some surprising physics once plugged in. Find out why warmth builds, which red flags matter, plus ways of cooling things off.",
+"source": "Engadget"
+},
+{
+"title": "What is Sleep Mode on your Fitbit and when should you use it?",
+"url": "https://www.engadget.com/2354134/what-is-sleep-mode-on-fitbit/",
+"published": "2026-12-28T23:30:00Z",
+"summary": "Keep your screen dim when you toss and turn.",
+"source": "Engadget"
+},
+{
+"title": "Japan suspends some online services after My Number Portal breach",
+"url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+"published": "2026-12-28T22:51:08Z",
+"summary": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people. [...]",
+"source": "BleepingComputer"
+},
+{
+"title": "AI’s gift to workers in 2027 could be more security holes to patch",
+"url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+"published": "2026-12-28T22:30:28Z",
+"summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+"source": "TechCrunch"
+},
+{
+"title": "Department of Defense removes potential Apple memory supplier from military blocklist",
+"url": "https://9to5mac.com/2026/12/28/department-of-defense-removes-potential-apple-memory-supplier-from-military-blocklist/",
+"published": "2026-12-28T22:15:19Z",
+"summary": "The DoD today confirmed its decision to remove Chinese memory maker CXMT from its list of Chinese military companies. Here’s what that could mean for Apple’s RAM supply. more…",
+"source": "9to5Mac"
+},
+{
+"title": "Anthropic under fire for hoovering up metadata on Claude users",
+"url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
+"published": "2026-12-28T22:03:09Z",
+"summary": "The Claudefather is watching",
+"source": "The Register"
+},
+{
+"title": "Blackboard confirms security breach behind global LMS outage",
+"url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+"published": "2026-12-28T21:37:41Z",
+"summary": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments. [...]",
+"source": "BleepingComputer"
+},
+{
+"title": "Can a word-guessing game keep AI under control?",
+"url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+"published": "2026-12-28T21:27:00Z",
+"summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+"source": "TechCrunch"
+},
+{
+"title": "Megaspeed now faces criminal charges in Singapore",
+"url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
+"published": "2026-12-28T21:24:37Z",
+"summary": "Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from the U.S.…",
+"source": "TechCrunch"
+},
+{
+"title": "Trump's attempts to prop up coal aren't working",
+"url": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
+"published": "2026-12-28T21:06:04Z",
+"summary": "Coal is down over 6% from a year ago, with wind and solar still expanding.",
+"source": "Ars Technica"
+},
+{
+"title": "Don't throw away your old Fitbit: Here's what still works after the Google Health switch",
+"url": "https://www.engadget.com/2354155/dont-throw-away-your-old-fitbit/",
+"published": "2026-12-28T21:00:00Z",
+"summary": "Your old Fitbit still tracks steps, sleep, and heart rate in the Google Health app. Here's what works, what doesn't and how to reconnect third-party apps.",
+"source": "Engadget"
+},
+{
+"title": "My MX Master 4 is even better now with this TextSniper shortcut",
+"url": "https://9to5mac.com/2026/12/28/my-mx-master-4-is-even-better-now-with-this-textsniper-shortcut/",
+"published": "2026-12-28T20:50:38Z",
+"summary": "Though it took me a while to give TextSniper a try, pairing it with a dedicated button on my MX Master 4 made copying text on my Mac a whole lot easier. Here’s how I set it up. more…",
+"source": "9to5Mac"
+},
+{
+"title": "Starlink praised for quick patch of RCE vuln in Dishy terminal",
+"url": "https://www.theregister.com/security/2026/12/28/starlink-praised-for-quick-patch-of-rce-vuln-in-dishy-terminal/5318495",
+"published": "2026-12-28T20:40:38Z",
+"summary": "Researchers gained full control of the device without needing physical access",
+"source": "The Register"
+},
 {
 "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
 "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
@@ -773,48 +892,6 @@
 "source": "9to5Mac"
 },
 {
-"title": "The purpose of the four colored dots button on your Samsung remote",
-"url": "https://www.engadget.com/2353332/samsung-remote-four-colored-dots-button-purpose/",
-"published": "2026-12-28T02:15:00Z",
-"summary": "Samsung TV remotes have a button with four colored dots and no explanation. Here's what each color does and whether the button works on your TV.",
-"source": "Engadget"
-},
-{
-"title": "The One UI 9 features missing from the Samsung Galaxy S24 Ultra",
-"url": "https://www.engadget.com/2354146/one-ui-9-features-missing-samsung-galaxy-s24-ultra/",
-"published": "2026-12-28T01:30:00Z",
-"summary": "Despite having the hardware capabilities, the S24 isn't getting several of the new features.",
-"source": "Engadget"
-},
-{
-"title": "The sound system setup mistakes you do not want to make",
-"url": "https://www.engadget.com/2354144/sound-system-setup-mistakes/",
-"published": "2026-12-28T01:00:00Z",
-"summary": "Spending more on gear won't fix a poor setup. Find out which common sound system mistakes could be hurting your music and how to correct them.",
-"source": "Engadget"
-},
-{
-"title": "5 creative ways to use iOS Shortcuts on your iPhone",
-"url": "https://www.engadget.com/2354141/creative-ways-to-use-ios-shortcuts-iphone/",
-"published": "2026-12-28T00:30:00Z",
-"summary": "The Shortcuts app on iPhone is powerful but can be overwhelming. Try these practical workflows to put it to good use.",
-"source": "Engadget"
-},
-{
-"title": "The best small ereaders that aren't a Kindle",
-"url": "https://www.engadget.com/2352447/best-small-ereaders/",
-"published": "2026-12-28T00:15:00Z",
-"summary": "If you're looking to jump ship from the Kindle, here are the best small ereaders out there.",
-"source": "Engadget"
-},
-{
-"title": "Your Apple AirPods can warn you when you leave them behind – here's how",
-"url": "https://www.engadget.com/2354129/apple-airpods-warn-you-before-leaving-them-behind/",
-"published": "2026-12-28T00:00:00Z",
-"summary": "AirPods are tiny, making them easy to leave behind. Thankfully, Apple has a feature that means the days of lost earbuds is coming to a close.",
-"source": "Engadget"
-},
-{
 "title": "Trump warns new chip export bands could spur China to invade Taiwan, trigger World War III",
 "url": "https://www.tomshardware.com/tech-industry/semiconductors/trump-warns-new-chip-export-restrictions-could-spur-china-to-invade-taiwan-trigger-world-war-iii-says-taiwan-is-china-demands-emergency-meeting-with-congress",
 "published": "2026-12-27T23:20:28Z",
@@ -1221,13 +1298,6 @@
 "source": "Creative Bloq"
 },
 {
-"title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
-"url": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
-"published": "2026-12-26T16:00:00Z",
-"summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a…",
-"source": "TechCrunch"
-},
-{
 "title": "Apple finally made a touchscreen MacBook: Here’s when the rest of the lineup may follow",
 "url": "https://9to5mac.com/2026/12/26/apple-macbook-heres-when-the-rest-of-the-lineup-will-switch-to-touch/",
 "published": "2026-12-26T15:50:20Z",
@@ -1247,13 +1317,6 @@
 "published": "2026-12-26T15:30:01Z",
 "summary": "After a year of cramming AI into everything, it gave us a feature people actually wanted.",
 "source": "Creative Bloq"
-},
-{
-"title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
-"url": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/",
-"published": "2026-12-26T15:00:00Z",
-"summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here are the best startups in the food/agtech and clean energy categories.",
-"source": "TechCrunch"
 },
 {
 "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
@@ -1424,25 +1487,11 @@
 "source": "9to5Mac"
 },
 {
-"title": "A look back at the European unicorns of 2026",
-"url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
-"published": "2026-12-25T23:45:00Z",
-"summary": "57 new unicorns were born out of Europe in 2026 — more than one a week.",
-"source": "TechCrunch"
-},
-{
 "title": "Walmart’s Apple Pay rollout is back on track for online shoppers",
 "url": "https://9to5mac.com/2026/12/25/walmart-apple-pay-online-rollout-early-2027/",
 "published": "2026-12-25T22:28:40Z",
 "summary": "Apple Pay is making its way back to Walmart’s online channels. This week, I noticed the option was available again when shopping online at Walmart, following its disappearance last month. The company…",
 "source": "9to5Mac"
-},
-{
-"title": "Google Stitch Skills",
-"url": "https://www.producthunt.com/products/stitch-by-google",
-"published": "2026-12-25T19:48:52Z",
-"summary": "Give AI coding agents the power of Google Stitch Discussion | Link",
-"source": "Product Hunt"
 },
 {
 "title": "A product manager’s 24 reflections on 2026",
@@ -1555,41 +1604,6 @@
 "published": "2026-12-25T04:18:39Z",
 "summary": "Open-source 3D CAD for you and your coding agent Discussion | Link",
 "source": "Product Hunt"
-},
-{
-"title": "iPhone 20 Pro leak offers a closer look at rumored quad-curved glass",
-"url": "https://9to5mac.com/2026/12/24/iphone-20-pro-quad-curved-leak/",
-"published": "2026-12-25T01:33:46Z",
-"summary": "Apple has big plans for the iPhone 20 Pro series launching next year, including a dramatic redesign with quad-curved glass. A new leak today allegedly reveals a closer look at one of the components…",
-"source": "9to5Mac"
-},
-{
-"title": "From glossy buttons to Liquid Glass",
-"url": "https://uxdesign.cc/from-glossy-buttons-to-liquid-glass-2ea4569e587d?source=rss----138adf9c44c---4",
-"published": "2026-12-25T00:34:56Z",
-"summary": "",
-"source": "UX Collective"
-},
-{
-"title": "These affordable Matter smart plugs are the Apple Home accessory I keep buying",
-"url": "https://9to5mac.com/2026/12/24/these-affordable-matter-smart-plugs-are-the-apple-home-accessory-i-keep-buying/",
-"published": "2026-12-24T21:52:13Z",
-"summary": "Around this time last year, I bought a pair of smart plugs that work with Apple Home. A year later, I’ve bought three more of the same ones. They’re easily one of the simplest and most affordable…",
-"source": "9to5Mac"
-},
-{
-"title": "iOS 27 added a handy iCloud Photos feature that’s perfect for the holidays",
-"url": "https://9to5mac.com/2026/12/24/ios-27-icloud-photos-sync-immediately/",
-"published": "2026-12-24T21:04:38Z",
-"summary": "Ever take a photo on your iPhone and reach for your iPad or Mac to edit it, only to discover that it hasn’t synced to iCloud yet? iOS 27 introduces a solution that’s especially useful around the…",
-"source": "9to5Mac"
-},
-{
-"title": "Two Apple TV fireplace apps to make your home feel a little more festive",
-"url": "https://9to5mac.com/2026/12/24/best-apple-tv-fireplace-apps/",
-"published": "2026-12-24T20:41:10Z",
-"summary": "One of my favorite things about the Apple TV 4K around Christmas is turning the biggest screen in the house into a fireplace. Judging by the App Store charts on Christmas Eve, I’m not alone.…",
-"source": "9to5Mac"
 }
 ]
 }
