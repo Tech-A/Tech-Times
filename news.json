@@ -1,7 +1,56 @@
 {
-"updated": "2026-12-30T01:28:13.314217Z",
-"count": 251,
+"updated": "2026-12-30T08:29:39.409157Z",
+"count": 254,
 "items": [
+{
+"title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
+"url": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
+"published": "2026-12-30T08:14:11Z",
+"summary": "A 12-year-old Linux kernel security flaw (dubbed BunkerBuster) can let remote attackers bypass host-based IPv6 firewall rules and reach internal or restricted network services like SSH, even when the…",
+"source": "BleepingComputer"
+},
+{
+"title": "The best print advert of 2026 saw Ikea subvert its own design formula",
+"url": "https://www.creativebloq.com/news/the-best-print-advert-of-2026-saw-ikea-subvert-its-own-design-formula",
+"published": "2026-12-30T08:00:00Z",
+"summary": "It tricked us into looking a second longer.",
+"source": "Creative Bloq"
+},
+{
+"title": "Parcel 3 Alpha: Full Rust Rewrite, Native Plugins, and 100x Cold Build Speedup",
+"url": "https://www.infoq.com/news/2026/12/parcel-3-alpha-rust/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+"published": "2026-12-30T07:52:00Z",
+"summary": "Parcel 3 alpha, released in November 2026, rewrites the bundler in Rust as a single native binary without Node.js. The project reports much faster cold builds and lower memory use than Parcel 2. It…",
+"source": "InfoQ"
+},
+{
+"title": "AI USB Hub",
+"url": "https://www.producthunt.com/products/ai-usb-hub",
+"published": "2026-12-30T05:44:16Z",
+"summary": "Let your AI agent reboot one USB device at a time Discussion | Link",
+"source": "Product Hunt"
+},
+{
+"title": "Outpost",
+"url": "https://www.producthunt.com/products/outpost-7",
+"published": "2026-12-30T03:24:33Z",
+"summary": "Security for the machines that build software Discussion | Link",
+"source": "Product Hunt"
+},
+{
+"title": "CPM-o Desktop",
+"url": "https://www.producthunt.com/products/minicpm-4-0",
+"published": "2026-12-30T02:56:05Z",
+"summary": "Talk to your AI agent while it works Discussion | Link",
+"source": "Product Hunt"
+},
+{
+"title": "Wislet",
+"url": "https://www.producthunt.com/products/wislet",
+"published": "2026-12-30T02:29:43Z",
+"summary": "Your weather as a small living 3D island Discussion | Link",
+"source": "Product Hunt"
+},
 {
 "title": "How to block any website on Chrome",
 "url": "https://www.engadget.com/2355973/how-to-block-websites-on-chrome/",
@@ -85,6 +134,27 @@
 "published": "2026-12-29T22:44:41Z",
 "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities…",
 "source": "The Verge"
+},
+{
+"title": "workflou",
+"url": "https://www.producthunt.com/products/workflou",
+"published": "2026-12-29T21:55:23Z",
+"summary": "AI wrote your app. Now see how it works. Discussion | Link",
+"source": "Product Hunt"
+},
+{
+"title": "Tesser",
+"url": "https://www.producthunt.com/products/tesser-2",
+"published": "2026-12-29T21:38:16Z",
+"summary": "A cloud machine for every coding agent and worktree Discussion | Link",
+"source": "Product Hunt"
+},
+{
+"title": "Bloodmotion",
+"url": "https://www.producthunt.com/products/bloodmotion",
+"published": "2026-12-29T21:35:14Z",
+"summary": "Open-source software to turn HTML to video without a browser Discussion | Link",
+"source": "Product Hunt"
 },
 {
 "title": "WhatsApp testing easier way to find recent photos, videos and links on iPhone",
@@ -330,6 +400,13 @@
 "published": "2026-12-29T16:21:06Z",
 "summary": "Babe wake up!",
 "source": "Engadget"
+},
+{
+"title": "Left on README",
+"url": "https://www.producthunt.com/products/left-on-readme",
+"published": "2026-12-29T16:17:36Z",
+"summary": "See how you treat your coding agents, and what they cost Discussion | Link",
+"source": "Product Hunt"
 },
 {
 "title": "Why nuclear startups are supersizing their small modular reactors",
@@ -766,6 +843,13 @@
 "source": "Smashing Magazine"
 },
 {
+"title": "Ideogram Canvas",
+"url": "https://www.producthunt.com/products/ideogram",
+"published": "2026-12-29T09:56:25Z",
+"summary": "Build reusable AI workflows for image, video and 3D Discussion | Link",
+"source": "Product Hunt"
+},
+{
 "title": "Efficiency, economics, and physics: 3 reasons for the mini-boom in HPC cooling systems",
 "url": "https://www.theregister.com/hpc/2026/12/29/efficiency-economics-and-physics-3-reasons-for-the-mini-boom-in-hpc-cooling-systems/5312472",
 "published": "2026-12-29T09:28:00Z",
@@ -794,6 +878,20 @@
 "source": "Creative Bloq"
 },
 {
+"title": "TapeREC - Cassette Memo",
+"url": "https://www.producthunt.com/products/taperec-cassette-memo",
+"published": "2026-12-29T08:26:03Z",
+"summary": "A tactile analog cassette voice recorder for iPhone Discussion | Link",
+"source": "Product Hunt"
+},
+{
+"title": "Remote for Aware Sessions",
+"url": "https://www.producthunt.com/products/aware-10",
+"published": "2026-12-29T08:24:10Z",
+"summary": "Share a live coding agent session with a link Discussion | Link",
+"source": "Product Hunt"
+},
+{
 "title": "Citrix discloses breach, urges customers to rotate credentials",
 "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
 "published": "2026-12-29T08:14:58Z",
@@ -808,17 +906,17 @@
 "source": "Creative Bloq"
 },
 {
-"title": "Trinkets",
-"url": "https://www.producthunt.com/products/trinkets",
-"published": "2026-12-29T07:28:34Z",
-"summary": "Tiny animated SVG illustrations Discussion | Link",
-"source": "Product Hunt"
-},
-{
 "title": "Andromedus",
 "url": "https://www.producthunt.com/products/andromedus",
 "published": "2026-12-29T07:27:25Z",
 "summary": "The open-source realtime database for TypeScript Discussion | Link",
+"source": "Product Hunt"
+},
+{
+"title": "GitHub Copilot Automations for JetBrains",
+"url": "https://www.producthunt.com/products/github-copilot",
+"published": "2026-12-29T07:13:40Z",
+"summary": "Schedule recurring AI coding tasks in JetBrains IDEs Discussion | Link",
 "source": "Product Hunt"
 },
 {
@@ -836,6 +934,13 @@
 "source": "Product Hunt"
 },
 {
+"title": "YapShelf",
+"url": "https://www.producthunt.com/products/yapshelf",
+"published": "2026-12-29T06:23:27Z",
+"summary": "Turn the AI chats you already have into a second brain Discussion | Link",
+"source": "Product Hunt"
+},
+{
 "title": "Lightpanda 1.0: Zig-Based Headless Browser Targets AI Agents and Scalable Automation",
 "url": "https://www.infoq.com/news/2026/12/lightpanda-1-zig-browser/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
 "published": "2026-12-29T06:03:00Z",
@@ -847,13 +952,6 @@
 "url": "https://www.producthunt.com/products/nvidia",
 "published": "2026-12-29T04:33:00Z",
 "summary": "Open-source AI agent for secure computer automation Discussion | Link",
-"source": "Product Hunt"
-},
-{
-"title": "Step Code",
-"url": "https://www.producthunt.com/products/step-3-5-flash",
-"published": "2026-12-29T03:06:07Z",
-"summary": "StepFun’s coding agent for long-running tasks Discussion | Link",
 "source": "Product Hunt"
 },
 {
@@ -934,13 +1032,6 @@
 "source": "The Register"
 },
 {
-"title": "Rimlet",
-"url": "https://www.producthunt.com/products/rimlet",
-"published": "2026-12-28T20:40:31Z",
-"summary": "Control your Mac from the edges of its trackpad Discussion | Link",
-"source": "Product Hunt"
-},
-{
 "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
 "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
 "published": "2026-12-28T20:33:01Z",
@@ -974,13 +1065,6 @@
 "published": "2026-12-28T19:59:35Z",
 "summary": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]",
 "source": "BleepingComputer"
-},
-{
-"title": "Stint Browser",
-"url": "https://www.producthunt.com/products/stint",
-"published": "2026-12-28T19:52:43Z",
-"summary": "A headless browser in Rust for scripts, crawlers and agents Discussion | Link",
-"source": "Product Hunt"
 },
 {
 "title": "Geulsoe",
@@ -1023,6 +1107,13 @@
 "published": "2026-12-28T19:08:14Z",
 "summary": "Hinge is still growing while the dating app business struggles, and CEO Jackie Jantos says that comes from focusing on what users want, which includes going easy on AI for a wary Gen Z, beefing up…",
 "source": "TechCrunch"
+},
+{
+"title": "git-jukebox",
+"url": "https://www.producthunt.com/products/git-jukebox",
+"published": "2026-12-28T19:05:54Z",
+"summary": "Turn your GitHub commits into a cozy little song Discussion | Link",
+"source": "Product Hunt"
 },
 {
 "title": "Java News Roundup: TomEE 11, GlassFish, Hardwood, Multik, Jakarta Agentic AI, jHive, Jersey",
@@ -1144,13 +1235,6 @@
 "source": "Creative Bloq"
 },
 {
-"title": "SwapCap",
-"url": "https://www.producthunt.com/products/swapcap",
-"published": "2026-12-28T16:11:14Z",
-"summary": "Remap your Mac keyboard visually like swapping keycaps Discussion | Link",
-"source": "Product Hunt"
-},
-{
 "title": "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield",
 "url": "https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/",
 "published": "2026-12-28T16:00:00Z",
@@ -1228,34 +1312,6 @@
 "source": "TechCrunch"
 },
 {
-"title": "Latte",
-"url": "https://www.producthunt.com/products/latte",
-"published": "2026-12-28T14:51:36Z",
-"summary": "Queue up Claude Code, close your laptop, go to bed Discussion | Link",
-"source": "Product Hunt"
-},
-{
-"title": "Microsoft to disable Exchange Online basic auth by default in January",
-"url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
-"published": "2026-12-28T14:39:18Z",
-"summary": "Microsoft warned customers that it will start turning off SMTP basic authentication for Exchange Online by default in late January 2027. [...]",
-"source": "BleepingComputer"
-},
-{
-"title": "Ask by AllthingsPM",
-"url": "https://www.producthunt.com/products/all-things-pm-ai-pm-course",
-"published": "2026-12-28T14:32:47Z",
-"summary": "Ask a product question, see who said it and where Discussion | Link",
-"source": "Product Hunt"
-},
-{
-"title": "Cloudy",
-"url": "https://www.producthunt.com/products/cloudy-7",
-"published": "2026-12-28T14:30:29Z",
-"summary": "Only 567 KB – Cloudflare Workers in your Mac menu bar Discussion | Link",
-"source": "Product Hunt"
-},
-{
 "title": "Grab Redesigns Shared Merchant Data Service to Contain Cascading Failures",
 "url": "https://www.infoq.com/news/2026/12/grab-merchant-data-resilience/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
 "published": "2026-12-28T14:08:00Z",
@@ -1289,6 +1345,13 @@
 "published": "2026-12-28T13:58:41Z",
 "summary": "A new leak today gives us another tidbit of information on what to expect from next year’s iPhone 20 Pro. According to the latest rumor, the iPhone 20 Pro phones will have larger batteries and be…",
 "source": "9to5Mac"
+},
+{
+"title": "Tencent Hy Hypa",
+"url": "https://www.producthunt.com/products/hunyuan-a13b",
+"published": "2026-12-28T13:25:05Z",
+"summary": "Coding-agent harnesses, adapted to control robots Discussion | Link",
+"source": "Product Hunt"
 },
 {
 "title": "2026 was the year that AI changed security forever",
@@ -1352,13 +1415,6 @@
 "published": "2026-12-28T11:30:00Z",
 "summary": "Bigger than the Fives II bookshelf speakers and smaller than the Nines II floor speakers, this set from Klipsch comes in a happy-medium size and packs winning surround sound.",
 "source": "Wired"
-},
-{
-"title": "ClipStyles",
-"url": "https://www.producthunt.com/products/clipstyles",
-"published": "2026-12-28T11:22:24Z",
-"summary": "The video editor for Claude that makes finished reels Discussion | Link",
-"source": "Product Hunt"
 },
 {
 "title": "Math Drama Is Officially the Sexiest Drama",
@@ -1438,13 +1494,6 @@
 "source": "Creative Bloq"
 },
 {
-"title": "Jife",
-"url": "https://www.producthunt.com/products/jife",
-"published": "2026-12-28T09:30:53Z",
-"summary": "Live English subtitles for Japanese TV, on your Google TV Discussion | Link",
-"source": "Product Hunt"
-},
-{
 "title": "Resaved",
 "url": "https://www.producthunt.com/products/resaved",
 "published": "2026-12-28T09:20:26Z",
@@ -1501,13 +1550,6 @@
 "source": "TechCrunch"
 },
 {
-"title": "Claude Saved Logins",
-"url": "https://www.producthunt.com/products/claude",
-"published": "2026-12-27T19:10:47Z",
-"summary": "Let Claude sign in to websites and keep working for you Discussion | Link",
-"source": "Product Hunt"
-},
-{
 "title": "Google Enhances AI-Assisted Android Development with Android CLI and Skills Updates",
 "url": "https://www.infoq.com/news/2026/12/android-cli-skills-updates/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
 "published": "2026-12-27T19:00:00Z",
@@ -1520,6 +1562,13 @@
 "published": "2026-12-27T17:22:27Z",
 "summary": "Do you agree with our selection?",
 "source": "Creative Bloq"
+},
+{
+"title": "Magic Middle Click",
+"url": "https://www.producthunt.com/products/magic-middle-click",
+"published": "2026-12-27T16:19:08Z",
+"summary": "Middle click for the Apple Magic Mouse Discussion | Link",
+"source": "Product Hunt"
 },
 {
 "title": "Former Microsoft tester recalls the bugs that kept Windows printing on hold",
@@ -1541,13 +1590,6 @@
 "published": "2026-12-27T13:47:11Z",
 "summary": "No wonder brands are moving back towards human creativity.",
 "source": "Creative Bloq"
-},
-{
-"title": "Dinghy Chat",
-"url": "https://www.producthunt.com/products/dinghy-2",
-"published": "2026-12-27T13:27:04Z",
-"summary": "Simple, open-source alternative to Crisp and Intercom Discussion | Link",
-"source": "Product Hunt"
 },
 {
 "title": "XGody Gimbal N8 Projector Review: Outclassed by the Competition",
@@ -1641,13 +1683,6 @@
 "source": "InfoQ"
 },
 {
-"title": "Invofox Field Provenance",
-"url": "https://www.producthunt.com/products/invofox",
-"published": "2026-12-27T02:49:05Z",
-"summary": "See where every extracted value came from Discussion | Link",
-"source": "Product Hunt"
-},
-{
 "title": "Evil Martians Study Finds Static Types Do Not Help Agents Solve More Coding Problems",
 "url": "https://www.infoq.com/news/2026/12/types-make-agents-no-better/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
 "published": "2026-12-27T00:40:00Z",
@@ -1655,25 +1690,11 @@
 "source": "InfoQ"
 },
 {
-"title": "Vessel",
-"url": "https://www.producthunt.com/products/vessel-10",
-"published": "2026-12-26T23:11:46Z",
-"summary": "The fastest React framework Discussion | Link",
-"source": "Product Hunt"
-},
-{
 "title": "Secret scanning adds Anthropic and Baseten detectors",
 "url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/",
 "published": "2026-12-26T20:43:11Z",
 "summary": "This update expands secret scanning's detection coverage: The post Secret scanning adds Anthropic and Baseten detectors appeared first on The GitHub Blog .",
 "source": "GitHub Changelog"
-},
-{
-"title": "Netflix at QCon AI NY 2026: One Infrastructure, Every Model",
-"url": "https://www.infoq.com/news/2026/12/netflix-ml-inference-platform/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-"published": "2026-12-26T20:19:00Z",
-"summary": "At QCon AI New York 2026, Netflix's Rajat Shah and Fan Yang described five years of consolidating ML inference onto one platform that serves about one million requests per second across more than 300…",
-"source": "InfoQ"
 },
 {
 "title": "Got an iPad for Christmas? Make it complete with 38% off essential accessories",
