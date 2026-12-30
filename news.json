@@ -1,12 +1,131 @@
 {
-"updated": "2026-12-29T20:18:22.448088Z",
-"count": 248,
+"updated": "2026-12-30T01:28:13.314217Z",
+"count": 251,
 "items": [
+{
+"title": "How to block any website on Chrome",
+"url": "https://www.engadget.com/2355973/how-to-block-websites-on-chrome/",
+"published": "2026-12-30T01:00:00Z",
+"summary": "The internet can be dangerous, and sometimes the only way to keep the threat at bay is to block certain sites outright. Here's how to do that in Chrome.",
+"source": "Engadget"
+},
+{
+"title": "Apple rolls out age confirmation for new Apple Accounts in California",
+"url": "https://9to5mac.com/2026/12/29/apple-account-age-requirement-california/",
+"published": "2026-12-30T00:14:24Z",
+"summary": "Earlier this month, Apple detailed its plans to comply with new age assurance legislation taking effect in California. In a new support document published today, the company has officially revealed…",
+"source": "9to5Mac"
+},
+{
+"title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+"url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+"published": "2026-12-30T00:02:26Z",
+"summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+"source": "TechCrunch"
+},
+{
+"title": "The reason why some USB ports are white",
+"url": "https://www.engadget.com/2354142/reason-why-usb-ports-white/",
+"published": "2026-12-30T00:00:00Z",
+"summary": "Older USB hardware plays by different rules, and one clue on its connector reveals that. Learn to read the sign, where it misleads and how to confirm the rest.",
+"source": "Engadget"
+},
+{
+"title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
+"url": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
+"published": "2026-12-29T23:24:45Z",
+"summary": "The Trump administration's attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question. The US is the world's biggest exporter of…",
+"source": "The Verge"
+},
+{
+"title": "Google cries thief as attacker steals code from two AI models",
+"url": "https://www.theregister.com/cyber-crime/2026/12/29/google-cries-thief-as-attacker-steals-code-from-two-ai-models/5318581",
+"published": "2026-12-29T23:24:30Z",
+"summary": "The FBI is reportedly on the case",
+"source": "The Register"
+},
+{
+"title": "We dug, we pestered, we published: our favorite scoops of 2026",
+"url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+"published": "2026-12-29T23:23:56Z",
+"summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+"source": "TechCrunch"
+},
+{
+"title": "Bizarre AirPods Pro 3 bug may be stealing your iPhone storage",
+"url": "https://9to5mac.com/2026/12/29/airpods-pro-3-storage-bug-iphone/",
+"published": "2026-12-29T23:11:35Z",
+"summary": "A bizarre firmware bug affecting some AirPods Pro 3 appears to be filling up iPhone storage with repeated downloads of an update that can’t be installed. more…",
+"source": "9to5Mac"
+},
+{
+"title": "You can now control your self-hosted Hermes Agent from your iPhone",
+"url": "https://9to5mac.com/2026/12/29/you-can-now-control-your-self-hosted-hermes-agent-from-your-iphone/",
+"published": "2026-12-29T23:05:08Z",
+"summary": "Following a public beta on TestFlight that kicked off in late October, Nous Research has officially launched its Hermes Mobile app on the App Store, letting users control their self-hosted Hermes…",
+"source": "9to5Mac"
+},
+{
+"title": "What Apple's iCloud link checks could mean for your security",
+"url": "https://www.engadget.com/2352889/what-apple-icloud-link-checks-mean/",
+"published": "2026-12-29T23:00:00Z",
+"summary": "Apple will scan public iCloud links for harmful content starting with iOS 27.3. Here's what gets checked, and what it means for your privacy.",
+"source": "Engadget"
+},
+{
+"title": "Meta AI chief says 'humans are so stupid' in leaked comments",
+"url": "https://www.engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/",
+"published": "2026-12-29T22:49:58Z",
+"summary": "He also described the company's previous AI work as a \"s**t show.\"",
+"source": "Engadget"
+},
+{
+"title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+"url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+"published": "2026-12-29T22:44:41Z",
+"summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities…",
+"source": "The Verge"
+},
+{
+"title": "WhatsApp testing easier way to find recent photos, videos and links on iPhone",
+"url": "https://9to5mac.com/2026/12/29/whatsapp-testing-easier-way-to-find-recent-photos-videos-and-links-on-iphone/",
+"published": "2026-12-29T21:16:50Z",
+"summary": "Select users on WhatsApp’s TestFlight beta can now access a new hub that centralizes recently received photos, videos, and links across all of their conversations. Here are the details. more…",
+"source": "9to5Mac"
+},
+{
+"title": "How long is a new Samsung Galaxy phone actually supposed to last?",
+"url": "https://www.engadget.com/2355966/how-long-should-samsung-galaxy-phone-last/",
+"published": "2026-12-29T21:00:00Z",
+"summary": "Before you buy a Samsung Galaxy phone, take a look at what the expected lifespan actually is, factoring in both software updates and hardware durability.",
+"source": "Engadget"
+},
+{
+"title": "Elon Musk denies that SpaceXSI gets discounts from Nvidia on AI hardware — ‘We’re paying the same price as everyone else’, says CEO, but doesn't address other possible perks",
+"url": "https://www.tomshardware.com/tech-industry/data-centers/elon-musk-denies-that-spacexsi-gets-discounts-from-nvidia-on-ai-hardware-were-paying-the-same-price-as-everyone-else-says-ceo-but-doesnt-address-other-possible-perks",
+"published": "2026-12-29T20:49:42Z",
+"summary": "SpaceXSI CEO Elon Musk has denied that his company receives discounts from Nvidia on the company's AI GPUs, although he didn't address whether the company is getting other forms of preferential…",
+"source": "Tom's Hardware"
+},
+{
+"title": "Politics overrules personal experience: partisanship and antidepressants",
+"url": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
+"published": "2026-12-29T20:41:40Z",
+"summary": "Reading people info on RFK Jr.'s statements makes an existing polarization worse.",
+"source": "Ars Technica"
+},
+{
+"title": "PaperCut patches seven flaws exploited in zero-day attacks",
+"url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+"published": "2026-12-29T20:36:45Z",
+"summary": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]",
+"source": "BleepingComputer"
+},
 {
 "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
 "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
 "published": "2026-12-29T20:15:00Z",
-"summary": "XPeng founder and CEO Xiaopeng He told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+"summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
 "source": "TechCrunch"
 },
 {
@@ -15,6 +134,13 @@
 "published": "2026-12-29T20:13:56Z",
 "summary": "If you’ve been eyeing a wall-mounted Apple HomeView, Schneider Electric will soon launch a new mount with a key feature that has been missing from the other options currently available. Here are the…",
 "source": "9to5Mac"
+},
+{
+"title": "One of your most valuable design skills is explaining what you rejected",
+"url": "https://uxdesign.cc/one-of-your-most-valuable-design-skills-is-explaining-what-you-rejected-40fc0798c884?source=rss----138adf9c44c---4",
+"published": "2026-12-29T20:13:54Z",
+"summary": "What feels like second nature to you is what your team needs to hear Continue reading on UX Collective »",
+"source": "UX Collective"
 },
 {
 "title": "watchOS 27 has three new updates for Apple Watch faces",
@@ -36,6 +162,13 @@
 "published": "2026-12-29T19:59:46Z",
 "summary": "Chinese GPU and AI accelerator company Moore Threads has unveiled its S180 GPU, a new high-end graphics card that promises RTX 5080-class gaming and compute performance alongside a large 96GB memory…",
 "source": "Tom's Hardware"
+},
+{
+"title": "AI-free Haiku OS seeing lots of AI-related activity",
+"url": "https://www.theregister.com/os-platforms/2026/12/29/ai-free-haiku-os-seeing-lots-of-ai-related-activity/5318553",
+"published": "2026-12-29T19:58:57Z",
+"summary": "Plus it has a whole new family of LLM-assisted forks",
+"source": "The Register"
 },
 {
 "title": "SpaceX made Future Ventures’ investors a lot of money. Now they want more.",
@@ -122,7 +255,7 @@
 "source": "9to5Mac"
 },
 {
-"title": "Polymega Remix Review: Retro console emulation made easy",
+"title": "Polymega Remix review: Retro console emulation made easy",
 "url": "https://www.engadget.com/2358912/polymega-remix-review/",
 "published": "2026-12-29T17:00:00Z",
 "summary": "Polymega's latest system isn't a console, but it makes playing your old games easy, and potentially even legal, if you play by the rules.",
@@ -409,25 +542,11 @@
 "source": "The Verge"
 },
 {
-"title": "5 smartphone releases you can expect in 2027",
-"url": "https://www.engadget.com/2358549/expected-smartphone-releases-in-2027/",
-"published": "2026-12-29T13:45:00Z",
-"summary": "A new year, as ever, brings with it a range of new smartphones vying for your hard-earned dollar. Here are some standouts to look out for in 2027.",
-"source": "Engadget"
-},
-{
 "title": "China plans to ban Bitcoin mining hardware production, sales, and storage",
 "url": "https://www.tomshardware.com/tech-industry/cryptomining/china-plans-to-ban-bitcoin-mining-hardware-production-sales-and-storage-worlds-three-largest-bitcoin-miner-suppliers-may-have-to-shift-more-output-overseas",
 "published": "2026-12-29T13:21:23Z",
 "summary": "Proposed restrictions in China could force world's largest suppliers to move manufacturing of Bitcoin miners overseas.",
 "source": "Tom's Hardware"
-},
-{
-"title": "How you can give your old router new life as a guest network access point",
-"url": "https://www.engadget.com/2354309/how-you-can-give-your-old-router-new-life-guest-network-access-point/",
-"published": "2026-12-29T13:15:00Z",
-"summary": "Instead of rotting in a landfill, your old router's new life will be generating a wireless guest network that people visiting your home can log into.",
-"source": "Engadget"
 },
 {
 "title": "A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.",
@@ -449,13 +568,6 @@
 "published": "2026-12-29T13:00:00Z",
 "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by…",
 "source": "The Verge"
-},
-{
-"title": "Dear John Ternus: How to lead Apple in 2027",
-"url": "https://www.engadget.com/2358431/dear-john-ternus-how-to-lead-apple-in-2027/",
-"published": "2026-12-29T13:00:00Z",
-"summary": "A few tips for Apple's CEO as he enters his first full year at the helm.",
-"source": "Engadget"
 },
 {
 "title": "Free tool unlocks disabled CUDA cores on RTX 40-series GPUs without a VBIOS flash",
@@ -549,13 +661,6 @@
 "source": "Tom's Hardware"
 },
 {
-"title": "Anthropic removes Claude feature that silently scanned your devices",
-"url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-"published": "2026-12-29T11:11:29Z",
-"summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature…",
-"source": "The Verge"
-},
-{
 "title": "I Wore Arc’teryx’s New Sperro SV Hard Shell for a Month: Here’s What I Learned",
 "url": "https://www.wired.com/story/arcteryx-sperro-sv-system-0/",
 "published": "2026-12-29T11:01:00Z",
@@ -563,17 +668,17 @@
 "source": "Wired"
 },
 {
-"title": "Get Ready for AI in Your Brain",
-"url": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
-"published": "2026-12-29T11:00:00Z",
-"summary": "AI bros have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through BCIs.",
-"source": "Wired"
-},
-{
 "title": "Getting Government Contracts Is the New Government Efficiency",
 "url": "https://www.wired.com/story/expired-tired-wired-government-efficiency-contracts/",
 "published": "2026-12-29T11:00:00Z",
 "summary": "More than a year after the so-called Department of Government Efficiency tried to cut US spending by eliminating contracts, its architects are looking to be government contractors themselves.",
+"source": "Wired"
+},
+{
+"title": "Get Ready for AI in Your Brain",
+"url": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
+"published": "2026-12-29T11:00:00Z",
+"summary": "AI bros have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through BCIs.",
 "source": "Wired"
 },
 {
@@ -631,13 +736,6 @@
 "published": "2026-12-29T10:28:35Z",
 "summary": "",
 "source": "UX Collective"
-},
-{
-"title": "Google finally pledges to stop Gemini breaking widely used cryptography",
-"url": "https://www.engadget.com/2358596/google-finally-pledges-to-stop-gemini-breaking-widely-used-cryptography/",
-"published": "2026-12-29T10:06:37Z",
-"summary": "Google is responding to the government's warnings around AI and cybersecurity.",
-"source": "Engadget"
 },
 {
 "title": "The Worst Hacks of 2026",
@@ -757,13 +855,6 @@
 "published": "2026-12-29T03:06:07Z",
 "summary": "StepFun’s coding agent for long-running tasks Discussion | Link",
 "source": "Product Hunt"
-},
-{
-"title": "Pentagon removes Chinese RAM manufacturer CXMT from its blacklist",
-"url": "https://www.engadget.com/2358525/pentagon-removes-cxmt-blacklist/",
-"published": "2026-12-29T02:51:38Z",
-"summary": "The US Defense Department has removed CXMT from the list of companies with ties to the Chinese military. Apple is reportedly looking to use its memory chips.",
-"source": "Engadget"
 },
 {
 "title": "AWS has a new way to hike prices, and GPUs may just be the beginning",
@@ -997,13 +1088,6 @@
 "source": "9to5Mac"
 },
 {
-"title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
-"url": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
-"published": "2026-12-28T17:16:06Z",
-"summary": "If you didn’t get the Apple Watch you were hoping for this Christmas, you can still treat yourself to one for considerably less ahead of the new year. Right now, Amazon, Best Buy, and Target are once…",
-"source": "The Verge"
-},
-{
 "title": "US removes ban from China’s premiere memory chip maker to allow more DRAM to flow to federal contractors",
 "url": "https://www.tomshardware.com/pc-components/dram/us-removes-ban-from-chinas-premiere-memory-chip-maker-to-allow-more-dram-to-flow-to-federal-contractors-cxmt-removed-from-list-of-barred-chinese-military-companies",
 "published": "2026-12-28T17:15:00Z",
@@ -1137,13 +1221,6 @@
 "source": "9to5Mac"
 },
 {
-"title": "Anthropic disables hidden Claude Desktop device-inspection test following 'spyware' accusations",
-"url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-disables-hidden-claude-desktop-device-inspection-test-following-spyware-accusations-umber-finch-component-could-tally-keypresses-check-open-ports-and-scan-hardware-to-detect-misuse",
-"published": "2026-12-28T15:05:00Z",
-"summary": "Anthropic has disabled Umber Finch, a hidden telemetry component bundled in Claude Desktop that could generate a 136-field report covering hardware identifiers, TPM and Secure Boot status, proxy and…",
-"source": "Tom's Hardware"
-},
-{
 "title": "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield",
 "url": "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/",
 "published": "2026-12-28T15:00:00Z",
@@ -1214,13 +1291,6 @@
 "source": "9to5Mac"
 },
 {
-"title": "Microsoft Teams now lets admins block custom file extensions",
-"url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
-"published": "2026-12-28T13:28:56Z",
-"summary": "Microsoft Teams now lets administrators modify the list of file extensions commonly associated with security threats to meet their company's security requirements. [...]",
-"source": "BleepingComputer"
-},
-{
 "title": "2026 was the year that AI changed security forever",
 "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
 "published": "2026-12-28T13:00:38Z",
@@ -1242,17 +1312,17 @@
 "source": "Ars Technica"
 },
 {
-"title": "The 6 Best Laptops for Battery Life",
-"url": "https://www.wired.com/story/best-laptops-for-battery-life/",
-"published": "2026-12-28T12:00:00Z",
-"summary": "Laptop battery life has improved significantly over the past few years, thanks in part to more efficient chips. These are among the longest-lasting options",
-"source": "Wired"
-},
-{
 "title": "How to Know Your Devices’ Cameras and Microphones Aren’t Spying on You",
 "url": "https://www.wired.com/story/how-to-know-your-devices-cameras-and-microphones-arent-spying-on-you/",
 "published": "2026-12-28T12:00:00Z",
 "summary": "Do you always feel like somebody’s watching you? You’re not alone. Here’s how to take precautions to know for sure that you aren’t being surveilled.",
+"source": "Wired"
+},
+{
+"title": "The 6 Best Laptops for Battery Life",
+"url": "https://www.wired.com/story/best-laptops-for-battery-life/",
+"published": "2026-12-28T12:00:00Z",
+"summary": "Laptop battery life has improved significantly over the past few years, thanks in part to more efficient chips. These are among the longest-lasting options",
 "source": "Wired"
 },
 {
@@ -1417,13 +1487,6 @@
 "source": "9to5Mac"
 },
 {
-"title": "These are the first things I do when setting up a new Mac",
-"url": "https://9to5mac.com/2026/12/27/setting-up-a-new-mac/",
-"published": "2026-12-27T22:31:57Z",
-"summary": "One of my favorite things about the Mac is just how much you can customize the experience. Over the years, I’ve developed a pretty specific set of preferences for how I like my Mac to work. From…",
-"source": "9to5Mac"
-},
-{
 "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
 "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
 "published": "2026-12-27T22:15:00Z",
@@ -1435,27 +1498,6 @@
 "url": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/",
 "published": "2026-12-27T22:00:00Z",
 "summary": "It's hard to break the cycle of doomscrolling, but there are plenty of apps that can help you spend more time on content that’s engaging and productive.",
-"source": "TechCrunch"
-},
-{
-"title": "Here are my five favorite accessory picks to make iPhone Duo easier to use",
-"url": "https://9to5mac.com/2026/12/27/iphone-duo-top-five-accessories-magsafe-battery-wallets-folios-more/",
-"published": "2026-12-27T21:11:54Z",
-"summary": "iPhone Duo has been out for quite some time now, and accessories matter quite a bit with this phone. Kickstands are quite important with a tablet-sized device, and because of the shorter form factor…",
-"source": "9to5Mac"
-},
-{
-"title": "Elizabeth Holmes has a new legal team",
-"url": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/",
-"published": "2026-12-27T20:46:37Z",
-"summary": "Elizabeth Holmes’ longtime law firm says it's withdrawing as the Theranos founder’s legal counsel.",
-"source": "TechCrunch"
-},
-{
-"title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-"url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-"published": "2026-12-27T19:32:22Z",
-"summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
 "source": "TechCrunch"
 },
 {
@@ -1478,13 +1520,6 @@
 "published": "2026-12-27T17:22:27Z",
 "summary": "Do you agree with our selection?",
 "source": "Creative Bloq"
-},
-{
-"title": "Download Apple’s fun new Daruma wallpapers for iPhone, iPad, Mac, and Apple Watch",
-"url": "https://9to5mac.com/2026/12/27/apple-daruma-wallpapers-2027/",
-"published": "2026-12-27T15:30:32Z",
-"summary": "Apple’s New Year sale in Japan starts January 2, but you can already download five free Daruma wallpapers for 2027. You don’t have to be in Japan, buy anything, or even sign in. more…",
-"source": "9to5Mac"
 },
 {
 "title": "Former Microsoft tester recalls the bugs that kept Windows printing on hold",
@@ -1512,13 +1547,6 @@
 "url": "https://www.producthunt.com/products/dinghy-2",
 "published": "2026-12-27T13:27:04Z",
 "summary": "Simple, open-source alternative to Crisp and Intercom Discussion | Link",
-"source": "Product Hunt"
-},
-{
-"title": "visiongrep",
-"url": "https://www.producthunt.com/products/visiongrep",
-"published": "2026-12-27T12:51:26Z",
-"summary": "grep for images, built for AI agents Discussion | Link",
 "source": "Product Hunt"
 },
 {
@@ -1611,13 +1639,6 @@
 "published": "2026-12-27T06:06:00Z",
 "summary": "Giorgio Natili's audit of Claude Desktop on macOS found 23.6 GB of local data, including a 19 GB Ubuntu virtual machine used by Cowork mode. Only about 318 MB was user work. Deleting the VM's root…",
 "source": "InfoQ"
-},
-{
-"title": "Apple brings blind boxes to Japan’s New Year sale with six AirTag cases",
-"url": "https://9to5mac.com/2026/12/26/daruma-airtag-case-japan-blind-box/",
-"published": "2026-12-27T04:47:59Z",
-"summary": "Apple is bringing blind boxes to its New Year sale in Japan. Starting January 2, Apple will sell a limited-edition Daruma AirTag case from Native Union for ¥3,800 (about $23.50). You won’t know which…",
-"source": "9to5Mac"
 },
 {
 "title": "Invofox Field Provenance",
