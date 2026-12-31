@@ -1,7 +1,49 @@
 {
-"updated": "2026-12-30T22:23:31.100963Z",
-"count": 248,
+"updated": "2026-12-31T02:56:55.659118Z",
+"count": 267,
 "items": [
+{
+"title": "Basecamp and HEY maker discloses data breach affecting 76,000 accounts",
+"url": "https://9to5mac.com/2026/12/30/basecamp-and-hey-maker-discloses-data-breach-affecting-76000-accounts/",
+"published": "2026-12-31T01:04:52Z",
+"summary": "37signals today confirmed that someone accessed details from about 76,000 accounts across its products using an internal key the company mistakenly published in public code. Here are the details.…",
+"source": "9to5Mac"
+},
+{
+"title": "Mozilla says Europe’s DMA helped Firefox gain 8 million users",
+"url": "https://9to5mac.com/2026/12/30/mozilla-says-europes-dma-helped-firefox-gain-8-million-users/",
+"published": "2026-12-30T23:09:50Z",
+"summary": "In an interview with Fortune , Mozilla CEO Anthony Enzor-DeMeo said that the European Union’s Digital Markets Act has helped Firefox gain more than 8 million users. Here are the details. more…",
+"source": "9to5Mac"
+},
+{
+"title": "The TVs from CES 2027 that have been announced so far",
+"url": "https://www.engadget.com/2360609/the-tvs-from-ces-2027-that-have-been-announced/",
+"published": "2026-12-30T23:04:48Z",
+"summary": "TV makers are doubling down on Micro RGB ahead of CES 2027.",
+"source": "Engadget"
+},
+{
+"title": "The EPA won’t pull the plug on its online archive just yet",
+"url": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
+"published": "2026-12-30T22:59:07Z",
+"summary": "After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it's going to keep the repository of tens of thousands of…",
+"source": "The Verge"
+},
+{
+"title": "Where iMessage stands as the NSA pushes for post-quantum encryption",
+"url": "https://9to5mac.com/2026/12/30/imessage-security-nsa-ai-warning/",
+"published": "2026-12-30T22:56:06Z",
+"summary": "The NSA and four other US agencies have named the cryptographic algorithms they want companies to phase out faster in light of recent AI advances. So what does this mean for Apple? The company uses…",
+"source": "9to5Mac"
+},
+{
+"title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+"url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+"published": "2026-12-30T22:47:28Z",
+"summary": "The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic…",
+"source": "BleepingComputer"
+},
 {
 "title": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
 "url": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/",
@@ -36,6 +78,13 @@
 "published": "2026-12-30T20:12:33Z",
 "summary": "The administration's approach to science is even more confused than it needs to be.",
 "source": "Ars Technica"
+},
+{
+"title": "Bringing old OSes back to life on modern hardware",
+"url": "https://www.theregister.com/on-prem/2026/12/30/bringing-old-oses-back-to-life-on-modern-hardware/5318633",
+"published": "2026-12-30T20:01:59Z",
+"summary": "Mac OS 9 in the browser or Windows 98 on Apple silicon or Linux – why not?",
+"source": "The Register"
 },
 {
 "title": "iOS 28: Three new iPhone features rumored for next year",
@@ -227,6 +276,13 @@
 "source": "TechCrunch"
 },
 {
+"title": "SpaceX unveils plans to sling satellites at the the Moon",
+"url": "https://www.theregister.com/science/2026/12/30/spacex-unveils-plans-to-sling-satellites-at-the-the-moon/5318627",
+"published": "2026-12-30T15:26:56Z",
+"summary": "Not content with filling Earth orbit with Starlinks, Musk's rocketeers want to have a go at the Moon",
+"source": "The Register"
+},
+{
 "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
 "url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
 "published": "2026-12-30T15:26:18Z",
@@ -276,6 +332,20 @@
 "source": "InfoQ"
 },
 {
+"title": "Airport departure board has lost the GPS plot",
+"url": "https://www.theregister.com/offbeat/2026/12/30/airport-departure-board-has-lost-the-gps-plot/5318595",
+"published": "2026-12-30T14:40:59Z",
+"summary": "Chrome wants Windows services while passengers just want to get away",
+"source": "The Register"
+},
+{
+"title": "International Space Station chills out during the holidays",
+"url": "https://www.theregister.com/science/2026/12/30/international-space-station-chills-out-during-the-holidays/5318603",
+"published": "2026-12-30T14:36:40Z",
+"summary": "Three spacewalks = one restored cooling loop",
+"source": "The Register"
+},
+{
 "title": "Google’s Gemini AI code breach is being investigated by the FBI",
 "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
 "published": "2026-12-30T14:28:47Z",
@@ -309,6 +379,13 @@
 "published": "2026-12-30T13:15:00Z",
 "summary": "Ever wondered why most iPhones support logging in with Face ID, but the feature is missing on MacBooks with built-in webcams? This is why.",
 "source": "Engadget"
+},
+{
+"title": "Less power, less complexity, less latency: Lambda sings praise for CPO switching",
+"url": "https://www.theregister.com/networks/2026/12/30/less-power-less-complexity-less-latency-lambda-sings-praise-for-cpo-switching/5318365",
+"published": "2026-12-30T13:11:00Z",
+"summary": "OG rent-a-GPU racket is one of the first neoclouds to embrace Nvidia's co-packaged optical switching tech",
+"source": "The Register"
 },
 {
 "title": "Webinar: Why protecting passwords is no longer enough",
@@ -409,17 +486,24 @@
 "source": "Creative Bloq"
 },
 {
-"title": "Trump Promised to Release the Alien Files. The Results Have Been ‘Pretty Crappy’",
-"url": "https://www.wired.com/story/trump-released-alien-files-results-have-been-pretty-crappy/",
-"published": "2026-12-30T11:30:00Z",
-"summary": "Nine tranches of government reports and videos of unidentified anomalous phenomena have yielded some interesting data points but nothing close to a smoking gun.",
-"source": "Wired"
+"title": "MariaDB welcomes AI-assisted contributions, but wants humans accountable",
+"url": "https://www.theregister.com/databases/2026/12/30/mariadb-welcomes-ai-assisted-contributions-but-wants-humans-accountable/5317036",
+"published": "2026-12-30T11:59:00Z",
+"summary": "Open source database community takes cues from PostgreSQL as it courts developers",
+"source": "The Register"
 },
 {
 "title": "Best Vacuum for Pet Hair (2026): Cordless, Handheld, Robot",
 "url": "https://www.wired.com/story/best-pet-hair-vacuums/",
 "published": "2026-12-30T11:30:00Z",
 "summary": "Cordless, handheld, robot, and traditional—we tested them all to find the best vacuum for fur.",
+"source": "Wired"
+},
+{
+"title": "Trump Promised to Release the Alien Files. The Results Have Been ‘Pretty Crappy’",
+"url": "https://www.wired.com/story/trump-released-alien-files-results-have-been-pretty-crappy/",
+"published": "2026-12-30T11:30:00Z",
+"summary": "Nine tranches of government reports and videos of unidentified anomalous phenomena have yielded some interesting data points but nothing close to a smoking gun.",
 "source": "Wired"
 },
 {
@@ -479,6 +563,13 @@
 "source": "Engadget"
 },
 {
+"title": "Freenet, a decentralized web alternative, goes 1.0 without flagship privacy guarantee",
+"url": "https://www.theregister.com/networks/2026/12/30/freenet-a-decentralized-web-alternative-goes-10-without-flagship-privacy-guarantee/5318588",
+"published": "2026-12-30T10:41:00Z",
+"summary": "The vision has changed in the last 27 years",
+"source": "The Register"
+},
+{
 "title": "This Google Earth Alternative for the Mac Is Totally Free to Use",
 "url": "https://www.wired.com/story/kugelblitz-google-earth-alternative-for-the-mac-is-totally-free-to-use/",
 "published": "2026-12-30T10:30:00Z",
@@ -514,6 +605,13 @@
 "source": "MIT Technology Review"
 },
 {
+"title": "A year in review: 2026 was a strange year to be a digital artist, and AI wasn't the only reason",
+"url": "https://www.creativebloq.com/news/a-year-in-review-2026-was-a-strange-year-to-be-a-digital-artist-and-ai-wasnt-the-only-reason",
+"published": "2026-12-30T10:00:00Z",
+"summary": "From AI-generated briefs and disappearing junior jobs to artists crossing into 3D, it's been a year of big changes for digital creativity.",
+"source": "Creative Bloq"
+},
+{
 "title": "Master how to draw a mouth with these simple steps",
 "url": "https://www.creativebloq.com/how-to/master-how-to-draw-a-mouth-with-these-simple-steps",
 "published": "2026-12-30T10:00:00Z",
@@ -521,11 +619,11 @@
 "source": "Creative Bloq"
 },
 {
-"title": "A year in review: 2026 was a strange year to be a digital artist, and AI wasn't the only reason",
-"url": "https://www.creativebloq.com/news/a-year-in-review-2026-was-a-strange-year-to-be-a-digital-artist-and-ai-wasnt-the-only-reason",
-"published": "2026-12-30T10:00:00Z",
-"summary": "From AI-generated briefs and disappearing junior jobs to artists crossing into 3D, it's been a year of big changes for digital creativity.",
-"source": "Creative Bloq"
+"title": "Many are queued, few are chosen in the scrap for public supercomputer time",
+"url": "https://www.theregister.com/hpc/2026/12/30/many-are-queued-few-are-chosen-in-the-scrap-for-public-supercomputer-time/5312374",
+"published": "2026-12-30T09:26:00Z",
+"summary": "Take a number and put your name on the list – yes, it'll be a long wait",
+"source": "The Register"
 },
 {
 "title": "Coinbase says Christmas Day hack didn't affect customer funds",
@@ -624,6 +722,13 @@
 "published": "2026-12-29T23:24:45Z",
 "summary": "The Trump administration's attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question. The US is the world's biggest exporter of…",
 "source": "The Verge"
+},
+{
+"title": "Google cries thief as attacker steals code from two AI models",
+"url": "https://www.theregister.com/cyber-crime/2026/12/29/google-cries-thief-as-attacker-steals-code-from-two-ai-models/5318581",
+"published": "2026-12-29T23:24:30Z",
+"summary": "The FBI is reportedly on the case",
+"source": "The Register"
 },
 {
 "title": "We dug, we pestered, we published: our favorite scoops of 2026",
@@ -766,6 +871,13 @@
 "source": "Tom's Hardware"
 },
 {
+"title": "AI-free Haiku OS seeing lots of AI-related activity",
+"url": "https://www.theregister.com/os-platforms/2026/12/29/ai-free-haiku-os-seeing-lots-of-ai-related-activity/5318553",
+"published": "2026-12-29T19:58:57Z",
+"summary": "Plus it has a whole new family of LLM-assisted forks",
+"source": "The Register"
+},
+{
 "title": "SpaceX made Future Ventures’ investors a lot of money. Now they want more.",
 "url": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/",
 "published": "2026-12-29T19:44:30Z",
@@ -829,13 +941,6 @@
 "source": "Engadget"
 },
 {
-"title": "Samsung adds hearing aid features to some Galaxy Buds models in the US",
-"url": "https://www.engadget.com/2359069/samsung-adds-hearing-aid-features-to-some-galaxy-buds-models-in-the-us/",
-"published": "2026-12-29T17:28:22Z",
-"summary": "The company announced FDA approval for the software earlier this year.",
-"source": "Engadget"
-},
-{
 "title": "Hands-on: This MagSafe accessory optimizes the way you charge your iPhone [Video]",
 "url": "https://9to5mac.com/2026/12/29/hands-on-this-magsafe-accessory-optimizes-the-way-you-charge-your-iphone-video/",
 "published": "2026-12-29T17:03:22Z",
@@ -869,13 +974,6 @@
 "published": "2026-12-29T16:32:43Z",
 "summary": "The State of Wyoming declared a state of emergency on Monday following multiple cyberattacks, the most recent of which affected government systems this month. [...]",
 "source": "BleepingComputer"
-},
-{
-"title": "The Beats Powerbeats Pro 2 are $80 off, marking a new low price",
-"url": "https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale",
-"published": "2026-12-29T16:30:00Z",
-"summary": "If getting more exercise is on your list of New Year’s resolutions, some of our favorite fitness earbuds, the Beats Powerbeats Pro 2, have dropped to a new low price. Now through December 31st, you…",
-"source": "The Verge"
 },
 {
 "title": "This free font is based on 50,000 people's handwriting",
@@ -997,6 +1095,13 @@
 "source": "TechCrunch"
 },
 {
+"title": "HPE boss says there's no AI bubble, just a possible shortage of bottomless money",
+"url": "https://www.theregister.com/ai-and-ml/2026/12/29/hpe-boss-says-theres-no-ai-bubble-just-a-possible-shortage-of-bottomless-money/5317461",
+"published": "2026-12-29T14:47:00Z",
+"summary": "CEO Antonio Neri sees strong demand through 2030, provided someone keeps paying for it",
+"source": "The Register"
+},
+{
 "title": "Hobbyists run neural networks and DOOM inside 1985's Super Mario Bros. game",
 "url": "https://www.tomshardware.com/software/programming/hobbyists-run-neural-networks-and-doom-inside-1985s-super-mario-bros-game-controller-only-memory-exploit-injects-code-right-into-nes-ram",
 "published": "2026-12-29T14:46:22Z",
@@ -1074,6 +1179,13 @@
 "source": "BleepingComputer"
 },
 {
+"title": "How I vibe-coded local replacements to several important work apps to save hundreds of dollars a year",
+"url": "https://www.theregister.com/ai-and-ml/2026/12/29/how-i-vibe-coded-local-replacements-to-several-important-work-apps-to-save-hundreds-of-dollars-a-year/5316195",
+"published": "2026-12-29T12:24:00Z",
+"summary": "Don't think SaaSpocalypse. Think Excel macros, on steroids, for every conceivable workflow",
+"source": "The Register"
+},
+{
 "title": "Film Technica: Our top picks for the best films of 2026",
 "url": "https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/",
 "published": "2026-12-29T12:00:15Z",
@@ -1116,17 +1228,17 @@
 "source": "Wired"
 },
 {
-"title": "Get Ready for AI in Your Brain",
-"url": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
-"published": "2026-12-29T11:00:00Z",
-"summary": "AI bros have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through BCIs.",
-"source": "Wired"
-},
-{
 "title": "Getting Government Contracts Is the New Government Efficiency",
 "url": "https://www.wired.com/story/expired-tired-wired-government-efficiency-contracts/",
 "published": "2026-12-29T11:00:00Z",
 "summary": "More than a year after the so-called Department of Government Efficiency tried to cut US spending by eliminating contracts, its architects are looking to be government contractors themselves.",
+"source": "Wired"
+},
+{
+"title": "Get Ready for AI in Your Brain",
+"url": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
+"published": "2026-12-29T11:00:00Z",
+"summary": "AI bros have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through BCIs.",
 "source": "Wired"
 },
 {
@@ -1214,11 +1326,11 @@
 "source": "Product Hunt"
 },
 {
-"title": "CISA confirms SonicWall auth bypass now exploited in attacks",
-"url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
-"published": "2026-12-29T09:16:32Z",
-"summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and ordered federal…",
-"source": "BleepingComputer"
+"title": "Efficiency, economics, and physics: 3 reasons for the mini-boom in HPC cooling systems",
+"url": "https://www.theregister.com/hpc/2026/12/29/efficiency-economics-and-physics-3-reasons-for-the-mini-boom-in-hpc-cooling-systems/5312472",
+"published": "2026-12-29T09:28:00Z",
+"summary": "Supply chains and vendors need plentiful standards and flexible access to several technologies",
+"source": "The Register"
 },
 {
 "title": "This artist captures the essence of everyday characters in his expressive minimalist sketches",
@@ -1256,13 +1368,6 @@
 "source": "Creative Bloq"
 },
 {
-"title": "Trinkets",
-"url": "https://www.producthunt.com/products/trinkets",
-"published": "2026-12-29T07:28:34Z",
-"summary": "Tiny animated SVG illustrations Discussion | Link",
-"source": "Product Hunt"
-},
-{
 "title": "GitHub Copilot Automations for JetBrains",
 "url": "https://www.producthunt.com/products/github-copilot",
 "published": "2026-12-29T07:13:40Z",
@@ -1275,13 +1380,6 @@
 "published": "2026-12-29T07:00:00Z",
 "summary": "Experts predict the coming trends in type.",
 "source": "Creative Bloq"
-},
-{
-"title": "Nuko",
-"url": "https://www.producthunt.com/products/nuko",
-"published": "2026-12-29T06:38:25Z",
-"summary": "AI-friendly browser-based motion design tool Discussion | Link",
-"source": "Product Hunt"
 },
 {
 "title": "YapShelf",
@@ -1298,6 +1396,20 @@
 "source": "InfoQ"
 },
 {
+"title": "NVIDIA Open Computer Agent (NOCA)",
+"url": "https://www.producthunt.com/products/nvidia",
+"published": "2026-12-29T04:33:00Z",
+"summary": "Open-source AI agent for secure computer automation Discussion | Link",
+"source": "Product Hunt"
+},
+{
+"title": "AWS has a new way to hike prices, and GPUs may just be the beginning",
+"url": "https://www.theregister.com/columnists/2026/12/29/aws-has-a-new-way-to-hike-prices-and-gpus-may-just-be-the-beginning/5318535",
+"published": "2026-12-29T01:28:51Z",
+"summary": "How many ineligible services fit on the head of a pin?",
+"source": "The Register"
+},
+{
 "title": "AI’s gift to workers in 2027 could be more security holes to patch",
 "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
 "published": "2026-12-28T22:30:28Z",
@@ -1310,6 +1422,13 @@
 "published": "2026-12-28T22:15:19Z",
 "summary": "The DoD today confirmed its decision to remove Chinese memory maker CXMT from its list of Chinese military companies. Here’s what that could mean for Apple’s RAM supply. more…",
 "source": "9to5Mac"
+},
+{
+"title": "Anthropic under fire for hoovering up metadata on Claude users",
+"url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
+"published": "2026-12-28T22:03:09Z",
+"summary": "The Claudefather is watching",
+"source": "The Register"
 },
 {
 "title": "Can a word-guessing game keep AI under control?",
@@ -1340,6 +1459,20 @@
 "source": "9to5Mac"
 },
 {
+"title": "Starlink praised for quick patch of RCE vuln in Dishy terminal",
+"url": "https://www.theregister.com/security/2026/12/28/starlink-praised-for-quick-patch-of-rce-vuln-in-dishy-terminal/5318495",
+"published": "2026-12-28T20:40:38Z",
+"summary": "Researchers gained full control of the device without needing physical access",
+"source": "The Register"
+},
+{
+"title": "Rimlet",
+"url": "https://www.producthunt.com/products/rimlet",
+"published": "2026-12-28T20:40:31Z",
+"summary": "Control your Mac from the edges of its trackpad Discussion | Link",
+"source": "Product Hunt"
+},
+{
 "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
 "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
 "published": "2026-12-28T20:33:01Z",
@@ -1354,10 +1487,10 @@
 "source": "Wired"
 },
 {
-"title": "Geulsoe",
-"url": "https://www.producthunt.com/products/geulsoe",
-"published": "2026-12-28T19:46:49Z",
-"summary": "A typewriter diary for 2027 that never leaves your PC Discussion | Link",
+"title": "Stint Browser",
+"url": "https://www.producthunt.com/products/stint",
+"published": "2026-12-28T19:52:43Z",
+"summary": "A headless browser in Rust for scripts, crawlers and agents Discussion | Link",
 "source": "Product Hunt"
 },
 {
@@ -1382,13 +1515,6 @@
 "source": "9to5Mac"
 },
 {
-"title": "MagSafe Monday: The HiWe wallet is my new everyday carry thanks to room for cash, 9 cards, and Find My",
-"url": "https://9to5mac.com/2026/12/28/the-hiwe-wallet-is-my-everyday-carry-thanks-to-room-for-cash-9-cards-and-find-my/",
-"published": "2026-12-28T19:13:00Z",
-"summary": "My dream MagSafe wallet holds cash and plenty of cards, supports Find My, and has a long battery life. The HiWe MagSafe wallet is the one I’m carrying every day right now because it checks all the…",
-"source": "9to5Mac"
-},
-{
 "title": "git-jukebox",
 "url": "https://www.producthunt.com/products/git-jukebox",
 "published": "2026-12-28T19:05:54Z",
@@ -1401,20 +1527,6 @@
 "published": "2026-12-28T19:00:00Z",
 "summary": "This week's Java roundup for December 21st, 2026, features news highlighting: TomEE JakartaEE API 11; point releases of Hardwood and Multik; maintenance releases of Micronaut and Keycloak; the first…",
 "source": "InfoQ"
-},
-{
-"title": "Using my Mac to research family history",
-"url": "https://9to5mac.com/2026/12/28/ai-for-family-research-mac/",
-"published": "2026-12-28T18:55:51Z",
-"summary": "If you have a little downtime with family over the holidays, here’s a Mac project recommendation. Pick a grandparent or great-grandparent and see how much you can learn about their childhood with…",
-"source": "9to5Mac"
-},
-{
-"title": "ChatGPT now lets you prototype iPhone apps right on your iPhone",
-"url": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/",
-"published": "2026-12-28T18:52:22Z",
-"summary": "OpenAI has added live iPhone and iPad app previews to Codex Cloud. You can now describe an app in ChatGPT on your iPhone, try it out, and ask for changes without touching a Mac. more…",
-"source": "9to5Mac"
 },
 {
 "title": "Why zombie-ant corpses linger longer",
@@ -1466,18 +1578,18 @@
 "source": "Ars Technica"
 },
 {
-"title": "Ask by AllthingsPM",
-"url": "https://www.producthunt.com/products/all-things-pm-ai-pm-course",
-"published": "2026-12-28T14:32:47Z",
-"summary": "Ask a product question, see who said it and where Discussion | Link",
-"source": "Product Hunt"
-},
-{
 "title": "Grab Redesigns Shared Merchant Data Service to Contain Cascading Failures",
 "url": "https://www.infoq.com/news/2026/12/grab-merchant-data-resilience/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
 "published": "2026-12-28T14:08:00Z",
 "summary": "Grab redesigned its Merchant Data Service to contain cache failures using admission control, workload isolation, circuit breakers, traffic controls, and client-side caching to protect critical reads…",
 "source": "InfoQ"
+},
+{
+"title": "Hollywood-style cyberattacks became a reality in 2026, thanks to AI",
+"url": "https://www.theregister.com/security/2026/12/28/hollywood-style-cyberattacks-became-a-reality-in-2026-thanks-to-ai/5318335",
+"published": "2026-12-28T14:01:00Z",
+"summary": "'Patching becomes an overnight emergency,' former FBI cyber official tells El Reg",
+"source": "The Register"
 },
 {
 "title": "Pigeons in mo-cap gear show how attention spreads predator alerts",
@@ -1534,6 +1646,13 @@
 "published": "2026-12-28T12:00:00Z",
 "summary": "Uber has developed a way to continuously test whether its production services can survive regional failovers, using live traffic rather than relying solely on large-scale disaster recovery exercises…",
 "source": "InfoQ"
+},
+{
+"title": "Airbus files 10-year flight plan to herd 100+ SAP systems into the cloud",
+"url": "https://www.theregister.com/databases/2026/12/28/airbus-files-10-year-flight-plan-to-herd-100-sap-systems-into-the-cloud/5315361",
+"published": "2026-12-28T11:42:00Z",
+"summary": "Planemaker aims to land at around 30 apps on S/4 HANA, and HR gets to board early",
+"source": "The Register"
 },
 {
 "title": "Designing AI Interaction to Foster Creativity and Help People Engage with Each Other",
@@ -1634,13 +1753,6 @@
 "source": "Creative Bloq"
 },
 {
-"title": "Jife for Google TV",
-"url": "https://www.producthunt.com/products/jife",
-"published": "2026-12-28T09:30:53Z",
-"summary": "Live English subtitles for Japanese TV, on your Google TV Discussion | Link",
-"source": "Product Hunt"
-},
-{
 "title": "Got a new drawing tablet? These 9 accessories will make it even better to use",
 "url": "https://www.creativebloq.com/deals/got-a-new-drawing-tablet-these-9-accessories-will-make-it-even-better-to-use",
 "published": "2026-12-28T08:39:40Z",
@@ -1648,11 +1760,25 @@
 "source": "Creative Bloq"
 },
 {
+"title": "What evil lurks in the hearts of LLMs? AI forensics is on the case",
+"url": "https://www.theregister.com/columnists/2026/12/28/what-evil-lurks-in-the-hearts-of-llms-ai-forensics-is-on-the-case/5316953",
+"published": "2026-12-28T08:24:00Z",
+"summary": "Researchers are learning to trace models' inner workings. Can we please call it something better than mechanistic interpretability?",
+"source": "The Register"
+},
+{
 "title": "Check the Unprovable: AI and the Lean Theorem Prover Are Transforming Critical Code Verification",
 "url": "https://www.infoq.com/news/2026/12/lean-code-verification/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
 "published": "2026-12-28T06:06:00Z",
 "summary": "Levent Alpöge reports using Anthropic's Claude to produce a Lean-verified proof of the Riemann Hypothesis and its generalised form, and released only the machine-checkable formalisation. The case…",
 "source": "InfoQ"
+},
+{
+"title": "Claude Saved Logins",
+"url": "https://www.producthunt.com/products/claude",
+"published": "2026-12-27T19:10:47Z",
+"summary": "Let Claude sign in to websites and keep working for you Discussion | Link",
+"source": "Product Hunt"
 },
 {
 "title": "The best animated films of 2026, from Pixar's Hoppers to Laika's Wildwood",
@@ -1667,6 +1793,13 @@
 "published": "2026-12-27T16:19:08Z",
 "summary": "Middle click for the Apple Magic Mouse Discussion | Link",
 "source": "Product Hunt"
+},
+{
+"title": "Former Microsoft tester recalls the bugs that kept Windows printing on hold",
+"url": "https://www.theregister.com/software/2026/12/27/former-microsoft-tester-recalls-the-bugs-that-kept-windows-printing-on-hold/5309834",
+"published": "2026-12-27T14:28:00Z",
+"summary": "Alan Morris on overflowing printer labs, disappearing test teams, and waiting nearly 50 days for something to go wrong",
+"source": "The Register"
 },
 {
 "title": "The danger of delegating UX research synthesis to AI",
@@ -1688,6 +1821,13 @@
 "published": "2026-12-27T12:00:00Z",
 "summary": "This budget projector is frustrating to use and costs the same as much-better alternatives from Element and Soundcore.",
 "source": "Wired"
+},
+{
+"title": "Supercomputing gets trendy as the AI kids confront the same problems HPC boffins have been solving for decades",
+"url": "https://www.theregister.com/hpc/2026/12/27/supercomputing-gets-trendy-as-the-ai-kids-confront-the-same-problems-hpc-boffins-have-been-solving-for-decades/5313276",
+"published": "2026-12-27T11:41:00Z",
+"summary": "Cluster around ceepie-geepie wizards and hear our tales of rack-breaking efforts to make the grid cry",
+"source": "The Register"
 },
 {
 "title": "The Dream of Cold Fusion Is Trying to Rise From the Dead",
@@ -1730,13 +1870,6 @@
 "published": "2026-12-27T08:00:00Z",
 "summary": "Another day, another bird logo lawsuit.",
 "source": "Creative Bloq"
-},
-{
-"title": "Vessel",
-"url": "https://www.producthunt.com/products/vessel-10",
-"published": "2026-12-26T23:11:46Z",
-"summary": "The fastest React framework Discussion | Link",
-"source": "Product Hunt"
 }
 ]
 }
